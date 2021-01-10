@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.24"/>
+  <template class="SpringAnimationViewBasic" parent="SpringAnimationBin">
+    <child>
+      <object class="GtkListBox">
+        <property name="selection-mode">none</property>
+        <style>
+          <class name="content"/>
+        </style>
+        <child>
+          <object class="HdyPreferencesRow">
+            <style>
+              <class name="non-clickable"/>
+            </style>
+            <child>
+              <object class="GtkGrid">
+                <property name="column-homogeneous">True</property>
+                <style>
+                  <class name="demo-grid"/>
+                </style>
+                <child>
+                  <object class="SpringAnimationTransformBin">
+                    <property name="height-request">180</property>
+                    <binding name="transform">
+                      <lookup name="htranslate">SpringAnimationViewBasic</lookup>
+                    </binding>
+                    <property name="child">
+                      <object class="SpringAnimationBin">
+                        <property name="halign">center</property>
+                        <property name="valign">center</property>
+                        <style>
+                          <class name="htranslate"/>
+                        </style>
+                      </object>
+                    </property>
+                    <layout>
+                      <property name="column">0</property>
+                      <property name="row">0</property>
+                    </layout>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationTransformBin">
+                    <property name="height-request">180</property>
+                    <binding name="transform">
+                      <lookup name="vtranslate">SpringAnimationViewBasic</lookup>
+                    </binding>
+                    <property name="child">
+                      <object class="SpringAnimationBin">
+                        <property name="halign">center</property>
+                        <property name="valign">center</property>
+                        <style>
+                          <class name="vtranslate"/>
+                        </style>
+                      </object>
+                    </property>
+                    <layout>
+                      <property name="column">1</property>
+                      <property name="row">0</property>
+                    </layout>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationTransformBin">
+                    <property name="height-request">180</property>
+                    <binding name="transform">
+                      <lookup name="scale">SpringAnimationViewBasic</lookup>
+                    </binding>
+                    <property name="child">
+                      <object class="SpringAnimationBin">
+                        <property name="halign">center</property>
+                        <property name="valign">center</property>
+                        <style>
+                          <class name="scale"/>
+                        </style>
+                      </object>
+                    </property>
+                    <layout>
+                      <property name="column">0</property>
+                      <property name="row">1</property>
+                    </layout>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationTransformBin">
+                    <property name="height-request">180</property>
+                    <binding name="transform">
+                      <lookup name="rotate">SpringAnimationViewBasic</lookup>
+                    </binding>
+                    <property name="child">
+                      <object class="SpringAnimationBin">
+                        <property name="halign">center</property>
+                        <property name="valign">center</property>
+                        <style>
+                          <class name="rotate"/>
+                        </style>
+                      </object>
+                    </property>
+                    <layout>
+                      <property name="column">1</property>
+                      <property name="row">1</property>
+                    </layout>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="SpringAnimationAdjustmentRow">
+            <property name="title">Velocity</property>
+            <property name="adjustment">
+              <object class="GtkAdjustment" id="velocity">
+                <property name="lower">-50</property>
+                <property name="upper">50</property>
+                <property name="value">0</property>
+                <property name="step-increment">1</property>
+                <property name="page-increment">10</property>
+                <signal name="value-changed" handler="reset"/>
+              </object>
+            </property>
+            <property name="digits">1</property>
+          </object>
+        </child>
+        <child>
+          <object class="HdyActionRow">
+            <property name="title"> </property>
+            <child>
+              <object class="GtkButton" id="run_btn">
+                <property name="label">Run</property>
+                <property name="valign">center</property>
+                <signal name="clicked" handler="run_cb"/>
+                <style>
+                  <class name="suggested-action"/>
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

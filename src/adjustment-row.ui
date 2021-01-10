@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.24"/>
+  <template class="SpringAnimationAdjustmentRow" parent="HdyPreferencesRow">
+    <child>
+      <object class="GtkGrid">
+        <property name="column-spacing">12</property>
+        <property name="margin-start">12</property>
+        <property name="margin-end">12</property>
+        <style>
+          <class name="header"/>
+        </style>
+        <child>
+          <object class="GtkLabel">
+            <property name="hexpand">True</property>
+            <property name="halign">start</property>
+            <property name="wrap">True</property>
+            <property name="wrap-mode">word-char</property>
+            <property name="xalign">0</property>
+            <binding name="label">
+              <lookup name="title">SpringAnimationAdjustmentRow</lookup>
+            </binding>
+            <style>
+              <class name="title"/>
+            </style>
+          </object>
+        </child>
+        <child>
+          <object class="GtkSpinButton">
+            <property name="margin-top">10</property>
+            <property name="valign">center</property>
+            <binding name="adjustment">
+              <lookup name="adjustment">SpringAnimationAdjustmentRow</lookup>
+            </binding>
+            <binding name="digits">
+              <lookup name="digits">SpringAnimationAdjustmentRow</lookup>
+            </binding>
+            <layout>
+              <property name="column">1</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="GtkScale">
+            <property name="valign">center</property>
+            <binding name="adjustment">
+              <lookup name="adjustment">SpringAnimationAdjustmentRow</lookup>
+            </binding>
+            <property name="width-request">300</property>
+            <layout>
+              <property name="column">0</property>
+              <property name="row">1</property>
+              <property name="column-span">2</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

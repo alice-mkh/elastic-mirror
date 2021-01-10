@@ -1,0 +1,42 @@
+.content > row.non-clickable {
+  background: @theme_base_color;
+}
+
+/* Welp */
+window.maximized {
+  box-shadow: none;
+}
+
+.htranslate,
+.vtranslate,
+.scale {
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 24px;
+}
+
+.htranslate {
+  background: #26a269;
+}
+
+.vtranslate {
+  background: #2ec27e;
+}
+
+.scale {
+  background: #33d17a;
+}
+
+.rotate {
+  min-width: 144px;
+  min-height: 72px;
+  border-radius: 8px;
+  background: #57e389;
+}
+
+.interactive {
+  min-width: 96px;
+  min-height: 96px;
+  border-radius: 48px;
+  background: #a51d2d;
+}
