@@ -3,6 +3,7 @@
   <gresource prefix="/org/example/App">
     <file>icons/scalable/actions/spring-plot-symbolic.svg</file>
     <file>icons/scalable/actions/spring-run-symbolic.svg</file>
+    <file>icons/scalable/actions/spring-interactive-symbolic.svg</file>
 
     <file>adjustment-row.ui</file>
     <file>view-basic.ui</file>
