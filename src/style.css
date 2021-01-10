@@ -1,6 +1,12 @@
-.content > row.non-clickable {
-  background: @theme_base_color;
-}
+@define-color red_1 #f66151;
+@define-color red_3 #e01b24;
+@define-color green_2 #57e389;
+@define-color green_5 #26a269;
+@define-color blue_2 #62a0ea;
+@define-color blue_4 #1c71d8;
+@define-color yellow_1 #f9f06b;
+@define-color yellow_2 #f8e45c;
+@define-color yellow_5 #e5a50a;
 
 /* Welp */
 window.maximized {
@@ -10,33 +16,54 @@ window.maximized {
 .htranslate,
 .vtranslate,
 .scale {
-  min-width: 48px;
-  min-height: 48px;
+  min-width: 30px;
+  min-height: 30px;
   border-radius: 24px;
-}
-
-.htranslate {
-  background: #26a269;
-}
-
-.vtranslate {
-  background: #2ec27e;
-}
-
-.scale {
   background: #33d17a;
 }
 
+.scale {
+  background: linear-gradient(to bottom, @blue_2, @blue_4);
+}
+
+.htranslate {
+  background: linear-gradient(to bottom, @green_2, @green_5);
+}
+
+.vtranslate {
+  background: linear-gradient(to bottom, @yellow_2, @yellow_5);
+}
+
 .rotate {
-  min-width: 144px;
-  min-height: 72px;
+  min-width: 54px;
+  min-height: 90px;
   border-radius: 8px;
-  background: #57e389;
+  background: linear-gradient(to bottom, @red_1, @red_3);
 }
 
 .interactive {
   min-width: 96px;
   min-height: 96px;
   border-radius: 48px;
-  background: #a51d2d;
+  background: linear-gradient(to bottom, @red_1, @red_3);
+  color: white;
+}
+
+flowbox.content,
+stack.content {
+  border: 1px solid alpha(@borders, .7);
+  border-radius: 8px;
+  background: @theme_base_color;
+}
+
+.numeric {
+  font-feature-settings: "tnum";
+}
+
+.circular-large {
+  min-width: 50px;
+  min-height: 50px;
+  padding: 0;
+  border-radius: 100px;
+  -gtk-icon-size: 24px;
 }
