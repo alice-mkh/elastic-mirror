@@ -71,6 +71,8 @@ public class SpringAnimation.ViewBasic : Bin {
 
     construct {
         anim_value = 0;
+        min = 0;
+        max = 1;
 
         darea.set_draw_func (draw_cb);
     }
@@ -113,6 +115,8 @@ public class SpringAnimation.ViewBasic : Bin {
         animation.start ();
 
         go_back = !go_back;
+
+        label_box.opacity = 1;
     }
 
     [GtkCallback]
@@ -147,9 +151,6 @@ public class SpringAnimation.ViewBasic : Bin {
     }
 
     private void draw_cb (Gtk.DrawingArea darea, Cairo.Context cr, int width, int height) {
-        if (points == null)
-            return;
-
         double x = 0;
         double y1 = transform_y (height, 0);
         double y2 = transform_y (height, 1);
@@ -169,6 +170,9 @@ public class SpringAnimation.ViewBasic : Bin {
 
         cr.stroke ();
         cr.restore ();
+
+        if (points == null)
+            return;
 
         cr.new_path ();
 
