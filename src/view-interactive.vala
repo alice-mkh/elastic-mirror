@@ -15,6 +15,8 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     private double last_y;
 
     construct {
+        child.cursor = new Gdk.Cursor.from_name ("grab", null);
+
         var drag = new Gtk.GestureDrag ();
         drag.propagation_phase = Gtk.PropagationPhase.CAPTURE;
         drag.drag_begin.connect ((start_x, start_y) => {
@@ -34,6 +36,8 @@ public class SpringAnimation.ViewInteractive : TransformBin {
                 animation_y.stop ();
 
             set_translation (this.start_x, this.start_y);
+
+            child.cursor = new Gdk.Cursor.from_name ("grabbing", null);
         });
         drag.drag_update.connect ((offset_x, offset_y) => {
             set_translation (offset_x + start_x, offset_y + start_y);
@@ -59,6 +63,8 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     }
 
     private void animate (double velocity_x, double velocity_y) {
+        child.cursor = new Gdk.Cursor.from_name ("grab", null);
+
         animation_x = new SpringAnimation (
             child, last_x, 0, velocity_x,
             damping, mass, stiffness, allow_overdamping, precision
