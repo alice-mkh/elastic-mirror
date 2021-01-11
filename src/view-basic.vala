@@ -2,6 +2,19 @@
 public class SpringAnimation.ViewBasic : Bin {
     private const int TOP_PADDING = 24;
 
+    public double damping { get; set; }
+    public double mass { get; set; }
+    public double stiffness { get; set; }
+    public double precision { get; set; }
+
+    [GtkChild]
+    private TransformBin scale_bin;
+    [GtkChild]
+    private TransformBin htranslate_bin;
+    [GtkChild]
+    private TransformBin rotate_bin;
+    [GtkChild]
+    private TransformBin vtranslate_bin;
     [GtkChild]
     private Gtk.Adjustment velocity;
     [GtkChild]
@@ -12,31 +25,27 @@ public class SpringAnimation.ViewBasic : Bin {
     private Gtk.DrawingArea darea;
     [GtkChild]
     private Gtk.Widget label_box;
+    [GtkChild]
+    private Gtk.Label duration_label;
+    [GtkChild]
+    private Gtk.Label min_label;
+    [GtkChild]
+    private Gtk.Label max_label;
 
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double precision { get; set; }
-
-    public Gsk.Transform htranslate { get; private set; }
-    public Gsk.Transform vtranslate { get; private set; }
-    public Gsk.Transform scale { get; private set; }
-    public Gsk.Transform rotate { get; private set; }
+    private SpringAnimation? animation;
+    private bool invert;
 
     private struct PlotPoint {
         int64 time;
         double value;
     }
 
-    private SpringAnimation? animation;
-    private bool invert;
-
     private SpringAnimation? plot_animation;
     private PlotPoint[]? points;
     private int64 start_time;
-    public int64 estimated_duration { get; private set; }
-    public double min { get; private set; }
-    public double max { get; private set; }
+    private int64 duration;
+    private double min;
+    private double max;
 
     construct {
         darea.set_draw_func (draw_cb);
@@ -51,10 +60,27 @@ public class SpringAnimation.ViewBasic : Bin {
         float s = float.max (0, (float) lerp (3, 1, value));
         float r = (float) lerp (0, 90, value);
 
-        htranslate = new Gsk.Transform ().translate ({ x, 0 });
-        vtranslate = new Gsk.Transform ().translate ({ 0, y });
-        scale = new Gsk.Transform ().scale (s, s);
-        rotate = new Gsk.Transform ().rotate (r);
+        htranslate_bin.transform = new Gsk.Transform ().translate ({ x, 0 });
+        vtranslate_bin.transform = new Gsk.Transform ().translate ({ 0, y });
+        scale_bin.transform = new Gsk.Transform ().scale (s, s);
+        rotate_bin.transform = new Gsk.Transform ().rotate (r);
+    }
+
+    private void add_plot_point (int64 time, double value) {
+        PlotPoint point = { time - start_time, value };
+        points += point;
+
+        if (value < min) {
+            min = value;
+            min_label.label = "Min: %.2lf".printf (min);
+        }
+
+        if (value > max) {
+            max = value;
+            max_label.label = "Max: %.2lf".printf (max);
+        }
+
+        darea.queue_draw ();
     }
 
     private void run_plot () {
@@ -65,11 +91,10 @@ public class SpringAnimation.ViewBasic : Bin {
 
         start_time = get_frame_clock ().get_frame_time ();
 
-        PlotPoint point = { 0, 0 };
-        points += point;
+        min = 0;
+        max = 1;
 
-        min = double.min (0, points[0].value);
-        max = double.max (1, points[0].value);
+        add_plot_point (start_time, 0);
 
         plot_animation = new SpringAnimation (
             this,
@@ -81,22 +106,19 @@ public class SpringAnimation.ViewBasic : Bin {
             precision
         );
         plot_animation.notify["value"].connect (() => {
-            point = { get_frame_clock ().get_frame_time () - start_time, plot_animation.value };
-            points += point;
-
-            min = double.min (min, plot_animation.value);
-            max = double.max (max, plot_animation.value);
-
-            darea.queue_draw ();
+            add_plot_point (get_frame_clock ().get_frame_time (), plot_animation.value);
         });
         plot_animation.done.connect (() => {
             plot_animation = null;
         });
 
-        if (plot_animation.estimated_duration.is_infinity () != 0)
-            estimated_duration = -1;
-        else
-            estimated_duration = (int64) (plot_animation.estimated_duration * 1000000);
+        if (plot_animation.estimated_duration.is_infinity () != 0) {
+            duration = -1;
+            duration_label.label = "Duration: ∞";
+        } else {
+            duration = (int64) (plot_animation.estimated_duration * 1000000);
+            duration_label.label = "Duration: %.0lfms".printf (duration / 1000.0);
+        }
 
         plot_animation.start ();
 
@@ -198,10 +220,10 @@ public class SpringAnimation.ViewBasic : Bin {
 
         cr.new_path ();
 
-        int64 duration = estimated_duration < 0 ? 10000000 : estimated_duration;
+        int64 d = duration < 0 ? 10000000 : duration;
 
         foreach (var point in points) {
-            x = (double) point.time * width / duration;
+            x = (double) point.time * width / d;
 
             cr.line_to (x, transform_y (height, point.value));
         }
@@ -221,22 +243,4 @@ public class SpringAnimation.ViewBasic : Bin {
         set_color_from_css (darea, cr, "yellow_5", 1);
         cr.stroke ();
    }
-
-    [GtkCallback]
-    private string format_duration (int64 duration) {
-        if (duration < 0)
-            return "Duration: ∞";
-
-        return "Duration: %.0lfms".printf (duration / 1000.0);
-    }
-
-    [GtkCallback]
-    private string format_min (double min) {
-        return "Min: %.2lf".printf (min);
-    }
-
-    [GtkCallback]
-    private string format_max (double max) {
-        return "Max: %.2lf".printf (max);
-    }
 }

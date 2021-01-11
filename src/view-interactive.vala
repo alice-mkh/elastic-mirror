@@ -5,6 +5,11 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     public double stiffness { get; set; }
     public double precision { get; set; }
 
+    [GtkChild]
+    private Gtk.Gesture drag_gesture;
+    [GtkChild]
+    private Gtk.Gesture swipe_gesture;
+
     private SpringAnimation? animation_x;
     private SpringAnimation? animation_y;
 
@@ -12,11 +17,6 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     private double start_y;
     private double last_x;
     private double last_y;
-
-    [GtkChild]
-    private Gtk.Gesture drag_gesture;
-    [GtkChild]
-    private Gtk.Gesture swipe_gesture;
 
     [GtkCallback]
     private void drag_begin_cb (double start_x, double start_y) {

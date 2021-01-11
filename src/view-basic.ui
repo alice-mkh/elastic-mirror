@@ -28,12 +28,9 @@
                       <object class="GtkBox">
                         <property name="homogeneous">True</property>
                         <child>
-                          <object class="SpringAnimationTransformBin">
+                          <object class="SpringAnimationTransformBin" id="scale_bin">
                             <property name="height-request">160</property>
                             <property name="width-request">140</property>
-                            <binding name="transform">
-                              <lookup name="scale">SpringAnimationViewBasic</lookup>
-                            </binding>
                             <property name="child">
                               <object class="SpringAnimationBin">
                                 <property name="halign">center</property>
@@ -46,12 +43,9 @@
                           </object>
                         </child>
                         <child>
-                          <object class="SpringAnimationTransformBin">
+                          <object class="SpringAnimationTransformBin" id="htranslate_bin">
                             <property name="height-request">160</property>
                             <property name="width-request">140</property>
-                            <binding name="transform">
-                              <lookup name="htranslate">SpringAnimationViewBasic</lookup>
-                            </binding>
                             <property name="child">
                               <object class="SpringAnimationBin">
                                 <property name="halign">center</property>
@@ -69,12 +63,9 @@
                       <object class="GtkBox">
                         <property name="homogeneous">True</property>
                         <child>
-                          <object class="SpringAnimationTransformBin">
+                          <object class="SpringAnimationTransformBin" id="rotate_bin">
                             <property name="height-request">160</property>
                             <property name="width-request">140</property>
-                            <binding name="transform">
-                              <lookup name="rotate">SpringAnimationViewBasic</lookup>
-                            </binding>
                             <property name="child">
                               <object class="SpringAnimationBin">
                                 <property name="halign">center</property>
@@ -87,12 +78,9 @@
                           </object>
                         </child>
                         <child>
-                          <object class="SpringAnimationTransformBin">
+                          <object class="SpringAnimationTransformBin" id="vtranslate_bin">
                             <property name="height-request">160</property>
                             <property name="width-request">140</property>
-                            <binding name="transform">
-                              <lookup name="vtranslate">SpringAnimationViewBasic</lookup>
-                            </binding>
                             <property name="child">
                               <object class="SpringAnimationBin">
                                 <property name="halign">center</property>
@@ -130,12 +118,6 @@
                             <property name="margin-top">6</property>
                             <property name="margin-bottom">6</property>
                             <property name="margin-start">6</property>
-                            <property name="margin-end">6</property>
-                            <binding name="label">
-                              <closure function="format_duration" type="gchararray">
-                                <lookup name="estimated-duration">SpringAnimationViewBasic</lookup>
-                              </closure>
-                            </binding>
                             <style>
                               <class name="numeric"/>
                             </style>
@@ -145,13 +127,6 @@
                           <object class="GtkLabel" id="min_label">
                             <property name="margin-top">6</property>
                             <property name="margin-bottom">6</property>
-                            <property name="margin-start">6</property>
-                            <property name="margin-end">6</property>
-                            <binding name="label">
-                              <closure function="format_min" type="gchararray">
-                                <lookup name="min">SpringAnimationViewBasic</lookup>
-                              </closure>
-                            </binding>
                             <style>
                               <class name="numeric"/>
                             </style>
@@ -161,13 +136,7 @@
                           <object class="GtkLabel" id="max_label">
                             <property name="margin-top">6</property>
                             <property name="margin-bottom">6</property>
-                            <property name="margin-start">6</property>
                             <property name="margin-end">6</property>
-                            <binding name="label">
-                              <closure function="format_max" type="gchararray">
-                                <lookup name="max">SpringAnimationViewBasic</lookup>
-                              </closure>
-                            </binding>
                             <style>
                               <class name="numeric"/>
                             </style>
