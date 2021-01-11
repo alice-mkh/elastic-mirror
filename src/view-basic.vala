@@ -49,24 +49,6 @@ public class SpringAnimation.ViewBasic : Bin {
     private SpringAnimation? animation;
     private bool go_back;
 
-    private double _plot_anim_value;
-    public double plot_anim_value {
-        get { return _plot_anim_value; }
-        set {
-            _plot_anim_value = value;
-
-            if (points != null) {
-                PlotPoint point = { get_frame_clock ().get_frame_time () - start_time, value };
-                points += point;
-
-                min = double.min (min, value);
-                max = double.max (max, value);
-
-                darea.queue_draw ();
-            }
-        }
-    }
-
     private SpringAnimation? plot_animation;
     private PlotPoint[]? points;
     private int64 start_time;
@@ -105,7 +87,15 @@ public class SpringAnimation.ViewBasic : Bin {
             stiffness,
             precision
         );
-        plot_animation.bind_property ("value", this, "plot-anim-value", BindingFlags.DEFAULT);
+        plot_animation.notify["value"].connect (() => {
+            point = { get_frame_clock ().get_frame_time () - start_time, plot_animation.value };
+            points += point;
+
+            min = double.min (min, plot_animation.value);
+            max = double.max (max, plot_animation.value);
+
+            darea.queue_draw ();
+        });
         plot_animation.done.connect (() => {
             plot_animation = null;
         });
