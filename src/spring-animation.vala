@@ -30,8 +30,28 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
         value = from;
 
         double beta = damping / (2 * mass);
+        double omega0 = Math.sqrt (stiffness / mass);
+
         if (beta <= 0)
             estimated_duration = double.INFINITY;
+        else if (beta > omega0 && allow_overdamping){
+            double delta = 0.001;
+            double x0 = -Math.log (epsilon) / beta;
+            double y0 = oscillate(x0);
+            double m = (oscillate(x0 + delta) - y0) / delta;
+
+            double x1 = (1 - y0 + m * x0) / m;
+            double y1 = oscillate(x1);
+
+            while ((1 - y1).abs() > epsilon){
+                x0 = x1;
+                y0 = y1;
+                m = (oscillate(x0 + delta) - y0) / delta;
+                x1 = (1 - y0 + m * x0) / m;
+                y1 = oscillate(x1);
+            }
+            estimated_duration = x1;
+            }
         else
             estimated_duration = -Math.log (epsilon) / beta;
     }
