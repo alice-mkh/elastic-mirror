@@ -17,7 +17,6 @@ public class SpringAnimation.ViewBasic : Bin {
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double precision { get; set; }
-    public bool allow_overdamping { get; set; }
 
     public Gsk.Transform htranslate { get; private set; }
     public Gsk.Transform vtranslate { get; private set; }
@@ -103,7 +102,6 @@ public class SpringAnimation.ViewBasic : Bin {
             damping,
             mass,
             stiffness,
-            allow_overdamping,
             precision
         );
         animation.bind_property ("value", this, "anim-value", BindingFlags.DEFAULT);
@@ -128,15 +126,6 @@ public class SpringAnimation.ViewBasic : Bin {
     [GtkCallback]
     private void active_changed_cb () {
         stack.visible_child_name = info_btn.active ? "info" : "basic";
-    }
-
-    private void set_color (Cairo.Context cr, int rgb, double alpha) {
-        cr.set_source_rgba (
-            ((rgb >> 16) & 0xff) / 255.0,
-            ((rgb >> 8) & 0xff) / 255.0,
-            (rgb & 0xff) / 255.0,
-            alpha
-        );
     }
 
     private void set_color_from_css (Gtk.Widget widget, Cairo.Context cr, string name, double alpha_multiplier) {

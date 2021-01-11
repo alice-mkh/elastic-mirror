@@ -47,18 +47,7 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
     }
 
     [GtkCallback]
-    private bool can_allow_overdamping (double damping, double mass, double stiffness) {
-        return (damping /(2 * mass) > Math.sqrt (stiffness / mass));
-    }
-
-    [GtkCallback]
     private void reset () {
-        basic_view.reset ();
-        interactive_view.reset ();
-    }
-
-    [GtkCallback]
-    private void reset2 (Object s, ParamSpec spec) {
         basic_view.reset ();
         interactive_view.reset ();
     }

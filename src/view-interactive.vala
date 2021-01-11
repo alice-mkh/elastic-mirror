@@ -4,7 +4,6 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double precision { get; set; }
-    public bool allow_overdamping { get; set; }
 
     private SpringAnimation? animation_x;
     private SpringAnimation? animation_y;
@@ -66,8 +65,7 @@ public class SpringAnimation.ViewInteractive : TransformBin {
         child.cursor = new Gdk.Cursor.from_name ("grab", null);
 
         animation_x = new SpringAnimation (
-            child, last_x, 0, velocity_x,
-            damping, mass, stiffness, allow_overdamping, precision
+            child, last_x, 0, velocity_x, damping, mass, stiffness, precision
         );
         animation_x.notify["value"].connect (() => {
             set_translation (animation_x.value, last_y);
@@ -77,8 +75,7 @@ public class SpringAnimation.ViewInteractive : TransformBin {
         });
 
         animation_y = new SpringAnimation (
-            child, last_y, 0, velocity_y,
-            damping, mass, stiffness, allow_overdamping, precision
+            child, last_y, 0, velocity_y, damping, mass, stiffness, precision
         );
         animation_y.notify["value"].connect (() => {
             set_translation (last_x, animation_y.value);

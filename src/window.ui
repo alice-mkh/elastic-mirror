@@ -41,7 +41,6 @@
                             <property name="mass"      bind-source="mass"      bind-property="value" bind-flags="sync-create"/>
                             <property name="stiffness" bind-source="stiffness" bind-property="value" bind-flags="sync-create"/>
                             <property name="precision" bind-source="precision" bind-property="value" bind-flags="sync-create"/>
-                            <property name="allow-overdamping" bind-source="allow_overdamping" bind-property="active" bind-flags="sync-create"/>
                           </object>
                         </property>
                       </object>
@@ -55,7 +54,6 @@
                             <property name="mass"      bind-source="mass"      bind-property="value" bind-flags="sync-create"/>
                             <property name="stiffness" bind-source="stiffness" bind-property="value" bind-flags="sync-create"/>
                             <property name="precision" bind-source="precision" bind-property="value" bind-flags="sync-create"/>
-                            <property name="allow-overdamping" bind-source="allow_overdamping" bind-property="active" bind-flags="sync-create"/>
                           </object>
                         </property>
                       </object>
@@ -86,6 +84,7 @@
                   <object class="GtkFlowBox">
                     <property name="min-children-per-line">1</property>
                     <property name="max-children-per-line">2</property>
+                    <property name="selection-mode">none</property>
                     <style>
                       <class name="content"/>
                     </style>
@@ -115,29 +114,6 @@
                         <property name="title">Precision</property>
                         <property name="adjustment">precision</property>
                         <property name="digits">4</property>
-                      </object>
-                    </child>
-                  </object>
-                </child>
-              </object>
-            </child>
-            <child>
-              <object class="HdyPreferencesGroup">
-                <child>
-                  <object class="HdyActionRow" id="allow_overdamping_row">
-                    <property name="title">Overdamping</property>
-                    <property name="activatable-widget">allow_overdamping</property>
-                    <binding name="sensitive">
-                      <closure function="can_allow_overdamping" type="gboolean">
-                        <lookup name="value">damping</lookup>
-                        <lookup name="value">mass</lookup>
-                        <lookup name="value">stiffness</lookup>
-                      </closure>
-                    </binding>
-                    <child>
-                      <object class="GtkSwitch" id="allow_overdamping">
-                        <property name="valign">center</property>
-                        <signal name="notify::active" handler="reset2"/>
                       </object>
                     </child>
                   </object>

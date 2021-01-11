@@ -1,4 +1,6 @@
 public class SpringAnimation.SpringAnimation : GLib.Object {
+    private const double DELTA = 0.001;
+
     public signal void done ();
     public double value { get; private set; }
     public double estimated_duration { get; private set; }
@@ -10,13 +12,12 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
     private double damping;
     private double mass;
     private double stiffness;
-    private bool allow_overdamping;
     private double epsilon;
 
     private int64 start_time; // ms
     private uint tick_cb_id;
 
-    public SpringAnimation (Gtk.Widget widget, double from, double to, double velocity, double damping, double mass, double stiffness, bool allow_overdamping, double epsilon) {
+    public SpringAnimation (Gtk.Widget widget, double from, double to, double velocity, double damping, double mass, double stiffness, double epsilon) {
         this.widget = widget;
         value_from = from;
         value_to = to;
@@ -24,36 +25,11 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
         this.damping = damping;
         this.mass = mass;
         this.stiffness = stiffness;
-        this.allow_overdamping = allow_overdamping;
         this.epsilon = epsilon;
 
         value = from;
 
-        double beta = damping / (2 * mass);
-        double omega0 = Math.sqrt (stiffness / mass);
-
-        if (beta <= 0)
-            estimated_duration = double.INFINITY;
-        else if (beta > omega0 && allow_overdamping){
-            double delta = 0.001;
-            double x0 = -Math.log (epsilon) / beta;
-            double y0 = oscillate(x0);
-            double m = (oscillate(x0 + delta) - y0) / delta;
-
-            double x1 = (1 - y0 + m * x0) / m;
-            double y1 = oscillate(x1);
-
-            while ((1 - y1).abs() > epsilon){
-                x0 = x1;
-                y0 = y1;
-                m = (oscillate(x0 + delta) - y0) / delta;
-                x1 = (1 - y0 + m * x0) / m;
-                y1 = oscillate(x1);
-            }
-            estimated_duration = x1;
-            }
-        else
-            estimated_duration = -Math.log (epsilon) / beta;
+        estimated_duration = estimate_duration ();
     }
 
     public void stop () {
@@ -127,16 +103,43 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
 
         double envelope = Math.exp (-beta * t);
 
-        if (!allow_overdamping && beta > omega0)
-            beta = omega0;
-
         if (beta < omega0) /* Underdamped */
             return -x0 + envelope * (x0 * Math.cos (omega1 * t) + ((beta * x0 + v0) / omega1) * Math.sin (omega1 * t));
         else if (beta == omega0) /* Critically damped */
             return -x0 + envelope * (x0 + (beta * x0 + v0) * t);
         else // Overdamped
-//            return -x0 + envelope * (x0 * Math.cosh (omega2 * t) + (v0 + (beta + omega2 - 1) * x0) * Math.sinh (omega2 * t));
             return -x0 + envelope * (x0 * Math.cosh (omega2 * t) + ((beta * x0 + v0) / omega2) * Math.sinh (omega2 * t));
+    }
+
+    private double estimate_duration () {
+        double beta = damping / (2 * mass);
+
+        if (beta <= 0)
+            return double.INFINITY;
+
+        double omega0 = Math.sqrt (stiffness / mass);
+        double x0 = -Math.log (epsilon) / beta;
+
+        if (beta <= omega0)
+            return x0;
+
+        double y0 = oscillate (x0);
+        double m = (oscillate (x0 + DELTA) - y0) / DELTA;
+
+        double x1 = (1 - y0 + m * x0) / m;
+        double y1 = oscillate (x1);
+
+        while ((1 - y1).abs () > epsilon) {
+            x0 = x1;
+            y0 = y1;
+
+            m = (oscillate (x0 + DELTA) - y0) / DELTA;
+
+            x1 = (1 - y0 + m * x0) / m;
+            y1 = oscillate (x1);
+        }
+
+        return x1;
     }
 }
 
