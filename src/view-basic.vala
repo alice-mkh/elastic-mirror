@@ -28,26 +28,8 @@ public class SpringAnimation.ViewBasic : Bin {
         double value;
     }
 
-    private double _anim_value;
-    public double anim_value {
-        get { return _anim_value; }
-        set {
-            _anim_value = value;
-
-            float x = (float) lerp (-30, 30, value);
-            float y = (float) lerp (30, -30, value);
-            float s = float.max (0, (float) lerp (3, 1, value));
-            float r = (float) lerp (0, 90, value);
-
-            htranslate = new Gsk.Transform ().translate ({ x, 0 });
-            vtranslate = new Gsk.Transform ().translate ({ 0, y });
-            scale = new Gsk.Transform ().scale (s, s);
-            rotate = new Gsk.Transform ().rotate (r);
-        }
-    }
-
     private SpringAnimation? animation;
-    private bool go_back;
+    private bool invert;
 
     private SpringAnimation? plot_animation;
     private PlotPoint[]? points;
@@ -57,11 +39,22 @@ public class SpringAnimation.ViewBasic : Bin {
     public double max { get; private set; }
 
     construct {
-        anim_value = 0;
-        min = 0;
-        max = 1;
-
         darea.set_draw_func (draw_cb);
+
+        set_value (0);
+        reset ();
+    }
+
+    private void set_value (double value) {
+        float x = (float) lerp (-30, 30, value);
+        float y = (float) lerp (30, -30, value);
+        float s = float.max (0, (float) lerp (3, 1, value));
+        float r = (float) lerp (0, 90, value);
+
+        htranslate = new Gsk.Transform ().translate ({ x, 0 });
+        vtranslate = new Gsk.Transform ().translate ({ 0, y });
+        scale = new Gsk.Transform ().scale (s, s);
+        rotate = new Gsk.Transform ().rotate (r);
     }
 
     private void run_plot () {
@@ -72,7 +65,7 @@ public class SpringAnimation.ViewBasic : Bin {
 
         start_time = get_frame_clock ().get_frame_time ();
 
-        PlotPoint point = { 0, go_back ? 1 - anim_value : anim_value };
+        PlotPoint point = { 0, 0 };
         points += point;
 
         min = double.min (0, points[0].value);
@@ -100,37 +93,44 @@ public class SpringAnimation.ViewBasic : Bin {
             plot_animation = null;
         });
 
-        estimated_duration = (int64) (plot_animation.estimated_duration * 1000000);
+        if (plot_animation.estimated_duration.is_infinity () != 0)
+            estimated_duration = -1;
+        else
+            estimated_duration = (int64) (plot_animation.estimated_duration * 1000000);
+
         plot_animation.start ();
 
         label_box.opacity = 1;
     }
 
     private void run_basic () {
+        double value = invert ? 1 : 0;
+
         if (animation != null) {
-            var value = anim_value;
+            value = animation.value;
             animation.stop ();
-            anim_value = value;
         }
 
         animation = new SpringAnimation (
             this,
-            anim_value,
-            go_back ? 0 : 1,
+            value,
+            invert ? 0 : 1,
             velocity.value,
             damping,
             mass,
             stiffness,
             precision
         );
-        animation.bind_property ("value", this, "anim-value", BindingFlags.DEFAULT);
+        animation.notify["value"].connect (() => {
+            set_value (animation.value);
+        });
         animation.done.connect (() => {
             animation = null;
         });
 
         animation.start ();
 
-        go_back = !go_back;
+        invert = !invert;
     }
 
     [GtkCallback]
@@ -198,8 +198,10 @@ public class SpringAnimation.ViewBasic : Bin {
 
         cr.new_path ();
 
+        int64 duration = estimated_duration < 0 ? 10000000 : estimated_duration;
+
         foreach (var point in points) {
-            x = (double) point.time * width / estimated_duration;
+            x = (double) point.time * width / duration;
 
             cr.line_to (x, transform_y (height, point.value));
         }
@@ -222,6 +224,9 @@ public class SpringAnimation.ViewBasic : Bin {
 
     [GtkCallback]
     private string format_duration (int64 duration) {
+        if (duration < 0)
+            return "Duration: ∞";
+
         return "Duration: %.0lfms".printf (duration / 1000.0);
     }
 
