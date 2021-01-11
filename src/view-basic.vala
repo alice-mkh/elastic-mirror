@@ -28,12 +28,6 @@ public class SpringAnimation.ViewBasic : Bin {
         double value;
     }
 
-    private PlotPoint[]? points;
-    private int64 start_time;
-    public int64 estimated_duration { get; private set; }
-    public double min { get; private set; }
-    public double max { get; private set; }
-
     private double _anim_value;
     public double anim_value {
         get { return _anim_value; }
@@ -49,11 +43,19 @@ public class SpringAnimation.ViewBasic : Bin {
             vtranslate = new Gsk.Transform ().translate ({ 0, y });
             scale = new Gsk.Transform ().scale (s, s);
             rotate = new Gsk.Transform ().rotate (r);
+        }
+    }
+
+    private SpringAnimation? animation;
+    private bool go_back;
+
+    private double _plot_anim_value;
+    public double plot_anim_value {
+        get { return _plot_anim_value; }
+        set {
+            _plot_anim_value = value;
 
             if (points != null) {
-                if (!go_back)
-                    value = 1 - value;
-
                 PlotPoint point = { get_frame_clock ().get_frame_time () - start_time, value };
                 points += point;
 
@@ -65,8 +67,12 @@ public class SpringAnimation.ViewBasic : Bin {
         }
     }
 
-    private SpringAnimation? animation;
-    private bool go_back;
+    private SpringAnimation? plot_animation;
+    private PlotPoint[]? points;
+    private int64 start_time;
+    public int64 estimated_duration { get; private set; }
+    public double min { get; private set; }
+    public double max { get; private set; }
 
     construct {
         anim_value = 0;
@@ -76,13 +82,9 @@ public class SpringAnimation.ViewBasic : Bin {
         darea.set_draw_func (draw_cb);
     }
 
-    [GtkCallback]
-    private void run_cb () {
-        if (animation != null) {
-            var value = anim_value;
-            animation.stop ();
-            anim_value = value;
-        }
+    private void run_plot () {
+        if (plot_animation != null)
+            plot_animation.stop ();
 
         points = {};
 
@@ -93,6 +95,33 @@ public class SpringAnimation.ViewBasic : Bin {
 
         min = double.min (0, points[0].value);
         max = double.max (1, points[0].value);
+
+        plot_animation = new SpringAnimation (
+            this,
+            0, 1,
+            velocity.value,
+            damping,
+            mass,
+            stiffness,
+            precision
+        );
+        plot_animation.bind_property ("value", this, "plot-anim-value", BindingFlags.DEFAULT);
+        plot_animation.done.connect (() => {
+            plot_animation = null;
+        });
+
+        estimated_duration = (int64) (plot_animation.estimated_duration * 1000000);
+        plot_animation.start ();
+
+        label_box.opacity = 1;
+    }
+
+    private void run_basic () {
+        if (animation != null) {
+            var value = anim_value;
+            animation.stop ();
+            anim_value = value;
+        }
 
         animation = new SpringAnimation (
             this,
@@ -109,18 +138,32 @@ public class SpringAnimation.ViewBasic : Bin {
             animation = null;
         });
 
-        estimated_duration = (int64) (animation.estimated_duration * 1000000);
         animation.start ();
 
         go_back = !go_back;
+    }
 
-        label_box.opacity = 1;
+    [GtkCallback]
+    private void run_cb () {
+        if (info_btn.active)
+            run_plot ();
+        else
+            run_basic ();
     }
 
     [GtkCallback]
     public void reset () {
         if (animation != null)
             animation.stop ();
+        if (plot_animation != null)
+            plot_animation.stop ();
+
+        points = null;
+        min = 0;
+        max = 1;
+
+        label_box.opacity = 0;
+        darea.queue_draw ();
     }
 
     [GtkCallback]
