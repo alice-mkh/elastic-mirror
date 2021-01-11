@@ -37,10 +37,10 @@
                         <property name="title">Basic</property>
                         <property name="child">
                           <object class="SpringAnimationViewBasic" id="basic_view">
-                            <property name="damping"   bind-source="damping"   bind-property="value" bind-flags="sync-create"/>
-                            <property name="mass"      bind-source="mass"      bind-property="value" bind-flags="sync-create"/>
-                            <property name="stiffness" bind-source="stiffness" bind-property="value" bind-flags="sync-create"/>
-                            <property name="precision" bind-source="precision" bind-property="value" bind-flags="sync-create"/>
+                            <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
+                            <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
+                            <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
+                            <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
                           </object>
                         </property>
                       </object>
@@ -50,10 +50,10 @@
                         <property name="title">Interactive</property>
                         <property name="child">
                           <object class="SpringAnimationViewInteractive" id="interactive_view">
-                            <property name="damping"   bind-source="damping"   bind-property="value" bind-flags="sync-create"/>
-                            <property name="mass"      bind-source="mass"      bind-property="value" bind-flags="sync-create"/>
-                            <property name="stiffness" bind-source="stiffness" bind-property="value" bind-flags="sync-create"/>
-                            <property name="precision" bind-source="precision" bind-property="value" bind-flags="sync-create"/>
+                            <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
+                            <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
+                            <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
+                            <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
                           </object>
                         </property>
                       </object>
@@ -128,7 +128,7 @@
   <object class="GtkAdjustment" id="damping">
     <property name="lower">0</property>
     <property name="upper">200</property>
-    <property name="value">10</property>
+    <property name="value" bind-source="SpringAnimationWindow" bind-property="damping" bind-flags="bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
     <signal name="value-changed" handler="reset"/>
@@ -136,7 +136,7 @@
   <object class="GtkAdjustment" id="mass">
     <property name="lower">0</property>
     <property name="upper">10</property>
-    <property name="value">1</property>
+    <property name="value" bind-source="SpringAnimationWindow" bind-property="mass" bind-flags="bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
     <signal name="value-changed" handler="reset"/>
@@ -144,15 +144,15 @@
   <object class="GtkAdjustment" id="stiffness">
     <property name="lower">0</property>
     <property name="upper">400</property>
-    <property name="value">100</property>
+    <property name="value" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
     <signal name="value-changed" handler="reset"/>
   </object>
   <object class="GtkAdjustment" id="precision">
-    <property name="lower">0</property>
-    <property name="upper">1</property>
-    <property name="value">0.001</property>
+    <property name="lower">0.0001</property>
+    <property name="upper">0.01</property>
+    <property name="value" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="bidirectional"/>
     <property name="step-increment">0.001</property>
     <property name="page-increment">0.1</property>
     <signal name="value-changed" handler="reset"/>

@@ -5,9 +5,10 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
         public double damping { get; set; }
         public double mass { get; set; }
         public double stiffness { get; set; }
+        public double precision { get; set; }
 
-        public Preset (double damping, double mass, double stiffness, string name) {
-            Object (name: name, damping: damping, mass: mass, stiffness: stiffness);
+        public Preset (double damping, double mass, double stiffness, double precision, string name) {
+            Object (name: name, damping: damping, mass: mass, precision: precision, stiffness: stiffness);
         }
     }
 
@@ -21,12 +22,10 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
     [GtkChild]
     private Hdy.ComboRow presets_row;
 
-    [GtkChild]
-    private Gtk.Adjustment damping;
-    [GtkChild]
-    private Gtk.Adjustment mass;
-    [GtkChild]
-    private Gtk.Adjustment stiffness;
+    public double damping { get; set; }
+    public double mass { get; set; }
+    public double stiffness { get; set; }
+    public double precision { get; set; }
 
     public Window (Gtk.Application app) {
         Object (application: app);
@@ -37,13 +36,15 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
     }
 
     construct {
-        presets.append (new Preset (10, 1, 100, "Default (Core Animation)"));
-        presets.append (new Preset (26, 1, 170, "Default (react-spring)"));
-        presets.append (new Preset (14, 1, 120, "Gentle"));
-        presets.append (new Preset (12, 1, 180, "Wobbly"));
-        presets.append (new Preset (20, 1, 210, "Stiff"));
-        presets.append (new Preset (60, 1, 280, "Slow"));
-        presets.append (new Preset (120, 1, 280, "Molasses"));
+        presets.append (new Preset (10,  1, 100, 0.001, "Default (Core Animation)"));
+        presets.append (new Preset (26,  1, 170, 0.001, "Default (react-spring)"));
+        presets.append (new Preset (14,  1, 120, 0.001, "Gentle"));
+        presets.append (new Preset (12,  1, 180, 0.001, "Wobbly"));
+        presets.append (new Preset (20,  1, 210, 0.001, "Stiff"));
+        presets.append (new Preset (60,  1, 280, 0.001, "Slow"));
+        presets.append (new Preset (120, 1, 280, 0.001, "Molasses"));
+
+        preset_cb ();
     }
 
     [GtkCallback]
@@ -52,12 +53,15 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
         interactive_view.reset ();
     }
 
+    private void apply_preset (Preset preset) {
+        damping = preset.damping;
+        mass = preset.mass;
+        stiffness = preset.stiffness;
+        precision = preset.precision;
+    }
+
     [GtkCallback]
     private void preset_cb () {
-        var preset = presets_row.selected_item as Preset;
-
-        damping.value = preset.damping;
-        mass.value = preset.mass;
-        stiffness.value = preset.stiffness;
+        apply_preset (presets_row.selected_item as Preset);
     }
 }
