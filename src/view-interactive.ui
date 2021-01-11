@@ -13,5 +13,19 @@
         </style>
       </object>
     </property>
+    <child>
+      <object class="GtkGestureDrag" id="drag_gesture">
+        <property name="propagation-phase">capture</property>
+        <signal name="drag-begin" handler="drag_begin_cb"/>
+        <signal name="drag-update" handler="drag_update_cb"/>
+        <signal name="cancel" handler="drag_cancel_cb"/>
+      </object>
+    </child>
+    <child>
+      <object class="GtkGestureSwipe" id="swipe_gesture">
+        <property name="propagation-phase">capture</property>
+        <signal name="swipe" handler="animate"/>
+      </object>
+    </child>
   </template>
 </interface>
