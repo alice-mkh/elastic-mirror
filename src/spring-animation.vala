@@ -103,6 +103,9 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
 
         double envelope = Math.exp (-beta * t);
 
+        // Solutions of the form C1*e^(lambda1*x) + C2*e^(lambda2*x)
+        // for the differential equation m*ẍ+b*ẋ+kx = 0
+
         if (beta < omega0) /* Underdamped */
             return -x0 + envelope * (x0 * Math.cos (omega1 * t) + ((beta * x0 + v0) / omega1) * Math.sin (omega1 * t));
         else if (beta == omega0) /* Critically damped */
@@ -118,10 +121,19 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
             return double.INFINITY;
 
         double omega0 = Math.sqrt (stiffness / mass);
+
+        // As first ansatz for the overdamped solution,
+        // and general estimation for the oscillating ones
+        // we took the value of the envelope when its < epsilon
         double x0 = -Math.log (epsilon) / beta;
 
         if (beta <= omega0)
             return x0;
+
+        // Since the overdamped solution decays way slower than the envelope
+        // we need to use the value of the oscillation itself.
+        // Newton's root finding method is a good candidate in this particular case:
+        // https://en.wikipedia.org/wiki/Newton%27s_method
 
         double y0 = oscillate (x0);
         double m = (oscillate (x0 + DELTA) - y0) / DELTA;
