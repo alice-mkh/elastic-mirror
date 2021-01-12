@@ -66,21 +66,27 @@ public class SpringAnimation.ViewBasic : Bin {
         rotate_bin.transform = new Gsk.Transform ().rotate (r);
     }
 
+    private void set_min (double min) {
+        this.min = min;
+        min_label.label = "Min: %.2lf".printf (min);
+    }
+
+    private void set_max (double max) {
+        this.max = max;
+        max_label.label = "Max: %.2lf".printf (max);
+    }
+
     private void add_plot_point (int64 time, double value) {
         PlotPoint point = { time - start_time, value };
         points += point;
 
-        if (value < min) {
-            min = value;
-            min_label.label = "Min: %.2lf".printf (min);
-        }
-
-        if (value > max) {
-            max = value;
-            max_label.label = "Max: %.2lf".printf (max);
-        }
-
         darea.queue_draw ();
+
+        if (value < min)
+            set_min (value);
+
+        if (value > max)
+            set_max (value);
     }
 
     private void run_plot () {
@@ -91,9 +97,8 @@ public class SpringAnimation.ViewBasic : Bin {
 
         start_time = get_frame_clock ().get_frame_time ();
 
-        min = 0;
-        max = 1;
-
+        set_min (0);
+        set_max (1);
         add_plot_point (start_time, 0);
 
         plot_animation = new SpringAnimation (
