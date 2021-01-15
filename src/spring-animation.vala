@@ -114,7 +114,7 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
             return -x0 + envelope * (x0 * Math.cos (omega1 * t) + ((beta * x0 + v0) / omega1) * Math.sin (omega1 * t));
         }
 
-        if (beta < omega0) { /* Overdamped */
+        if (beta > omega0) { /* Overdamped */
             double omega2 = Math.sqrt ((beta * beta) - (omega0 * omega0));
 
             return -x0 + envelope * (x0 * Math.cosh (omega2 * t) + ((beta * x0 + v0) / omega2) * Math.sinh (omega2 * t));
