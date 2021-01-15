@@ -32,6 +32,13 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
         estimated_duration = estimate_duration ();
     }
 
+    public SpringAnimation.with_damping_ratio (Gtk.Widget widget, double from, double to, double velocity, double damping_ratio, double mass, double stiffness, double epsilon) {
+        double critical_damping = 2 * Math.sqrt (mass * stiffness);
+        double damping = damping_ratio * critical_damping;
+
+        this (widget, from, to, velocity, damping, mass, stiffness, epsilon);
+    }
+
     public void stop () {
         if (tick_cb_id == 0)
             return;
@@ -96,19 +103,25 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
 
         double beta = b / (2 * m);
         double omega0 = Math.sqrt (k / m);
-        double omega1 = Math.sqrt ((omega0 * omega0) - (beta * beta));
-        double omega2 = Math.sqrt ((beta * beta) - (omega0 * omega0));
 
         double x0 = -1;
 
         double envelope = Math.exp (-beta * t);
 
-        if (beta < omega0) /* Underdamped */
+        if (beta < omega0) { /* Underdamped */
+            double omega1 = Math.sqrt ((omega0 * omega0) - (beta * beta));
+
             return -x0 + envelope * (x0 * Math.cos (omega1 * t) + ((beta * x0 + v0) / omega1) * Math.sin (omega1 * t));
-        else if (beta == omega0) /* Critically damped */
-            return -x0 + envelope * (x0 + (beta * x0 + v0) * t);
-        else // Overdamped
+        }
+
+        if (beta < omega0) { /* Overdamped */
+            double omega2 = Math.sqrt ((beta * beta) - (omega0 * omega0));
+
             return -x0 + envelope * (x0 * Math.cosh (omega2 * t) + ((beta * x0 + v0) / omega2) * Math.sinh (omega2 * t));
+        }
+
+        /* Critically damped */
+        return -x0 + envelope * (x0 + (beta * x0 + v0) * t);
     }
 
     private double estimate_duration () {
