@@ -154,7 +154,7 @@
           <object class="GtkSeparator"/>
         </child>
         <child>
-          <object class="HdySqueezer">
+          <object class="AdwSqueezer">
             <property name="homogeneous">False</property>
             <property name="interpolate-size">True</property>
             <property name="transition-type">crossfade</property>

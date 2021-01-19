@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/example/App/window.ui")]
-public class SpringAnimation.Window : Hdy.ApplicationWindow {
+public class SpringAnimation.Window : Adw.ApplicationWindow {
     public class Preset : Object {
         public string name { get; set; }
         public double damping { get; set; }
@@ -20,7 +20,7 @@ public class SpringAnimation.Window : Hdy.ApplicationWindow {
     [GtkChild]
     private ListStore presets;
     [GtkChild]
-    private Hdy.ComboRow presets_row;
+    private Adw.ComboRow presets_row;
 
     public double damping { get; set; }
     public double mass { get; set; }

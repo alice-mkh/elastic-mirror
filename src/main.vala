@@ -4,7 +4,7 @@ int main (string[] args) {
     var app = new Gtk.Application ("org.example.App", ApplicationFlags.FLAGS_NONE);
 
     app.startup.connect (() => {
-        Hdy.init ();
+        Adw.init ();
 
         var provider = new Gtk.CssProvider ();
         provider.load_from_resource ("org/example/App/style.css");

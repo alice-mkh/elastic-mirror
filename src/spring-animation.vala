@@ -52,7 +52,7 @@ public class SpringAnimation.SpringAnimation : GLib.Object {
     }
 
     public void start () {
-        if (!Hdy.get_enable_animations (widget) ||
+        if (!Adw.get_enable_animations (widget) ||
             !widget.get_mapped () ||
             (value_from - value_to).abs () < epsilon) {
             value = value_to;

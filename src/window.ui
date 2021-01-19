@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <interface>
   <requires lib="gtk+" version="3.24"/>
-  <template class="SpringAnimationWindow" parent="HdyApplicationWindow">
+  <template class="SpringAnimationWindow" parent="AdwApplicationWindow">
     <property name="title">Spring Animations Demo</property>
     <property name="default-width">800</property>
     <property name="default-height">600</property>
@@ -12,10 +12,10 @@
           <object class="GtkHeaderBar"/>
         </child>
         <child>
-          <object class="HdyPreferencesPage">
+          <object class="AdwPreferencesPage">
             <property name="vexpand">True</property>
             <child>
-              <object class="HdyPreferencesGroup">
+              <object class="AdwPreferencesGroup">
                 <child>
                   <object class="GtkStackSwitcher">
                     <property name="stack">stack</property>
@@ -25,7 +25,7 @@
               </object>
             </child>
             <child>
-              <object class="HdyPreferencesGroup">
+              <object class="AdwPreferencesGroup">
                 <child>
                   <object class="GtkStack" id="stack">
                     <property name="transition-type">crossfade</property>
@@ -63,9 +63,9 @@
               </object>
             </child>
             <child>
-              <object class="HdyPreferencesGroup">
+              <object class="AdwPreferencesGroup">
                 <child>
-                  <object class="HdyComboRow" id="presets_row">
+                  <object class="AdwComboRow" id="presets_row">
                     <property name="title">Preset</property>
                     <signal name="notify::selected-item" handler="preset_cb"/>
                     <property name="model">
@@ -79,7 +79,7 @@
               </object>
             </child>
             <child>
-              <object class="HdyPreferencesGroup">
+              <object class="AdwPreferencesGroup">
                 <child>
                   <object class="GtkFlowBox">
                     <property name="min-children-per-line">1</property>
