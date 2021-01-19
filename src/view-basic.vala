@@ -8,29 +8,29 @@ public class SpringAnimation.ViewBasic : Bin {
     public double precision { get; set; }
 
     [GtkChild]
-    private TransformBin scale_bin;
+    private unowned TransformBin scale_bin;
     [GtkChild]
-    private TransformBin htranslate_bin;
+    private unowned TransformBin htranslate_bin;
     [GtkChild]
-    private TransformBin rotate_bin;
+    private unowned TransformBin rotate_bin;
     [GtkChild]
-    private TransformBin vtranslate_bin;
+    private unowned TransformBin vtranslate_bin;
     [GtkChild]
-    private Gtk.Adjustment velocity;
+    private unowned Gtk.Adjustment velocity;
     [GtkChild]
-    private Gtk.ToggleButton info_btn;
+    private unowned Gtk.ToggleButton info_btn;
     [GtkChild]
-    private Gtk.Stack stack;
+    private unowned Gtk.Stack stack;
     [GtkChild]
-    private Gtk.DrawingArea darea;
+    private unowned Gtk.DrawingArea darea;
     [GtkChild]
-    private Gtk.Widget label_box;
+    private unowned Gtk.Widget label_box;
     [GtkChild]
-    private Gtk.Label duration_label;
+    private unowned Gtk.Label duration_label;
     [GtkChild]
-    private Gtk.Label min_label;
+    private unowned Gtk.Label min_label;
     [GtkChild]
-    private Gtk.Label max_label;
+    private unowned Gtk.Label max_label;
 
     private SpringAnimation? animation;
     private bool invert;

@@ -13,14 +13,14 @@ public class SpringAnimation.Window : Adw.ApplicationWindow {
     }
 
     [GtkChild]
-    private ViewBasic basic_view;
+    private unowned ViewBasic basic_view;
     [GtkChild]
-    private ViewInteractive interactive_view;
+    private unowned ViewInteractive interactive_view;
 
     [GtkChild]
-    private ListStore presets;
+    private unowned ListStore presets;
     [GtkChild]
-    private Adw.ComboRow presets_row;
+    private unowned Adw.ComboRow presets_row;
 
     public double damping { get; set; }
     public double mass { get; set; }

@@ -6,9 +6,9 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     public double precision { get; set; }
 
     [GtkChild]
-    private Gtk.Gesture drag_gesture;
+    private unowned Gtk.Gesture drag_gesture;
     [GtkChild]
-    private Gtk.Gesture swipe_gesture;
+    private unowned Gtk.Gesture swipe_gesture;
 
     private SpringAnimation? animation_x;
     private SpringAnimation? animation_y;
