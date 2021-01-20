@@ -1,4 +1,4 @@
-public class SpringAnimation.TransformBin : Bin {
+public class SpringAnimation.TransformBin : Adw.Bin {
     private Gsk.Transform? _transform;
     public Gsk.Transform? transform {
         get { return _transform; }

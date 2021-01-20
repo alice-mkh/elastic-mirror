@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/example/App/view-basic.ui")]
-public class SpringAnimation.ViewBasic : Bin {
+public class SpringAnimation.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
 
     public double damping { get; set; }

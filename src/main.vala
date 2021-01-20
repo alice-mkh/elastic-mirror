@@ -23,7 +23,6 @@ int main (string[] args) {
     });
 
     typeof (AdjustmentRow).ensure ();
-    typeof (Bin).ensure ();
     typeof (TransformBin).ensure ();
     typeof (ViewBasic).ensure ();
     typeof (ViewInteractive).ensure ();
