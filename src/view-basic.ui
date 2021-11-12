@@ -5,9 +5,6 @@
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
-        <style>
-          <class name="content"/>
-        </style>
         <child>
           <object class="GtkStack" id="stack">
             <property name="transition-type">crossfade</property>
@@ -104,7 +101,11 @@
                 <property name="child">
                   <object class="GtkOverlay">
                     <child>
-                      <object class="GtkDrawingArea" id="darea"/>
+                      <object class="GtkDrawingArea" id="darea">
+                        <style>
+                          <class name="chart"/>
+                        </style>
+                      </object>
                     </child>
                     <child type="overlay">
                       <object class="GtkBox" id="label_box">
@@ -149,9 +150,6 @@
               </object>
             </child>
           </object>
-        </child>
-        <child>
-          <object class="GtkSeparator"/>
         </child>
         <child>
           <object class="AdwSqueezer">

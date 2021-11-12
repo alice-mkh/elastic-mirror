@@ -200,6 +200,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     }
 
     private void draw_cb (Gtk.DrawingArea darea, Cairo.Context cr, int width, int height) {
+        bool dark = Adw.StyleManager.get_default ().dark;
         double x = 0;
         double y1 = transform_y (height, 0);
         double y2 = transform_y (height, 1);
@@ -235,7 +236,10 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
 
         var path = cr.copy_path ();
 
-        set_color_from_css (darea, cr, "yellow_1", 0.5);
+        if (dark)
+            set_color_from_css (darea, cr, "yellow_5", 0.25);
+        else
+            set_color_from_css (darea, cr, "yellow_1", 0.5);
 
         cr.line_to (x, height);
         cr.line_to (-1, height);
@@ -245,7 +249,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         cr.append_path (path);
 
         cr.set_line_width (2);
-        set_color_from_css (darea, cr, "yellow_5", 1);
+        set_color_from_css (darea, cr, dark ? "yellow_1" : "yellow_5", 1);
         cr.stroke ();
    }
 }
