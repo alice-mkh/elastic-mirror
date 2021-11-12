@@ -1,121 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <interface>
   <requires lib="gtk+" version="3.24"/>
-  <template class="SpringAnimationWindow" parent="AdwApplicationWindow">
+  <template class="SpringAnimationWindow" parent="GtkApplicationWindow">
     <property name="title">Spring Animations Demo</property>
     <property name="default-width">800</property>
     <property name="default-height">600</property>
+    <child type="titlebar">
+      <object class="GtkHeaderBar"/>
+    </child>
     <child>
-      <object class="GtkBox">
-        <property name="orientation">vertical</property>
+      <object class="AdwPreferencesPage">
         <child>
-          <object class="GtkHeaderBar"/>
+          <object class="AdwPreferencesGroup">
+            <child>
+              <object class="GtkStackSwitcher">
+                <property name="stack">stack</property>
+                <property name="halign">center</property>
+              </object>
+            </child>
+          </object>
         </child>
         <child>
-          <object class="AdwPreferencesPage">
-            <property name="vexpand">True</property>
+          <object class="AdwPreferencesGroup">
             <child>
-              <object class="AdwPreferencesGroup">
+              <object class="GtkStack" id="stack">
+                <property name="transition-type">crossfade</property>
+                <style>
+                  <class name="card"/>
+                </style>
                 <child>
-                  <object class="GtkStackSwitcher">
-                    <property name="stack">stack</property>
-                    <property name="halign">center</property>
-                  </object>
-                </child>
-              </object>
-            </child>
-            <child>
-              <object class="AdwPreferencesGroup">
-                <child>
-                  <object class="GtkStack" id="stack">
-                    <property name="transition-type">crossfade</property>
-                    <style>
-                      <class name="content"/>
-                    </style>
-                    <child>
-                      <object class="GtkStackPage">
-                        <property name="title">Basic</property>
-                        <property name="child">
-                          <object class="SpringAnimationViewBasic" id="basic_view">
-                            <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
-                            <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
-                            <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                            <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
-                          </object>
-                        </property>
+                  <object class="GtkStackPage">
+                    <property name="title">Basic</property>
+                    <property name="child">
+                      <object class="SpringAnimationViewBasic" id="basic_view">
+                        <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
+                        <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
+                        <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
+                        <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
                       </object>
-                    </child>
-                    <child>
-                      <object class="GtkStackPage">
-                        <property name="title">Interactive</property>
-                        <property name="child">
-                          <object class="SpringAnimationViewInteractive" id="interactive_view">
-                            <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
-                            <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
-                            <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                            <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
-                          </object>
-                        </property>
-                      </object>
-                    </child>
-                  </object>
-                </child>
-              </object>
-            </child>
-            <child>
-              <object class="AdwPreferencesGroup">
-                <child>
-                  <object class="AdwComboRow" id="presets_row">
-                    <property name="title">Preset</property>
-                    <signal name="notify::selected-item" handler="preset_cb"/>
-                    <property name="model">
-                      <object class="GListStore" id="presets"/>
                     </property>
-                    <property name="expression">
-                      <lookup name="name" type="SpringAnimationWindowPreset"/>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkStackPage">
+                    <property name="title">Interactive</property>
+                    <property name="child">
+                      <object class="SpringAnimationViewInteractive" id="interactive_view">
+                        <property name="damping"   bind-source="SpringAnimationWindow" bind-property="damping"   bind-flags="sync-create"/>
+                        <property name="mass"      bind-source="SpringAnimationWindow" bind-property="mass"      bind-flags="sync-create"/>
+                        <property name="stiffness" bind-source="SpringAnimationWindow" bind-property="stiffness" bind-flags="sync-create"/>
+                        <property name="precision" bind-source="SpringAnimationWindow" bind-property="precision" bind-flags="sync-create"/>
+                      </object>
                     </property>
                   </object>
                 </child>
               </object>
             </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwPreferencesGroup">
             <child>
-              <object class="AdwPreferencesGroup">
+              <object class="AdwComboRow" id="presets_row">
+                <property name="title">Preset</property>
+                <signal name="notify::selected-item" handler="preset_cb"/>
+                <property name="model">
+                  <object class="GListStore" id="presets"/>
+                </property>
+                <property name="expression">
+                  <lookup name="name" type="SpringAnimationWindowPreset"/>
+                </property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwPreferencesGroup">
+            <child>
+              <object class="GtkFlowBox">
+                <property name="min-children-per-line">1</property>
+                <property name="max-children-per-line">2</property>
+                <property name="selection-mode">none</property>
+                <property name="column-spacing">6</property>
+                <property name="row-spacing">6</property>
                 <child>
-                  <object class="GtkFlowBox">
-                    <property name="min-children-per-line">1</property>
-                    <property name="max-children-per-line">2</property>
-                    <property name="selection-mode">none</property>
+                  <object class="SpringAnimationAdjustmentRow">
+                    <property name="title">Damping</property>
+                    <property name="adjustment">damping</property>
+                    <property name="digits">1</property>
                     <style>
-                      <class name="content"/>
+                      <class name="card"/>
                     </style>
-                    <child>
-                      <object class="SpringAnimationAdjustmentRow">
-                        <property name="title">Damping</property>
-                        <property name="adjustment">damping</property>
-                        <property name="digits">1</property>
-                      </object>
-                    </child>
-                    <child>
-                      <object class="SpringAnimationAdjustmentRow">
-                        <property name="title">Mass</property>
-                        <property name="adjustment">mass</property>
-                        <property name="digits">1</property>
-                      </object>
-                    </child>
-                    <child>
-                      <object class="SpringAnimationAdjustmentRow">
-                        <property name="title">Stiffness</property>
-                        <property name="adjustment">stiffness</property>
-                        <property name="digits">1</property>
-                      </object>
-                    </child>
-                    <child>
-                      <object class="SpringAnimationAdjustmentRow">
-                        <property name="title">Precision</property>
-                        <property name="adjustment">precision</property>
-                        <property name="digits">4</property>
-                      </object>
-                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationAdjustmentRow">
+                    <property name="title">Mass</property>
+                    <property name="adjustment">mass</property>
+                    <property name="digits">1</property>
+                    <style>
+                      <class name="card"/>
+                    </style>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationAdjustmentRow">
+                    <property name="title">Stiffness</property>
+                    <property name="adjustment">stiffness</property>
+                    <property name="digits">1</property>
+                    <style>
+                      <class name="card"/>
+                    </style>
+                  </object>
+                </child>
+                <child>
+                  <object class="SpringAnimationAdjustmentRow">
+                    <property name="title">Precision</property>
+                    <property name="adjustment">precision</property>
+                    <property name="digits">4</property>
+                    <style>
+                      <class name="card"/>
+                    </style>
                   </object>
                 </child>
               </object>

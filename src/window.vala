@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/example/App/window.ui")]
-public class SpringAnimation.Window : Adw.ApplicationWindow {
+public class SpringAnimation.Window : Gtk.ApplicationWindow {
     public class Preset : Object {
         public string name { get; set; }
         public double damping { get; set; }
