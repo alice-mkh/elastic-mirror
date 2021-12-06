@@ -1,17 +1,17 @@
 [GtkTemplate (ui = "/org/example/App/view-interactive.ui")]
 public class SpringAnimation.ViewInteractive : TransformBin {
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double precision { get; set; }
+    public double damping { get; set; default = 10; }
+    public double mass { get; set; default = 1; }
+    public double stiffness { get; set; default = 100; }
+    public double precision { get; set; default = 0.001; }
 
     [GtkChild]
     private unowned Gtk.Gesture drag_gesture;
     [GtkChild]
     private unowned Gtk.Gesture swipe_gesture;
 
-    private SpringAnimation? animation_x;
-    private SpringAnimation? animation_y;
+    private Adw.SpringAnimation animation_x;
+    private Adw.SpringAnimation animation_y;
 
     private double start_x;
     private double start_y;
@@ -29,11 +29,8 @@ public class SpringAnimation.ViewInteractive : TransformBin {
         this.start_x = last_x;
         this.start_y = last_y;
 
-        if (animation_x != null)
-            animation_x.stop ();
-
-        if (animation_y != null)
-            animation_y.stop ();
+        animation_x.reset ();
+        animation_y.reset ();
 
         set_translation (this.start_x, this.start_y);
 
@@ -47,12 +44,6 @@ public class SpringAnimation.ViewInteractive : TransformBin {
 
     [GtkCallback]
     private void drag_cancel_cb () {
-        if (animation_x != null)
-            animation_x.stop ();
-
-        if (animation_y != null)
-            animation_y.stop ();
-
         animate (0, 0);
     }
 
@@ -60,34 +51,40 @@ public class SpringAnimation.ViewInteractive : TransformBin {
         child.cursor = new Gdk.Cursor.from_name ("grab", null);
 
         swipe_gesture.group (drag_gesture);
+
+        animation_x = new Adw.SpringAnimation (
+            child, 0, 0, new Adw.SpringParams.full (10, 1, 100),
+            new Adw.CallbackAnimationTarget (value => {
+                set_translation (animation_x.value, last_y);
+            })
+        );
+
+        animation_y = new Adw.SpringAnimation (
+            child, 0, 0, new Adw.SpringParams.full (10, 1, 100),
+            new Adw.CallbackAnimationTarget (value => {
+                set_translation (last_y, animation_y.value);
+            })
+        );
     }
 
     [GtkCallback]
     private void animate (double velocity_x, double velocity_y) {
         child.cursor = new Gdk.Cursor.from_name ("grab", null);
 
-        animation_x = new SpringAnimation (
-            child, last_x, 0, velocity_x, damping, mass, stiffness, precision
-        );
-        animation_x.notify["value"].connect (() => {
-            set_translation (animation_x.value, last_y);
-        });
-        animation_x.done.connect (() => {
-            animation_x = null;
-        });
+        animation_x.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
+        animation_y.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
 
-        animation_y = new SpringAnimation (
-            child, last_y, 0, velocity_y, damping, mass, stiffness, precision
-        );
-        animation_y.notify["value"].connect (() => {
-            set_translation (last_x, animation_y.value);
-        });
-        animation_y.done.connect (() => {
-            animation_y = null;
-        });
+        animation_x.epsilon = precision;
+        animation_y.epsilon = precision;
 
-        animation_x.start ();
-        animation_y.start ();
+        animation_x.value_from = last_x;
+        animation_y.value_from = last_y;
+
+        animation_x.initial_velocity = velocity_x;
+        animation_y.initial_velocity = velocity_y;
+
+        animation_x.play ();
+        animation_y.play ();
     }
 
     private void set_translation (double x, double y) {
@@ -97,12 +94,7 @@ public class SpringAnimation.ViewInteractive : TransformBin {
     }
 
     public void reset () {
-        if (animation_x != null)
-            animation_x.stop ();
-
-        if (animation_y != null)
-            animation_y.stop ();
-
-        set_translation (0, 0);
+        animation_x.skip ();
+        animation_y.skip ();
     }
 }

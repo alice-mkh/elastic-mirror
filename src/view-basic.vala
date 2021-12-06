@@ -32,7 +32,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     [GtkChild]
     private unowned Gtk.Label max_label;
 
-    private SpringAnimation? animation;
+    private Adw.SpringAnimation animation;
     private bool invert;
 
     private struct PlotPoint {
@@ -40,7 +40,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         double value;
     }
 
-    private SpringAnimation? plot_animation;
+    private Adw.SpringAnimation plot_animation;
     private PlotPoint[]? points;
     private int64 start_time;
     private int64 duration;
@@ -50,15 +50,29 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     construct {
         darea.set_draw_func (draw_cb);
 
+        animation = new Adw.SpringAnimation (
+            this, 0, 1,
+            new Adw.SpringParams.full (10, 1, 100),
+            new Adw.CallbackAnimationTarget (set_value)
+        );
+
+        plot_animation = new Adw.SpringAnimation (
+            this, 0, 1,
+            new Adw.SpringParams.full (10, 1, 100),
+            new Adw.CallbackAnimationTarget (value => {
+                add_plot_point (get_frame_clock ().get_frame_time (), value);
+            })
+        );
+
         set_value (0);
         reset ();
     }
 
     private void set_value (double value) {
-        float x = (float) lerp (-30, 30, value);
-        float y = (float) lerp (30, -30, value);
-        float s = float.max (0, (float) lerp (3, 1, value));
-        float r = (float) lerp (0, 90, value);
+        float x = (float) Adw.lerp (-30, 30, value);
+        float y = (float) Adw.lerp (30, -30, value);
+        float s = float.max (0, (float) Adw.lerp (3, 1, value));
+        float r = (float) Adw.lerp (0, 90, value);
 
         htranslate_bin.transform = new Gsk.Transform ().translate ({ x, 0 });
         vtranslate_bin.transform = new Gsk.Transform ().translate ({ 0, y });
@@ -90,8 +104,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     }
 
     private void run_plot () {
-        if (plot_animation != null)
-            plot_animation.stop ();
+        plot_animation.reset ();
 
         points = {};
 
@@ -101,61 +114,31 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         set_max (1);
         add_plot_point (start_time, 0);
 
-        plot_animation = new SpringAnimation (
-            this,
-            0, 1,
-            velocity.value,
-            damping,
-            mass,
-            stiffness,
-            precision
-        );
-        plot_animation.notify["value"].connect (() => {
-            add_plot_point (get_frame_clock ().get_frame_time (), plot_animation.value);
-        });
-        plot_animation.done.connect (() => {
-            plot_animation = null;
-        });
+        plot_animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
+        plot_animation.initial_velocity = velocity.value;
+        plot_animation.epsilon = precision;
 
-        if (plot_animation.estimated_duration.is_infinity () != 0) {
+        if (plot_animation.estimated_duration == uint.MAX) {
             duration = -1;
             duration_label.label = "Duration: ∞";
         } else {
-            duration = (int64) (plot_animation.estimated_duration * 1000000);
+            duration = (int64) (plot_animation.estimated_duration * 1000);
             duration_label.label = "Duration: %.0lfms".printf (duration / 1000.0);
         }
 
-        plot_animation.start ();
+        plot_animation.play ();
 
         label_box.opacity = 1;
     }
 
     private void run_basic () {
-        double value = invert ? 1 : 0;
+        animation.value_from = animation.value;
+        animation.value_to = invert ? 0 : 1;
+        animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
+        animation.initial_velocity = velocity.value;
+        animation.epsilon = precision;
 
-        if (animation != null) {
-            value = animation.value;
-            animation.stop ();
-        }
-
-        animation = new SpringAnimation (
-            this,
-            value,
-            invert ? 0 : 1,
-            velocity.value,
-            damping,
-            mass,
-            stiffness,
-            precision
-        );
-        animation.notify["value"].connect (() => {
-            set_value (animation.value);
-        });
-        animation.done.connect (() => {
-            animation = null;
-        });
-
-        animation.start ();
+        animation.play ();
 
         invert = !invert;
     }
@@ -170,10 +153,8 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
 
     [GtkCallback]
     public void reset () {
-        if (animation != null)
-            animation.stop ();
-        if (plot_animation != null)
-            plot_animation.stop ();
+        animation.reset ();
+        plot_animation.reset ();
 
         points = null;
         min = 0;
@@ -226,7 +207,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
 
         cr.new_path ();
 
-        int64 d = duration < 0 ? 10000000 : duration;
+        int64 d = duration < 0 ? 1000 : duration;
 
         foreach (var point in points) {
             x = (double) point.time * width / d;

@@ -1,7 +1,6 @@
 spring_animation_sources = [
   'adjustment-row.vala',
   'main.vala',
-  'spring-animation.vala',
   'transform-bin.vala',
   'view-basic.vala',
   'view-interactive.vala',
