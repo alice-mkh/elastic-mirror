@@ -97,8 +97,17 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="title">Damping</property>
-                    <property name="adjustment">damping</property>
                     <property name="digits">1</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">200</property>
+                        <property name="value" bind-source="SpringEditorWindow" bind-property="damping" bind-flags="bidirectional"/>
+                        <property name="step-increment">1</property>
+                        <property name="page-increment">10</property>
+                        <signal name="value-changed" handler="reset"/>
+                      </object>
+                    </property>
                     <style>
                       <class name="card"/>
                     </style>
@@ -107,8 +116,17 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="title">Mass</property>
-                    <property name="adjustment">mass</property>
                     <property name="digits">1</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">10</property>
+                        <property name="value" bind-source="SpringEditorWindow" bind-property="mass" bind-flags="bidirectional"/>
+                        <property name="step-increment">1</property>
+                        <property name="page-increment">10</property>
+                        <signal name="value-changed" handler="reset"/>
+                      </object>
+                    </property>
                     <style>
                       <class name="card"/>
                     </style>
@@ -117,8 +135,17 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="title">Stiffness</property>
-                    <property name="adjustment">stiffness</property>
                     <property name="digits">1</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0</property>
+                        <property name="upper">400</property>
+                        <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
+                        <property name="step-increment">1</property>
+                        <property name="page-increment">10</property>
+                        <signal name="value-changed" handler="reset"/>
+                      </object>
+                    </property>
                     <style>
                       <class name="card"/>
                     </style>
@@ -127,8 +154,17 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="title">Precision</property>
-                    <property name="adjustment">precision</property>
                     <property name="digits">4</property>
+                    <property name="adjustment">
+                      <object class="GtkAdjustment">
+                        <property name="lower">0.0001</property>
+                        <property name="upper">0.01</property>
+                        <property name="value" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="bidirectional"/>
+                        <property name="step-increment">0.001</property>
+                        <property name="page-increment">0.1</property>
+                        <signal name="value-changed" handler="reset"/>
+                      </object>
+                    </property>
                     <style>
                       <class name="card"/>
                     </style>
@@ -141,38 +177,6 @@
       </object>
     </property>
   </template>
-  <object class="GtkAdjustment" id="damping">
-    <property name="lower">0</property>
-    <property name="upper">200</property>
-    <property name="value" bind-source="SpringEditorWindow" bind-property="damping" bind-flags="bidirectional"/>
-    <property name="step-increment">1</property>
-    <property name="page-increment">10</property>
-    <signal name="value-changed" handler="reset"/>
-  </object>
-  <object class="GtkAdjustment" id="mass">
-    <property name="lower">0</property>
-    <property name="upper">10</property>
-    <property name="value" bind-source="SpringEditorWindow" bind-property="mass" bind-flags="bidirectional"/>
-    <property name="step-increment">1</property>
-    <property name="page-increment">10</property>
-    <signal name="value-changed" handler="reset"/>
-  </object>
-  <object class="GtkAdjustment" id="stiffness">
-    <property name="lower">0</property>
-    <property name="upper">400</property>
-    <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
-    <property name="step-increment">1</property>
-    <property name="page-increment">10</property>
-    <signal name="value-changed" handler="reset"/>
-  </object>
-  <object class="GtkAdjustment" id="precision">
-    <property name="lower">0.0001</property>
-    <property name="upper">0.01</property>
-    <property name="value" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="bidirectional"/>
-    <property name="step-increment">0.001</property>
-    <property name="page-increment">0.1</property>
-    <signal name="value-changed" handler="reset"/>
-  </object>
   <menu id="primary_menu">
     <section>
       <item>
