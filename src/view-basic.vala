@@ -2,10 +2,10 @@
 public class SpringAnimation.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
 
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double precision { get; set; }
+    public double damping { get; set; default = 10; }
+    public double mass { get; set; default = 1; }
+    public double stiffness { get; set; default = 100; }
+    public double precision { get; set; default = 0.001; }
 
     [GtkChild]
     private unowned TransformBin scale_bin;
@@ -41,6 +41,7 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     }
 
     private Adw.SpringAnimation plot_animation;
+    private PlotPoint[]? calculated_points;
     private PlotPoint[]? points;
     private int64 start_time;
     private int64 duration;
@@ -95,24 +96,18 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         points += point;
 
         darea.queue_draw ();
-
-        if (value < min)
-            set_min (value);
-
-        if (value > max)
-            set_max (value);
     }
 
-    private void run_plot () {
+    private void prepare_plot () {
         plot_animation.reset ();
 
-        points = {};
+        calculated_points = {};
 
-        start_time = get_frame_clock ().get_frame_time ();
+        if (mass == 0)
+            return;
 
-        set_min (0);
-        set_max (1);
-        add_plot_point (start_time, 0);
+        min = 0;
+        max = 1;
 
         plot_animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
         plot_animation.initial_velocity = velocity.value;
@@ -121,14 +116,45 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         if (plot_animation.estimated_duration == uint.MAX) {
             duration = -1;
             duration_label.label = "Duration: ∞";
+
+            label_box.opacity = 0;
         } else {
             duration = (int64) (plot_animation.estimated_duration * 1000);
             duration_label.label = "Duration: %.0lfms".printf (duration / 1000.0);
+
+            int n_points = int.min ((int) duration / 10000, 1000);
+            for (int i = 0; i <= n_points; i++) {
+                uint t = (uint) Math.round ((double) i * plot_animation.estimated_duration / n_points);
+                double value = plot_animation.calculate_value (t);
+                int64 time = (int64) t * 1000;
+
+                PlotPoint point = { time, value };
+                calculated_points += point;
+
+                if (value < min)
+                    min = value;
+
+                if (value > max)
+                    max = value;
+            }
+
+            label_box.opacity = 1;
         }
 
-        plot_animation.play ();
+        set_min (min);
+        set_max (max);
 
-        label_box.opacity = 1;
+        darea.queue_draw ();
+    }
+
+    private void run_plot () {
+        points = {};
+
+        add_plot_point (start_time, 0);
+
+        start_time = get_frame_clock ().get_frame_time ();
+
+        plot_animation.play ();
     }
 
     private void run_basic () {
@@ -156,12 +182,9 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
         animation.reset ();
         plot_animation.reset ();
 
-        points = null;
-        min = 0;
-        max = 1;
+        points = {};
 
-        label_box.opacity = 0;
-        darea.queue_draw ();
+        prepare_plot ();
     }
 
     [GtkCallback]
@@ -183,31 +206,25 @@ public class SpringAnimation.ViewBasic : Adw.Bin {
     private void draw_cb (Gtk.DrawingArea darea, Cairo.Context cr, int width, int height) {
         bool dark = Adw.StyleManager.get_default ().dark;
         double x = 0;
-        double y1 = transform_y (height, 0);
-        double y2 = transform_y (height, 1);
 
         cr.set_line_width (1);
-        cr.save ();
-        cr.set_dash ({ 4, 2 }, 0);
-        cr.translate(0, 0.5);
 
         set_color_from_css (darea, cr, "borders", 1);
 
-        cr.move_to (0, y1);
-        cr.line_to (width, y1);
+        int64 d = duration < 0 ? 1000 : duration;
 
-        cr.move_to (0, y2);
-        cr.line_to (width, y2);
+        foreach (var point in calculated_points) {
+            x = (double) point.time * width / d;
+
+            cr.line_to (x, transform_y (height, point.value));
+        }
 
         cr.stroke ();
-        cr.restore ();
 
         if (points == null)
             return;
 
         cr.new_path ();
-
-        int64 d = duration < 0 ? 1000 : duration;
 
         foreach (var point in points) {
             x = (double) point.time * width / d;
