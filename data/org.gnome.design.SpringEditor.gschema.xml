@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="spring-editor">
   <schema id="org.gnome.design.SpringEditor" path="/org/gnome/design/SpringEditor/">
-
+    <key name='use-damping' type='b'>
+      <default>false</default>
+      <summary>Use Damping</summary>
+      <description>Whether to use damping instead of damping ratio.</description>
+    </key>
   </schema>
 </schemalist>

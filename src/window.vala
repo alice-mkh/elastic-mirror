@@ -24,23 +24,34 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     [GtkChild]
     private unowned Adw.ComboRow presets_row;
 
+    public bool use_damping { get; set; }
+
     public double damping { get; set; }
+    public double damping_ratio { get; set; }
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double precision { get; set; }
+
+    public double upper_damping { get; set; }
+
+    private Settings settings;
 
     public Window (Gtk.Application app) {
         Object (application: app);
     }
 
     static construct {
+        typeof (AdjustmentRow).ensure ();
         typeof (Preset).ensure ();
         typeof (ViewBasic).ensure ();
         typeof (ViewInteractive).ensure ();
-        typeof (AdjustmentRow).ensure ();
     }
 
     construct {
+        settings = new Settings ("org.gnome.design.SpringEditor");
+
+        settings.bind ("use-damping", this, "use-damping", GET);
+
         presets.append (new Preset (10,  1, 100, 0.001, "Default (Core Animation)"));
         presets.append (new Preset (26,  1, 170, 0.001, "Default (react-spring)"));
         presets.append (new Preset (14,  1, 120, 0.001, "Gentle"));
@@ -50,16 +61,25 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         presets.append (new Preset (120, 1, 280, 0.001, "Molasses"));
 
         preset_cb ();
+
+        notify["damping"].connect (reset);
+        notify["damping-ratio"].connect (reset);
+        notify["mass"].connect (reset);
+        notify["stiffness"].connect (reset);
+        notify["precision"].connect (reset);
     }
 
     [GtkCallback]
     private void reset () {
+        sync_damping ();
+
         basic_view.reset ();
         interactive_view.reset ();
     }
 
     private void apply_preset (Preset preset) {
         damping = preset.damping;
+        damping_ratio = damping_to_damping_ratio (preset.damping, preset.mass, preset.stiffness);
         mass = preset.mass;
         stiffness = preset.stiffness;
         precision = preset.precision;
@@ -68,5 +88,29 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     [GtkCallback]
     private void preset_cb () {
         apply_preset (presets_row.selected_item as Preset);
+    }
+
+    private void sync_damping () {
+        upper_damping = damping_ratio_to_damping (1.5, mass, stiffness);
+
+        if (use_damping) {
+            damping = double.min (damping, upper_damping);
+            damping_ratio = damping_to_damping_ratio (damping, mass, stiffness);
+        } else {
+            damping_ratio = double.min (damping_ratio, 1.5);
+            damping = damping_ratio_to_damping (damping_ratio, mass, stiffness);
+        }
+    }
+
+    private double damping_to_damping_ratio (double damping, double mass, double stiffness) {
+        double critical_damping = 2 * Math.sqrt (mass * stiffness);
+
+        return damping / critical_damping;
+    }
+
+    private double damping_ratio_to_damping (double damping_ratio, double mass, double stiffness) {
+        double critical_damping = 2 * Math.sqrt (mass * stiffness);
+
+        return damping_ratio * critical_damping;
     }
 }

@@ -2,6 +2,7 @@ spring_editor_sources = [
   'adjustment-row.vala',
   'application.vala',
   'main.vala',
+  'preferences-window.vala',
   'transform-bin.vala',
   'view-basic.vala',
   'view-interactive.vala',

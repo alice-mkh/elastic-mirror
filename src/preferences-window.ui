@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="Adw" version="1.0"/>
+  <template class="SpringEditorPreferencesWindow" parent="AdwPreferencesWindow">
+    <property name="search-enabled">False</property>
+    <property name="default-height">-1</property>
+    <child>
+      <object class="AdwPreferencesPage">
+        <child>
+          <object class="AdwPreferencesGroup">
+            <child>
+              <object class="AdwActionRow">
+                <property name="title">Use Damping</property>
+                <property name="activatable-widget">damping_switch</property>
+                <child type="suffix">
+                  <object class="GtkSwitch" id="damping_switch">
+                    <property name="valign">center</property>
+                    <property name="action-name">preferences.use-damping</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

@@ -185,6 +185,8 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
     [GtkCallback]
     public void reset () {
+        animation.value_from = invert ? 1 : 0;
+
         animation.reset ();
         plot_animation.reset ();
 

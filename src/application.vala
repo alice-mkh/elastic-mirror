@@ -18,7 +18,7 @@ public class SpringEditor.Application : Adw.Application {
     public override void activate () {
         base.activate ();
 
-        var win = this.active_window ?? new SpringEditor.Window (this);
+        var win = this.active_window ?? new Window (this);
 
         win.present ();
     }
@@ -42,6 +42,8 @@ public class SpringEditor.Application : Adw.Application {
     }
 
     private void on_preferences_action () {
-        message ("app.preferences action activated");
+        var win = new PreferencesWindow (this.active_window);
+
+        win.present ();
     }
 }
