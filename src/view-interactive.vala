@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-interactive.ui")]
-public class SpringAnimation.ViewInteractive : TransformBin {
+public class SpringEditor.ViewInteractive : TransformBin {
     public double damping { get; set; default = 10; }
     public double mass { get; set; default = 1; }
     public double stiffness { get; set; default = 100; }

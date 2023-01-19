@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
-public class SpringAnimation.Window : Gtk.ApplicationWindow {
+public class SpringEditor.Window : Gtk.ApplicationWindow {
     public class Preset : Object {
         public string name { get; set; }
         public double damping { get; set; }

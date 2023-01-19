@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <interface>
   <requires lib="gtk+" version="3.24"/>
-  <template class="SpringAnimationAdjustmentRow" parent="AdwBin">
+  <template class="SpringEditorAdjustmentRow" parent="AdwBin">
     <property name="hexpand-set">True</property>
     <child>
       <object class="GtkGrid">
@@ -19,7 +19,7 @@
             <property name="ellipsize">end</property>
             <property name="xalign">0</property>
             <binding name="label">
-              <lookup name="title">SpringAnimationAdjustmentRow</lookup>
+              <lookup name="title">SpringEditorAdjustmentRow</lookup>
             </binding>
             <style>
               <class name="title"/>
@@ -31,10 +31,10 @@
             <property name="valign">center</property>
             <property name="margin-end">12</property>
             <binding name="adjustment">
-              <lookup name="adjustment">SpringAnimationAdjustmentRow</lookup>
+              <lookup name="adjustment">SpringEditorAdjustmentRow</lookup>
             </binding>
             <binding name="digits">
-              <lookup name="digits">SpringAnimationAdjustmentRow</lookup>
+              <lookup name="digits">SpringEditorAdjustmentRow</lookup>
             </binding>
             <layout>
               <property name="column">1</property>
@@ -45,7 +45,7 @@
           <object class="GtkScale">
             <property name="valign">center</property>
             <binding name="adjustment">
-              <lookup name="adjustment">SpringAnimationAdjustmentRow</lookup>
+              <lookup name="adjustment">SpringEditorAdjustmentRow</lookup>
             </binding>
             <layout>
               <property name="column">0</property>

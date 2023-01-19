@@ -1,5 +1,5 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-basic.ui")]
-public class SpringAnimation.ViewBasic : Adw.Bin {
+public class SpringEditor.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
 
     public double damping { get; set; default = 10; }
