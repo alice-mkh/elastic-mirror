@@ -1,7 +1,7 @@
 using SpringAnimation;
 
 int main (string[] args) {
-    var app = new Adw.Application ("org.example.App", ApplicationFlags.FLAGS_NONE);
+    var app = new Adw.Application ("org.gnome.design.SpringEditor", ApplicationFlags.FLAGS_NONE);
 
     app.activate.connect (() => {
         var win = app.active_window ?? new SpringAnimation.Window (app);

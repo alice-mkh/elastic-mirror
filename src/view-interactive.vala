@@ -1,4 +1,4 @@
-[GtkTemplate (ui = "/org/example/App/view-interactive.ui")]
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-interactive.ui")]
 public class SpringAnimation.ViewInteractive : TransformBin {
     public double damping { get; set; default = 10; }
     public double mass { get; set; default = 1; }

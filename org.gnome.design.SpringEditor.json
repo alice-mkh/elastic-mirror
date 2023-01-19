@@ -1,5 +1,5 @@
 {
-    "app-id" : "org.example.App",
+    "app-id" : "org.gnome.design.SpringEditor",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "master",
     "sdk" : "org.gnome.Sdk",
@@ -25,7 +25,7 @@
         "*.a"
     ],
     "modules" : [
-        {
+    	{
             "name" : "spring-animation",
             "builddir" : true,
             "buildsystem" : "meson",

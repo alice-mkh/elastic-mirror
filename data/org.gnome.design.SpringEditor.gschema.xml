@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="spring-animation">
-	<schema id="org.example.App" path="/org/example/App/">
+	<schema id="org.gnome.design.SpringEditor" path="/org/gnome/design/SpringEditor/">
+
 	</schema>
 </schemalist>

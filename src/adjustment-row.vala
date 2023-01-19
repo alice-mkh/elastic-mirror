@@ -1,4 +1,4 @@
-[GtkTemplate (ui = "/org/example/App/adjustment-row.ui")]
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/adjustment-row.ui")]
 public class SpringAnimation.AdjustmentRow : Adw.Bin {
     public string title { get; set; }
     public Gtk.Adjustment adjustment { get; set; }

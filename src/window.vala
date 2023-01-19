@@ -1,4 +1,4 @@
-[GtkTemplate (ui = "/org/example/App/window.ui")]
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringAnimation.Window : Gtk.ApplicationWindow {
     public class Preset : Object {
         public string name { get; set; }

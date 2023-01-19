@@ -1,4 +1,4 @@
-[GtkTemplate (ui = "/org/example/App/view-basic.ui")]
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-basic.ui")]
 public class SpringAnimation.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
 
