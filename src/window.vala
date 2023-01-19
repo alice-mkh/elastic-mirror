@@ -1,3 +1,5 @@
+// This file is part of Spring Editor. License: GPL-3.0+.
+
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringEditor.Window : Gtk.ApplicationWindow {
     public class Preset : Object {
@@ -33,6 +35,9 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
     static construct {
         typeof (Preset).ensure ();
+        typeof (ViewBasic).ensure ();
+        typeof (ViewInteractive).ensure ();
+        typeof (AdjustmentRow).ensure ();
     }
 
     construct {

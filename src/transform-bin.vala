@@ -1,3 +1,5 @@
+// This file is part of Spring Editor. License: GPL-3.0+.
+
 public class SpringEditor.TransformBin : Adw.Bin {
     private Gsk.Transform? _transform;
     public Gsk.Transform? transform {

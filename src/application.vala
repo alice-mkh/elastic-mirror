@@ -1,0 +1,47 @@
+// This file is part of Spring Editor. License: GPL-3.0+.
+
+public class SpringEditor.Application : Adw.Application {
+    public Application () {
+        Object (application_id: "org.gnome.design.SpringEditor", flags: ApplicationFlags.FLAGS_NONE);
+    }
+
+    construct {
+        ActionEntry[] action_entries = {
+            { "about", this.on_about_action },
+            { "preferences", this.on_preferences_action },
+            { "quit", this.quit }
+        };
+        this.add_action_entries (action_entries, this);
+        this.set_accels_for_action ("app.quit", {"<primary>q"});
+    }
+
+    public override void activate () {
+        base.activate ();
+
+        var win = this.active_window ?? new SpringEditor.Window (this);
+
+        win.present ();
+    }
+
+    private void on_about_action () {
+        string[] developers = { "Alexander Mikhaylenko" };
+        string[] designers = { "Tobias Bernard" };
+
+        var about = new Adw.AboutWindow () {
+            transient_for = this.active_window,
+            application_name = "Spring Editor",
+            application_icon = "org.gnome.design.SpringEditor",
+            developer_name = "Alexander Mikhaylenko",
+            version = "0.1.0",
+            developers = developers,
+            designers = designers,
+            copyright = "© 2021-2023 Alexander Mikhaylenko",
+        };
+
+        about.present ();
+    }
+
+    private void on_preferences_action () {
+        message ("app.preferences action activated");
+    }
+}

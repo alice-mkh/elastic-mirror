@@ -1,3 +1,5 @@
+// This file is part of Spring Editor. License: GPL-3.0+.
+
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-basic.ui")]
 public class SpringEditor.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
@@ -67,6 +69,10 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
         set_value (0);
         reset ();
+    }
+
+    static construct {
+        typeof (TransformBin).ensure ();
     }
 
     private void set_value (double value) {

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="spring-editor">
-	<schema id="org.gnome.design.SpringEditor" path="/org/gnome/design/SpringEditor/">
+  <schema id="org.gnome.design.SpringEditor" path="/org/gnome/design/SpringEditor/">
 
-	</schema>
+  </schema>
 </schemalist>
