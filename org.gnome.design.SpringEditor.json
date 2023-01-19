@@ -3,7 +3,7 @@
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "master",
     "sdk" : "org.gnome.Sdk",
-    "command" : "spring-animation",
+    "command" : "spring-editor",
     "finish-args" : [
         "--share=network",
         "--share=ipc",
@@ -26,13 +26,13 @@
     ],
     "modules" : [
     	{
-            "name" : "spring-animation",
+            "name" : "spring-editor",
             "builddir" : true,
             "buildsystem" : "meson",
             "sources" : [
                 {
-                    "type" : "git",
-                    "url" : "file:///home/alexm/Projects/spring-animation"
+                    "type" : "dir",
+                    "path" : "."
                 }
             ]
         }

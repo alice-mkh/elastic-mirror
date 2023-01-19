@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk+" version="3.24"/>
   <template class="SpringEditorWindow" parent="GtkApplicationWindow">
-    <property name="title">Spring Animations Demo</property>
+    <property name="title">Spring Editor</property>
     <property name="default-width">800</property>
     <child type="titlebar">
       <object class="GtkHeaderBar"/>

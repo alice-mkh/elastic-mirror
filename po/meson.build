@@ -1,1 +1,1 @@
-i18n.gettext('spring-animation', preset: 'glib')
+i18n.gettext('spring-editor', preset: 'glib')
