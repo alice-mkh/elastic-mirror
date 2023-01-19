@@ -4,7 +4,7 @@
   <template class="SpringEditorWindow" parent="GtkApplicationWindow">
     <property name="title">Spring Editor</property>
     <property name="default-width">800</property>
-    <child type="titlebar">
+    <property name="titlebar">
       <object class="GtkHeaderBar">
         <child type="end">
           <object class="GtkMenuButton">
@@ -13,8 +13,8 @@
           </object>
         </child>
       </object>
-    </child>
-    <child>
+    </property>
+    <property name="child">
       <object class="AdwPreferencesPage">
         <child>
           <object class="AdwPreferencesGroup">
@@ -139,7 +139,7 @@
           </object>
         </child>
       </object>
-    </child>
+    </property>
   </template>
   <object class="GtkAdjustment" id="damping">
     <property name="lower">0</property>

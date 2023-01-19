@@ -105,14 +105,14 @@
                 <property name="name">info</property>
                 <property name="child">
                   <object class="GtkOverlay">
-                    <child>
+                    <property name="child">
                       <object class="GtkDrawingArea" id="darea">
                         <property name="height-request">320</property>
                         <style>
                           <class name="chart"/>
                         </style>
                       </object>
-                    </child>
+                    </property>
                     <child type="overlay">
                       <object class="GtkBox" id="label_box">
                         <property name="valign">end</property>
