@@ -2,7 +2,8 @@
   border-radius: 12px;
 }
 
-.demo-grid flowboxchild {
+.demo-grid flowboxchild,
+.property-grid flowboxchild {
   padding: 0;
 }
 

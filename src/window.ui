@@ -86,11 +86,14 @@
           <object class="AdwPreferencesGroup">
             <child>
               <object class="GtkFlowBox">
+                <style>
+                  <class name="property-grid"/>
+                </style>
                 <property name="min-children-per-line">1</property>
                 <property name="max-children-per-line">2</property>
                 <property name="selection-mode">none</property>
-                <property name="column-spacing">6</property>
-                <property name="row-spacing">6</property>
+                <property name="column-spacing">12</property>
+                <property name="row-spacing">12</property>
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="title">Damping</property>
