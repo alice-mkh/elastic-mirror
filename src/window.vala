@@ -69,6 +69,12 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         notify["precision"].connect (reset);
     }
 
+    protected override void snapshot (Gtk.Snapshot snapshot) {
+        base.snapshot (snapshot);
+
+        interactive_view.snapshot_toplevel (this, snapshot);
+    }
+
     [GtkCallback]
     private void reset () {
         sync_damping ();

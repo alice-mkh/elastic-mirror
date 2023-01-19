@@ -99,4 +99,42 @@ public class SpringEditor.ViewInteractive : TransformBin {
         animation_x.skip ();
         animation_y.skip ();
     }
+
+    private bool is_child_out_of_bounds () {
+        double width = get_width ();
+        double height = get_height ();
+
+        if (last_x < -width / 2)
+            return true;
+        if (last_x > width / 2)
+            return true;
+        if (last_y < -height / 2)
+            return true;
+        if (last_y > height / 2)
+            return true;
+
+        return false;
+    }
+
+    protected override void snapshot (Gtk.Snapshot snapshot) {
+        if (!is_child_out_of_bounds ())
+            snapshot_child (child, snapshot);
+    }
+
+    public void snapshot_toplevel (Gtk.Widget toplevel, Gtk.Snapshot snapshot) {
+        Graphene.Matrix matrix;
+
+        if (!is_child_out_of_bounds ())
+            return;
+
+        if (!compute_transform (toplevel, out matrix))
+            return;
+
+        snapshot.save ();
+        snapshot.transform_matrix (matrix);
+
+        snapshot_child (child, snapshot);
+
+        snapshot.restore ();
+    }
 }
