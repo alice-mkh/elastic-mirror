@@ -25,6 +25,8 @@
             <child>
               <object class="GtkStack" id="stack">
                 <property name="transition-type">crossfade</property>
+                <property name="vhomogeneous">False</property>
+                <property name="interpolate-size">True</property>
                 <style>
                   <class name="card"/>
                 </style>
