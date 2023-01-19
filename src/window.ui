@@ -99,7 +99,8 @@
                 <child>
                   <object class="GtkFlowBoxChild">
                     <property name="visible" bind-source="SpringEditorWindow" bind-property="use-damping" bind-flags="sync-create"/>
-                     <property name="child">
+                    <property name="focusable">False</property>
+                    <property name="child">
                       <object class="SpringEditorAdjustmentRow">
                         <property name="title">Damping</property>
                         <property name="digits">1</property>
@@ -121,8 +122,9 @@
                 </child>
                 <child>
                   <object class="GtkFlowBoxChild">
-                     <property name="visible" bind-source="SpringEditorWindow" bind-property="use-damping" bind-flags="sync-create|invert-boolean"/>
-                     <property name="child">
+                    <property name="visible" bind-source="SpringEditorWindow" bind-property="use-damping" bind-flags="sync-create|invert-boolean"/>
+                    <property name="focusable">False</property>
+                    <property name="child">
                       <object class="SpringEditorAdjustmentRow">
                         <property name="title">Damping Ratio</property>
                         <property name="digits">2</property>
@@ -143,58 +145,73 @@
                   </object>
                 </child>
                 <child>
-                  <object class="SpringEditorAdjustmentRow">
-                    <property name="title">Mass</property>
-                    <property name="digits">1</property>
-                    <property name="adjustment">
-                      <object class="GtkAdjustment">
-                        <property name="lower">0.1</property>
-                        <property name="upper">10</property>
-                        <property name="value" bind-source="SpringEditorWindow" bind-property="mass" bind-flags="bidirectional"/>
-                        <property name="step-increment">0.1</property>
-                        <property name="page-increment">0.5</property>
+                  <object class="GtkFlowBoxChild">
+                    <property name="focusable">False</property>
+                    <property name="child">
+                      <object class="SpringEditorAdjustmentRow">
+                        <property name="title">Mass</property>
+                        <property name="digits">1</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">0.1</property>
+                            <property name="upper">10</property>
+                            <property name="value" bind-source="SpringEditorWindow" bind-property="mass" bind-flags="bidirectional"/>
+                            <property name="step-increment">0.1</property>
+                            <property name="page-increment">0.5</property>
+                          </object>
+                        </property>
+                        <style>
+                          <class name="card"/>
+                        </style>
                       </object>
                     </property>
-                    <style>
-                      <class name="card"/>
-                    </style>
                   </object>
                 </child>
                 <child>
-                  <object class="SpringEditorAdjustmentRow">
-                    <property name="title">Stiffness</property>
-                    <property name="digits">1</property>
-                    <property name="adjustment">
-                      <object class="GtkAdjustment">
-                        <property name="lower">0</property>
-                        <property name="upper">400</property>
-                        <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
-                        <property name="step-increment">1</property>
-                        <property name="page-increment">5</property>
+                  <object class="GtkFlowBoxChild">
+                    <property name="focusable">False</property>
+                    <property name="child">
+                      <object class="SpringEditorAdjustmentRow">
+                        <property name="title">Stiffness</property>
+                        <property name="digits">1</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">0</property>
+                            <property name="upper">400</property>
+                            <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
+                            <property name="step-increment">1</property>
+                            <property name="page-increment">5</property>
+                          </object>
+                        </property>
+                        <style>
+                          <class name="card"/>
+                        </style>
                       </object>
                     </property>
-                    <style>
-                      <class name="card"/>
-                    </style>
                   </object>
                 </child>
                 <child>
-                  <object class="SpringEditorAdjustmentRow">
-                    <property name="title">Precision</property>
-                    <property name="digits">4</property>
-                    <property name="adjustment">
-                      <object class="GtkAdjustment">
-                        <property name="lower">0.0001</property>
-                        <property name="upper">0.01</property>
-                        <property name="value" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="bidirectional"/>
-                        <property name="step-increment">0.001</property>
-                        <property name="page-increment">0.1</property>
-                        <signal name="value-changed" handler="reset"/>
+                  <object class="GtkFlowBoxChild">
+                    <property name="focusable">False</property>
+                    <property name="child">
+                      <object class="SpringEditorAdjustmentRow">
+                        <property name="title">Precision</property>
+                        <property name="digits">4</property>
+                        <property name="adjustment">
+                          <object class="GtkAdjustment">
+                            <property name="lower">0.0001</property>
+                            <property name="upper">0.01</property>
+                            <property name="value" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="bidirectional"/>
+                            <property name="step-increment">0.001</property>
+                            <property name="page-increment">0.1</property>
+                            <signal name="value-changed" handler="reset"/>
+                          </object>
+                        </property>
+                        <style>
+                          <class name="card"/>
+                        </style>
                       </object>
                     </property>
-                    <style>
-                      <class name="card"/>
-                    </style>
                   </object>
                 </child>
               </object>
