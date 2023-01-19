@@ -4,7 +4,6 @@
   <template class="SpringAnimationWindow" parent="GtkApplicationWindow">
     <property name="title">Spring Animations Demo</property>
     <property name="default-width">800</property>
-    <property name="default-height">600</property>
     <child type="titlebar">
       <object class="GtkHeaderBar"/>
     </child>
