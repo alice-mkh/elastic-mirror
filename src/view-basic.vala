@@ -199,6 +199,11 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         stack.visible_child_name = info_btn.active ? "info" : "basic";
     }
 
+    private void set_color_from_fg (Gtk.Widget widget, Cairo.Context cr, double alpha_multiplier) {
+        Gdk.RGBA rgba = darea.get_color ();
+        cr.set_source_rgba (rgba.red, rgba.green, rgba.blue, rgba.alpha * alpha_multiplier);
+    }
+
     private void set_color_from_css (Gtk.Widget widget, Cairo.Context cr, string name, double alpha_multiplier) {
         Gdk.RGBA rgba = { 0, 0, 0, 1 };
         darea.get_style_context ().lookup_color (name, out rgba);
@@ -212,11 +217,12 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
     private void draw_cb (Gtk.DrawingArea darea, Cairo.Context cr, int width, int height) {
         bool dark = Adw.StyleManager.get_default ().dark;
+        bool hc = Adw.StyleManager.get_default ().high_contrast;
         double x = 0;
 
         cr.set_line_width (1);
 
-        set_color_from_css (darea, cr, "borders", 1);
+        set_color_from_fg (darea, cr, hc ? 0.65 : 0.25);
 
         int64 d = duration < 0 ? 1000 : duration;
 

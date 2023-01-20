@@ -32,6 +32,11 @@ add_project_arguments (
   language: 'c'
 )
 
+add_project_arguments (
+  '--disable-since-check',
+  language: 'vala'
+)
+
 subdir('data')
 subdir('src')
 subdir('po')
