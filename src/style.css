@@ -55,6 +55,11 @@
   box-shadow: inset 0 -1px @borders;
 }
 
+.export-view {
+  background: #fdf6e3;
+  color: #586e75;
+}
+
 .export-view stackswitcher button {
   min-width: 0;
 }
@@ -66,7 +71,6 @@
   background: none;
 }
 
-.export-view {
-  background: #fdf6e3;
-  color: #586e75;
+.export-view textview {
+  font-size: 10pt;
 }
