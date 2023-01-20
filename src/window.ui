@@ -104,7 +104,7 @@
                       <object class="SpringEditorAdjustmentRow">
                         <property name="title" translatable="yes">Damping</property>
                         <property name="digits">1</property>
-                        <property name="default">10</property>
+                        <property name="default" bind-source="SpringEditorWindow" bind-property="default-damping"/>
                         <property name="adjustment">
                           <object class="GtkAdjustment">
                             <property name="upper" bind-source="SpringEditorWindow" bind-property="lower-damping"/>
@@ -180,7 +180,7 @@
                         <property name="default">100</property>
                         <property name="adjustment">
                           <object class="GtkAdjustment">
-                            <property name="lower">0</property>
+                            <property name="lower">0.1</property>
                             <property name="upper">400</property>
                             <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
                             <property name="step-increment">1</property>

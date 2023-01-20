@@ -37,6 +37,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
     public double lower_damping { get; set; }
     public double upper_damping { get; set; }
+    public double default_damping { get; set; }
 
     private Settings settings;
 
@@ -104,6 +105,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     private void sync_damping () {
         lower_damping = damping_ratio_to_damping (MIN_DAMPING_RATIO, mass, stiffness);
         upper_damping = damping_ratio_to_damping (MAX_DAMPING_RATIO, mass, stiffness);
+        default_damping = damping_ratio_to_damping (1.0, mass, stiffness);
 
         if (use_damping) {
             damping = damping.clamp (lower_damping, upper_damping);
