@@ -96,8 +96,10 @@ public class SpringEditor.ViewInteractive : TransformBin {
     }
 
     public void reset () {
-        animation_x.skip ();
-        animation_y.skip ();
+        animation_x.reset ();
+        animation_y.reset ();
+
+        set_translation (0, 0);
     }
 
     private bool is_child_out_of_bounds () {
@@ -119,6 +121,12 @@ public class SpringEditor.ViewInteractive : TransformBin {
     protected override void snapshot (Gtk.Snapshot snapshot) {
         if (!is_child_out_of_bounds ())
             snapshot_child (child, snapshot);
+    }
+
+    protected override void unmap () {
+        base.unmap ();
+
+        reset ();
     }
 
     public void snapshot_toplevel (Gtk.Widget toplevel, Gtk.Snapshot snapshot) {

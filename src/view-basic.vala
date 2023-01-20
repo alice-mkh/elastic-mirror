@@ -257,5 +257,11 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         cr.set_line_width (2);
         set_color_from_css (darea, cr, dark ? "yellow_1" : "yellow_5", 1);
         cr.stroke ();
-   }
+    }
+
+    protected override void unmap () {
+        base.unmap ();
+
+        reset ();
+    }
 }
