@@ -112,7 +112,7 @@
                                 <property name="default" bind-source="SpringEditorWindow" bind-property="default-damping"/>
                                 <property name="adjustment">
                                   <object class="GtkAdjustment">
-                                    <property name="upper" bind-source="SpringEditorWindow" bind-property="lower-damping"/>
+                                    <property name="lower" bind-source="SpringEditorWindow" bind-property="lower-damping"/>
                                     <property name="upper" bind-source="SpringEditorWindow" bind-property="upper-damping"/>
                                     <property name="value" bind-source="SpringEditorWindow" bind-property="damping" bind-flags="bidirectional"/>
                                     <property name="step-increment">0.1</property>
