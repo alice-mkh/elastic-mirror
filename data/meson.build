@@ -36,4 +36,13 @@ if compile_schemas.found()
        args: ['--strict', '--dry-run', meson.current_source_dir()])
 endif
 
+service_conf = configuration_data()
+service_conf.set('bindir', bindir)
+configure_file(
+  input: 'org.gnome.design.SpringEditor.service.in',
+  output: 'org.gnome.design.SpringEditor.service',
+  configuration: service_conf,
+  install_dir: datadir / 'dbus-1' / 'services'
+)
+
 subdir('icons')

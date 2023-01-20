@@ -11,6 +11,7 @@ cc = meson.get_compiler('c')
 valac = meson.get_compiler('vala')
 
 prefix = get_option('prefix')
+bindir = prefix / get_option('bindir')
 datadir = prefix / get_option('datadir')
 localedir = prefix / get_option ('localedir')
 
