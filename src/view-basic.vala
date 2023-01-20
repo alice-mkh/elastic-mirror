@@ -219,8 +219,21 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
         double x = 0;
+        double y1 = transform_y (height, 0);
+        double y2 = transform_y (height, 1);
 
         cr.set_line_width (1);
+        set_color_from_fg (darea, cr, hc ? 0.5 : 0.15);
+
+        cr.save ();
+        cr.set_dash ({ 4, 2 }, 0);
+        cr.translate(0, 0.5);
+        cr.move_to (0, y1);
+        cr.line_to (width, y1);
+        cr.move_to (0, y2);
+        cr.line_to (width, y2);
+        cr.stroke ();
+        cr.restore ();
 
         set_color_from_fg (darea, cr, hc ? 0.65 : 0.25);
 
