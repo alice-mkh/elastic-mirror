@@ -105,14 +105,16 @@ public class SpringEditor.ViewInteractive : TransformBin {
     private bool is_child_out_of_bounds () {
         double width = get_width ();
         double height = get_height ();
+        double child_width = child.get_width ();
+        double child_height = child.get_height ();
 
-        if (last_x < -width / 2)
+        if (last_x < -(width - child_width) / 2)
             return true;
-        if (last_x > width / 2)
+        if (last_x > (width - child_width) / 2)
             return true;
-        if (last_y < -height / 2)
+        if (last_y < -(height - child_height) / 2)
             return true;
-        if (last_y > height / 2)
+        if (last_y > (height - child_height) / 2)
             return true;
 
         return false;
