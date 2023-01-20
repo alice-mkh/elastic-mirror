@@ -6,6 +6,8 @@ public class SpringEditor.ExportView : Adw.Bin {
     private const double DEFAULT_VELOCITY = 0;
 
     [GtkChild]
+    private unowned Gtk.Stack stack;
+    [GtkChild]
     private unowned GtkSource.Buffer c_buffer;
     [GtkChild]
     private unowned GtkSource.Buffer js_buffer;
@@ -30,6 +32,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         settings = new Settings ("org.gnome.design.SpringEditor");
 
         settings.bind ("use-damping", this, "use-damping", GET);
+        settings.bind ("last-language", stack, "visible-child-name", DEFAULT);
 
         var lang_manager = GtkSource.LanguageManager.get_default ();
 

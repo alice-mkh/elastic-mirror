@@ -1,10 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="spring-editor">
+  <enum id="org.gnome.design.SpringEditor.Language">
+    <value nick="cc" value="0"/>
+    <value nick="js" value="1"/>
+    <value nick="python" value="2"/>
+    <value nick="rust" value="3"/>
+    <value nick="vala" value="4"/>
+  </enum>
   <schema id="org.gnome.design.SpringEditor" path="/org/gnome/design/SpringEditor/">
-    <key name='use-damping' type='b'>
+    <key name="use-damping" type="b">
       <default>false</default>
       <summary>Use Damping</summary>
       <description>Whether to use damping instead of damping ratio.</description>
+    </key>
+    <key name="last-language" enum="org.gnome.design.SpringEditor.Language">
+      <default>'cc'</default>
+      <summary>Last Language</summary>
+      <description>Last selected language.</description>
     </key>
   </schema>
 </schemalist>

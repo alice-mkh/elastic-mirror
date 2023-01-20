@@ -28,6 +28,7 @@
             <child>
               <object class="GtkStackPage">
                 <property name="title">C</property>
+                <property name="name">cc</property>
                 <property name="child">
                   <object class="GtkScrolledWindow">
                     <property name="vscrollbar-policy">never</property>
@@ -57,6 +58,7 @@
             <child>
               <object class="GtkStackPage">
                 <property name="title">JS</property>
+                <property name="name">js</property>
                 <property name="child">
                   <object class="GtkScrolledWindow">
                     <property name="vscrollbar-policy">never</property>
@@ -86,6 +88,7 @@
             <child>
               <object class="GtkStackPage">
                 <property name="title">Python</property>
+                <property name="name">python</property>
                 <property name="child">
                   <object class="GtkScrolledWindow">
                     <property name="vscrollbar-policy">never</property>
@@ -115,6 +118,7 @@
             <child>
               <object class="GtkStackPage">
                 <property name="title">Rust</property>
+                <property name="name">rust</property>
                 <property name="child">
                   <object class="GtkScrolledWindow">
                     <property name="vscrollbar-policy">never</property>
@@ -144,6 +148,7 @@
             <child>
               <object class="GtkStackPage">
                 <property name="title">Vala</property>
+                <property name="name">vala</property>
                 <property name="child">
                   <object class="GtkScrolledWindow">
                     <property name="vscrollbar-policy">never</property>
