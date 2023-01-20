@@ -2,6 +2,9 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringEditor.Window : Gtk.ApplicationWindow {
+    private const double MIN_DAMPING_RATIO = 0.01;
+    private const double MAX_DAMPING_RATIO = 1.5;
+
     public class Preset : Object {
         public string name { get; set; }
         public double damping { get; set; }
@@ -32,6 +35,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     public double stiffness { get; set; }
     public double precision { get; set; }
 
+    public double lower_damping { get; set; }
     public double upper_damping { get; set; }
 
     private Settings settings;
@@ -98,13 +102,14 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     private void sync_damping () {
-        upper_damping = damping_ratio_to_damping (1.5, mass, stiffness);
+        lower_damping = damping_ratio_to_damping (MIN_DAMPING_RATIO, mass, stiffness);
+        upper_damping = damping_ratio_to_damping (MAX_DAMPING_RATIO, mass, stiffness);
 
         if (use_damping) {
-            damping = double.min (damping, upper_damping);
+            damping = damping.clamp (lower_damping, upper_damping);
             damping_ratio = damping_to_damping_ratio (damping, mass, stiffness);
         } else {
-            damping_ratio = double.min (damping_ratio, 1.5);
+            damping_ratio = damping_ratio.clamp (MIN_DAMPING_RATIO, MAX_DAMPING_RATIO);
             damping = damping_ratio_to_damping (damping_ratio, mass, stiffness);
         }
     }
