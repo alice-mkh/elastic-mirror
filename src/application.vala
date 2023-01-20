@@ -31,12 +31,15 @@ public class SpringEditor.Application : Adw.Application {
             transient_for = this.active_window,
             application_name = _("Spring Editor"),
             application_icon = "org.gnome.design.SpringEditor",
-            developer_name = "Alexander Mikhaylenko",
+            developer_name = _("Alexander Mikhaylenko"),
             version = Config.VERSION,
             developers = developers,
             designers = designers,
             translator_credits = _("translator-credits"),
             copyright = "© 2021-2023 Alexander Mikhaylenko",
+            license_type = GPL_3_0,
+            website = "https://gitlab.gnome.org/exalm/spring-animation-demo",
+            issue_url = "https://gitlab.gnome.org/exalm/spring-animation-demo/-/issues/new",
         };
 
         about.present ();
