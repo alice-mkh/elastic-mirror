@@ -8,6 +8,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
     public double mass { get; set; default = 1; }
     public double stiffness { get; set; default = 100; }
     public double precision { get; set; default = 0.001; }
+    public double velocity { get; set; }
 
     [GtkChild]
     private unowned TransformBin scale_bin;
@@ -17,8 +18,6 @@ public class SpringEditor.ViewBasic : Adw.Bin {
     private unowned TransformBin rotate_bin;
     [GtkChild]
     private unowned TransformBin vtranslate_bin;
-    [GtkChild]
-    private unowned Gtk.Adjustment velocity;
     [GtkChild]
     private unowned Gtk.ToggleButton info_btn;
     [GtkChild]
@@ -116,7 +115,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         max = 1;
 
         plot_animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        plot_animation.initial_velocity = velocity.value;
+        plot_animation.initial_velocity = velocity;
         plot_animation.epsilon = precision;
 
         if (plot_animation.estimated_duration == uint.MAX) {
@@ -167,7 +166,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         animation.value_from = animation.value;
         animation.value_to = invert ? 0 : 1;
         animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        animation.initial_velocity = velocity.value;
+        animation.initial_velocity = velocity;
         animation.epsilon = precision;
 
         animation.play ();

@@ -171,9 +171,9 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="width-request">250</property>
-                    <property name="title" translatable="yes">Velocity</property>
+                    <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="hexpand">True</property>
-                    <property name="adjustment">velocity</property>
+                    <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
                   </object>
                 </child>
@@ -208,9 +208,9 @@
                 <property name="orientation">vertical</property>
                 <child>
                   <object class="SpringEditorAdjustmentRow">
-                    <property name="title" translatable="yes">Velocity</property>
+                    <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="hexpand">True</property>
-                    <property name="adjustment">velocity</property>
+                    <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
                   </object>
                 </child>
@@ -256,10 +256,10 @@
       </object>
     </property>
   </template>
-  <object class="GtkAdjustment" id="velocity">
+  <object class="GtkAdjustment" id="velocity_adj">
     <property name="lower">-50</property>
     <property name="upper">50</property>
-    <property name="value">0</property>
+    <property name="value" bind-source="SpringEditorViewBasic" bind-property="velocity" bind-flags="sync-create|bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
     <signal name="value-changed" handler="reset"/>

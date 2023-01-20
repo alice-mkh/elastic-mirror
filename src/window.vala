@@ -42,6 +42,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
     static construct {
         typeof (AdjustmentRow).ensure ();
+        typeof (ExportView).ensure ();
         typeof (Preset).ensure ();
         typeof (ViewBasic).ensure ();
         typeof (ViewInteractive).ensure ();

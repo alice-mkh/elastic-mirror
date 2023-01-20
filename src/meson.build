@@ -1,6 +1,7 @@
 spring_editor_sources = [
   'adjustment-row.vala',
   'application.vala',
+  'export-view.vala',
   'main.vala',
   'preferences-window.vala',
   'transform-bin.vala',
@@ -13,6 +14,7 @@ spring_editor_deps = [
   config_dep,
   dependency('gtk4'),
   dependency('libadwaita-1'),
+  dependency('gtksourceview-5'),
   cc.find_library('m', required : false)
 ]
 
