@@ -9,11 +9,13 @@
       <object class="AdwPreferencesPage">
         <child>
           <object class="AdwPreferencesGroup">
-            <property name="description" translatable="yes">Damping determines how much the spring oscillates. Damping ratio is a move convenient parameter adjusted to behave the same way regardless of mass and stiffness, and most of the time it's easier to work with. If you need to import values from another framework that uses damping, you can switch to damping instead.</property>
+            <property name="description" translatable="yes">Damping determines how much the spring oscillates. Damping ratio is a more convenient parameter adjusted to behave the same way regardless of mass and stiffness, and most of the time it's easier to work with.
+
+If you need to import values from another framework that uses damping, you can switch to damping instead.</property>
             <child>
               <object class="AdwActionRow">
                 <property name="title" translatable="yes">Use Damping</property>
-                <property name="subtitle" translatable="yes">Prefer damping instead of damping ratio.</property>
+                <property name="subtitle" translatable="yes">Prefer damping instead of damping ratio</property>
                 <property name="activatable-widget">damping_switch</property>
                 <child type="suffix">
                   <object class="GtkSwitch" id="damping_switch">
