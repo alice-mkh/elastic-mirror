@@ -9,9 +9,8 @@ spring_editor_sources = [
   'window.vala',
 ]
 
-cc = meson.get_compiler('c')
-
 spring_editor_deps = [
+  config_dep,
   dependency('gtk4'),
   dependency('libadwaita-1'),
   cc.find_library('m', required : false)
@@ -24,5 +23,6 @@ spring_editor_sources += gnome.compile_resources('spring-editor-resources',
 
 executable('spring-editor', spring_editor_sources,
   dependencies: spring_editor_deps,
-       install: true,
+  include_directories: confinc,
+  install: true,
 )

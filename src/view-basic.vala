@@ -89,12 +89,12 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
     private void set_min (double min) {
         this.min = min;
-        min_label.label = "Min: %.2lf".printf (min);
+        min_label.label = _("Min: %.2lf").printf (min);
     }
 
     private void set_max (double max) {
         this.max = max;
-        max_label.label = "Max: %.2lf".printf (max);
+        max_label.label = _("Max: %.2lf").printf (max);
     }
 
     private void add_plot_point (int64 time, double value) {
@@ -121,12 +121,12 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
         if (plot_animation.estimated_duration == uint.MAX) {
             duration = -1;
-            duration_label.label = "Duration: ∞";
+            duration_label.label = _("Duration: ∞");
 
             label_box.opacity = 0;
         } else {
             duration = (int64) (plot_animation.estimated_duration * 1000);
-            duration_label.label = "Duration: %.0lfms".printf (duration / 1000.0);
+            duration_label.label = _("Duration: %.0lfms").printf (duration / 1000.0);
 
             int n_points = int.min ((int) duration / 10000, 1000);
             for (int i = 0; i <= n_points; i++) {

@@ -29,12 +29,13 @@ public class SpringEditor.Application : Adw.Application {
 
         var about = new Adw.AboutWindow () {
             transient_for = this.active_window,
-            application_name = "Spring Editor",
+            application_name = _("Spring Editor"),
             application_icon = "org.gnome.design.SpringEditor",
             developer_name = "Alexander Mikhaylenko",
-            version = "0.1.0",
+            version = Config.VERSION,
             developers = developers,
             designers = designers,
+            translator_credits = _("translator-credits"),
             copyright = "© 2021-2023 Alexander Mikhaylenko",
         };
 

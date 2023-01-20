@@ -171,7 +171,7 @@
                 <child>
                   <object class="SpringEditorAdjustmentRow">
                     <property name="width-request">250</property>
-                    <property name="title">Velocity</property>
+                    <property name="title" translatable="yes">Velocity</property>
                     <property name="hexpand">True</property>
                     <property name="adjustment">velocity</property>
                     <property name="digits">1</property>
@@ -208,7 +208,7 @@
                 <property name="orientation">vertical</property>
                 <child>
                   <object class="SpringEditorAdjustmentRow">
-                    <property name="title">Velocity</property>
+                    <property name="title" translatable="yes">Velocity</property>
                     <property name="hexpand">True</property>
                     <property name="adjustment">velocity</property>
                     <property name="digits">1</property>

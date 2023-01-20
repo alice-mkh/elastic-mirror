@@ -1,7 +1,9 @@
 data/org.gnome.design.SpringEditor.desktop.in
-data/org.gnome.design.SpringEditor.appdata.xml.in
 data/org.gnome.design.SpringEditor.gschema.xml
+data/org.gnome.design.SpringEditor.metainfo.xml.in
+src/gtk/help-overlay.ui
+src/application.vala
+src/preferences-window.ui
+src/view-basic.ui
+src/view-basic.vala
 src/window.ui
-src/main.vala
-src/window.vala
-

@@ -7,6 +7,31 @@ project('spring-editor', ['c', 'vala'],
 i18n = import('i18n')
 gnome = import('gnome')
 
+cc = meson.get_compiler('c')
+valac = meson.get_compiler('vala')
+
+prefix = get_option('prefix')
+datadir = prefix / get_option('datadir')
+localedir = prefix / get_option ('localedir')
+
+srcdir = meson.project_source_root () / 'src'
+
+config_h = configuration_data ()
+config_h.set_quoted ('GETTEXT_PACKAGE', meson.project_name ())
+config_h.set_quoted ('GNOMELOCALEDIR', localedir)
+config_h.set_quoted ('VERSION', meson.project_version ())
+
+configure_file (output: 'config.h', configuration: config_h)
+
+config_dep = valac.find_library ('config', dirs: srcdir)
+
+confinc = include_directories('.')
+
+add_project_arguments (
+  '-DGETTEXT_PACKAGE="' + meson.project_name () + '"',
+  language: 'c'
+)
+
 subdir('data')
 subdir('src')
 subdir('po')
