@@ -7,6 +7,13 @@
     <property name="default-width">850</property>
     <property name="titlebar">
       <object class="GtkHeaderBar">
+        <child type="start">
+          <object class="GtkButton">
+            <property name="icon-name">document-revert-symbolic</property>
+            <property name="tooltip-text" translatable="yes">Reset Values</property>
+            <property name="action-name">editor.reset</property>
+          </object>
+        </child>
         <child type="end">
           <object class="GtkMenuButton">
             <property name="icon-name">open-menu-symbolic</property>
@@ -77,22 +84,6 @@
                             </property>
                           </object>
                         </child>
-                      </object>
-                    </child>
-                  </object>
-                </child>
-                <child>
-                  <object class="AdwPreferencesGroup">
-                    <child>
-                      <object class="AdwComboRow" id="presets_row">
-                        <property name="title" translatable="yes">Preset</property>
-                        <signal name="notify::selected-item" handler="preset_cb"/>
-                        <property name="model">
-                          <object class="GListStore" id="presets"/>
-                        </property>
-                        <property name="expression">
-                          <lookup name="name" type="SpringEditorWindowPreset"/>
-                        </property>
                       </object>
                     </child>
                   </object>
