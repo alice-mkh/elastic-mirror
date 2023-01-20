@@ -43,8 +43,10 @@
           </object>
         </child>
         <child>
-          <object class="GtkScale">
+          <object class="GtkScale" id="scale">
             <property name="valign">center</property>
+            <property name="margin-top">3</property>
+            <property name="margin-bottom">3</property>
             <binding name="adjustment">
               <lookup name="adjustment">SpringEditorAdjustmentRow</lookup>
             </binding>

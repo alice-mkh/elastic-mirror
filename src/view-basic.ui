@@ -175,6 +175,7 @@
                     <property name="hexpand">True</property>
                     <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
+                    <property name="default">0</property>
                   </object>
                 </child>
                 <child>
@@ -212,6 +213,7 @@
                     <property name="hexpand">True</property>
                     <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
+                    <property name="default">0</property>
                   </object>
                 </child>
                 <child>
