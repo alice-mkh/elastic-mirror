@@ -6,6 +6,7 @@ public class SpringEditor.AdjustmentRow : Adw.Bin {
     private unowned Gtk.Scale scale;
 
     public string title { get; set; }
+    public string description { get; set; }
     public Gtk.Adjustment adjustment { get; set; }
     public uint digits { get; set; }
 
