@@ -174,7 +174,7 @@ public class SpringEditor.ExportView : Adw.Bin {
                 builder.append_printf ("animation.set_epsilon(%.4lf);\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
-                builder.append_printf ("animation.set_initial_velocity(%.4lf);", velocity);
+                builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", velocity);
         }
 
         builder.erase (builder.len - 1);
