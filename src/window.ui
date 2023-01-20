@@ -181,7 +181,7 @@
                         <property name="adjustment">
                           <object class="GtkAdjustment">
                             <property name="lower">0.1</property>
-                            <property name="upper">400</property>
+                            <property name="upper">1000</property>
                             <property name="value" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="bidirectional"/>
                             <property name="step-increment">1</property>
                             <property name="page-increment">5</property>
