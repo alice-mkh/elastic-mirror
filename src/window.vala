@@ -91,7 +91,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
     private void apply_preset (Preset preset) {
         damping = preset.damping;
-        damping_ratio = damping_to_damping_ratio (preset.damping, preset.mass, preset.stiffness);
+        damping_ratio = Utils.damping_to_damping_ratio (preset.damping, preset.mass, preset.stiffness);
         mass = preset.mass;
         stiffness = preset.stiffness;
         precision = preset.precision;
@@ -103,28 +103,16 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     private void sync_damping () {
-        lower_damping = damping_ratio_to_damping (MIN_DAMPING_RATIO, mass, stiffness);
-        upper_damping = damping_ratio_to_damping (MAX_DAMPING_RATIO, mass, stiffness);
-        default_damping = damping_ratio_to_damping (1.0, mass, stiffness);
+        lower_damping = Utils.damping_ratio_to_damping (MIN_DAMPING_RATIO, mass, stiffness);
+        upper_damping = Utils.damping_ratio_to_damping (MAX_DAMPING_RATIO, mass, stiffness);
+        default_damping = Utils.damping_ratio_to_damping (1.0, mass, stiffness);
 
         if (use_damping) {
             damping = damping.clamp (lower_damping, upper_damping);
-            damping_ratio = damping_to_damping_ratio (damping, mass, stiffness);
+            damping_ratio = Utils.damping_to_damping_ratio (damping, mass, stiffness);
         } else {
             damping_ratio = damping_ratio.clamp (MIN_DAMPING_RATIO, MAX_DAMPING_RATIO);
-            damping = damping_ratio_to_damping (damping_ratio, mass, stiffness);
+            damping = Utils.damping_ratio_to_damping (damping_ratio, mass, stiffness);
         }
-    }
-
-    private double damping_to_damping_ratio (double damping, double mass, double stiffness) {
-        double critical_damping = 2 * Math.sqrt (mass * stiffness);
-
-        return damping / critical_damping;
-    }
-
-    private double damping_ratio_to_damping (double damping_ratio, double mass, double stiffness) {
-        double critical_damping = 2 * Math.sqrt (mass * stiffness);
-
-        return damping_ratio * critical_damping;
     }
 }

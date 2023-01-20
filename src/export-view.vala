@@ -67,9 +67,7 @@ public class SpringEditor.ExportView : Adw.Bin {
     }
 
     private double get_damping_ratio () {
-        double critical_damping = 2 * Math.sqrt (mass * stiffness);
-
-        return damping / critical_damping;
+        return Utils.damping_to_damping_ratio (damping, mass, stiffness);
     }
 
     private string construct_c_code () {
