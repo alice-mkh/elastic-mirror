@@ -84,7 +84,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("target = adw_property_animation_target_new (G_OBJECT (widget), \"progress\");\n");
 
         if (use_damping)
-            builder.append_printf ("params = adw_spring_params_new_full (%.2lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("params = adw_spring_params_new_full (%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
         else
             builder.append_printf ("params = adw_spring_params_new (%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
 
@@ -111,7 +111,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("let target = Adw.PropertyAnimationTarget.new(widget, 'progress');\n");
 
         if (use_damping)
-            builder.append_printf ("let params = Adw.SpringParams.new_full(%.2lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("let params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
         else
             builder.append_printf ("let params = new Adw.SpringParams(%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
 
@@ -138,7 +138,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("target = Adw.PropertyAnimationTarget.new(widget, 'progress')\n");
 
         if (use_damping)
-            builder.append_printf ("params = Adw.SpringParams.new_full(%.2lf, %.1lf, %.1lf)\n", damping, mass, stiffness);
+            builder.append_printf ("params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf)\n", damping, mass, stiffness);
         else
             builder.append_printf ("params = Adw.SpringParams(%.2lf, %.1lf, %.1lf)\n", get_damping_ratio (), mass, stiffness);
 
@@ -164,7 +164,7 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let target = adw::PropertyAnimationTarget::new(&widget, \"progress\");\n");
         if (use_damping)
-            builder.append_printf ("let params = adw::SpringParams::new_full(%.2lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("let params = adw::SpringParams::new_full(%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
         else
             builder.append_printf ("let params = adw::SpringParams::new(%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
 
@@ -191,7 +191,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("var target = new Adw.PropertyAnimationTarget (widget, \"progress\");\n");
 
         if (use_damping)
-            builder.append_printf ("var params = new Adw.SpringParams.full (%.2lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("var params = new Adw.SpringParams.full (%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
         else
             builder.append_printf ("var params = new Adw.SpringParams (%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
 
