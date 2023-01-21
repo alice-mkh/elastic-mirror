@@ -2,10 +2,10 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-interactive.ui")]
 public class SpringEditor.ViewInteractive : TransformBin {
-    public double damping { get; set; default = 10; }
-    public double mass { get; set; default = 1; }
-    public double stiffness { get; set; default = 100; }
-    public double epsilon { get; set; default = 0.001; }
+    public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
+    public double mass { get; set; default = Utils.DEFAULT_MASS; }
+    public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }
+    public double epsilon { get; set; default = Utils.DEFAULT_EPSILON; }
 
     [GtkChild]
     private unowned Gtk.Gesture drag_gesture;

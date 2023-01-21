@@ -4,11 +4,11 @@
 public class SpringEditor.ViewBasic : Adw.Bin {
     private const int TOP_PADDING = 24;
 
-    public double damping { get; set; default = 10; }
-    public double mass { get; set; default = 1; }
-    public double stiffness { get; set; default = 100; }
-    public double epsilon { get; set; default = 0.001; }
-    public double velocity { get; set; }
+    public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
+    public double mass { get; set; default = Utils.DEFAULT_MASS; }
+    public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }
+    public double epsilon { get; set; default = Utils.DEFAULT_EPSILON; }
+    public double velocity { get; set; default = Utils.DEFAULT_VELOCITY; }
 
     [GtkChild]
     private unowned TransformBin scale_bin;
@@ -49,6 +49,11 @@ public class SpringEditor.ViewBasic : Adw.Bin {
     private double min;
     private double max;
 
+    static construct {
+        typeof (AdjustmentRow).ensure ();
+        typeof (TransformBin).ensure ();
+    }
+
     construct {
         darea.set_draw_func (draw_cb);
 
@@ -71,10 +76,6 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
         set_value (0);
         reset ();
-    }
-
-    static construct {
-        typeof (TransformBin).ensure ();
     }
 
     private void set_value (double value) {

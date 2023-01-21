@@ -2,9 +2,6 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/export-view.ui")]
 public class SpringEditor.ExportView : Adw.Bin {
-    private const double DEFAULT_EPSILON = 0.001;
-    private const double DEFAULT_VELOCITY = 0;
-
     [GtkChild]
     private unowned Gtk.Stack stack;
     [GtkChild]
@@ -93,13 +90,13 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("animation = adw_spring_animation_new (widget, 0.0, 1.0, params, target);\n");
 
-        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (epsilon != DEFAULT_EPSILON)
+            if (epsilon != Utils.DEFAULT_EPSILON)
                 builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", epsilon);
 
-            if (velocity != DEFAULT_VELOCITY)
+            if (velocity != Utils.DEFAULT_VELOCITY)
                 builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", velocity);
         }
 
@@ -120,13 +117,13 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target);\n");
 
-        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (epsilon != DEFAULT_EPSILON)
+            if (epsilon != Utils.DEFAULT_EPSILON)
                 builder.append_printf ("animation.epsilon = %.5lf;\n", epsilon);
 
-            if (velocity != DEFAULT_VELOCITY)
+            if (velocity != Utils.DEFAULT_VELOCITY)
                 builder.append_printf ("animation.initial_velocity = %.1lf;\n", velocity);
         }
 
@@ -147,13 +144,13 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target)\n");
 
-        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (epsilon != DEFAULT_EPSILON)
+            if (epsilon != Utils.DEFAULT_EPSILON)
                 builder.append_printf ("animation.props.epsilon = %.5lf\n", epsilon);
 
-            if (velocity != DEFAULT_VELOCITY)
+            if (velocity != Utils.DEFAULT_VELOCITY)
                 builder.append_printf ("animation.props.initial_velocity = %.1lf\n", velocity);
         }
 
@@ -173,13 +170,13 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, &params, &target);\n");
 
-        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (epsilon != DEFAULT_EPSILON)
+            if (epsilon != Utils.DEFAULT_EPSILON)
                 builder.append_printf ("animation.set_epsilon(%.5lf);\n", epsilon);
 
-            if (velocity != DEFAULT_VELOCITY)
+            if (velocity != Utils.DEFAULT_VELOCITY)
                 builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", velocity);
         }
 
@@ -200,14 +197,14 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("var animation = new Adw.SpringAnimation (widget, 0.0, 1.0, params, target);");
 
-        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
             builder.erase (builder.len - 1);
             builder.append (" {\n");
 
-            if (epsilon != DEFAULT_EPSILON)
+            if (epsilon != Utils.DEFAULT_EPSILON)
                 builder.append_printf ("    epsilon = %.5lf,\n", epsilon);
 
-            if (velocity != DEFAULT_VELOCITY)
+            if (velocity != Utils.DEFAULT_VELOCITY)
                 builder.append_printf ("    initial_velocity = %.1lf,\n", velocity);
 
             builder.erase (builder.len - 2);

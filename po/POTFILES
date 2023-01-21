@@ -3,7 +3,9 @@ data/org.gnome.design.SpringEditor.gschema.xml
 data/org.gnome.design.SpringEditor.metainfo.xml.in
 src/gtk/help-overlay.ui
 src/application.vala
+src/export-view.ui
 src/preferences-window.ui
+src/properties-view.ui
 src/view-basic.ui
 src/view-basic.vala
 src/window.ui

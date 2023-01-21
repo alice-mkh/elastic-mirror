@@ -4,6 +4,7 @@ spring_editor_sources = [
   'export-view.vala',
   'main.vala',
   'preferences-window.vala',
+  'properties-view.vala',
   'transform-bin.vala',
   'utils.vala',
   'view-basic.vala',
