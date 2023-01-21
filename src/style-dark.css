@@ -1,4 +1,3 @@
-.export-view {
-  background: #002b36;
-  color: #93a1a1;
-}
+@define-color solarized_bg #073642;
+@define-color solarized_fg #93a1a1;
+@define-color solarized_accent #657b83;
