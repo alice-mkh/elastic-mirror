@@ -3,9 +3,9 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringEditor.Window : Gtk.ApplicationWindow {
     [GtkChild]
-    private unowned ViewBasic basic_view;
+    private unowned BasicView basic_view;
     [GtkChild]
-    private unowned ViewInteractive interactive_view;
+    private unowned InteractiveView interactive_view;
     [GtkChild]
     private unowned PropertiesView properties_view;
     [GtkChild]
@@ -27,10 +27,10 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     static construct {
+        typeof (BasicView).ensure ();
         typeof (ExportView).ensure ();
+        typeof (InteractiveView).ensure ();
         typeof (PropertiesView).ensure ();
-        typeof (ViewBasic).ensure ();
-        typeof (ViewInteractive).ensure ();
 
         install_action ("editor.reset", null, widget => {
             ((Window) widget).reset ();

@@ -1,7 +1,7 @@
 // This file is part of Spring Editor. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-basic.ui")]
-public class SpringEditor.ViewBasic : Adw.Bin {
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/basic-view.ui")]
+public class SpringEditor.BasicView : Adw.Bin {
     private const int TOP_PADDING = 24;
 
     public double damping { get; set; default = Utils.DEFAULT_DAMPING; }

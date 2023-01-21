@@ -1,7 +1,7 @@
 // This file is part of Spring Editor. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/view-interactive.ui")]
-public class SpringEditor.ViewInteractive : TransformBin {
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/interactive-view.ui")]
+public class SpringEditor.InteractiveView : TransformBin {
     public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
     public double mass { get; set; default = Utils.DEFAULT_MASS; }
     public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }

@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorViewBasic" parent="AdwBin">
+  <template class="SpringEditorBasicView" parent="AdwBin">
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
@@ -263,7 +263,7 @@
   <object class="GtkAdjustment" id="velocity_adj">
     <property name="lower">-50</property>
     <property name="upper">50</property>
-    <property name="value" bind-source="SpringEditorViewBasic" bind-property="velocity" bind-flags="sync-create|bidirectional"/>
+    <property name="value" bind-source="SpringEditorBasicView" bind-property="velocity" bind-flags="sync-create|bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
   </object>
