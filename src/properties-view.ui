@@ -3,16 +3,18 @@
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
   <template class="SpringEditorPropertiesView" parent="AdwBin">
+    <property name="overflow">hidden</property>
+    <style>
+      <class name="property-grid"/>
+      <class name="card"/>
+    </style>
     <property name="child">
       <object class="GtkFlowBox">
-        <style>
-          <class name="property-grid"/>
-        </style>
         <property name="min-children-per-line">1</property>
         <property name="max-children-per-line">2</property>
         <property name="selection-mode">none</property>
-        <property name="column-spacing">12</property>
-        <property name="row-spacing">12</property>
+        <property name="column-spacing">1</property>
+        <property name="row-spacing">1</property>
         <property name="homogeneous">True</property>
         <child>
           <object class="GtkFlowBoxChild">
@@ -27,9 +29,6 @@
                 <property name="upper">30</property>
                 <property name="step-increment">0.1</property>
                 <property name="page-increment">0.5</property>
-                <style>
-                  <class name="card"/>
-                </style>
               </object>
             </property>
           </object>
@@ -48,9 +47,6 @@
                 <property name="upper">1.5</property>
                 <property name="step-increment">0.01</property>
                 <property name="page-increment">0.05</property>
-                <style>
-                  <class name="card"/>
-                </style>
               </object>
             </property>
           </object>
@@ -68,9 +64,6 @@
                 <property name="upper">10</property>
                 <property name="step-increment">0.1</property>
                 <property name="page-increment">0.5</property>
-                <style>
-                  <class name="card"/>
-                </style>
               </object>
             </property>
           </object>
@@ -88,9 +81,6 @@
                 <property name="upper">1000</property>
                 <property name="step-increment">10</property>
                 <property name="page-increment">50</property>
-                <style>
-                  <class name="card"/>
-                </style>
               </object>
             </property>
           </object>
@@ -108,9 +98,6 @@
                 <property name="upper">0.01</property>
                 <property name="step-increment">0.0001</property>
                 <property name="page-increment">0.01</property>
-                <style>
-                  <class name="card"/>
-                </style>
               </object>
             </property>
           </object>
