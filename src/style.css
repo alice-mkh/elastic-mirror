@@ -80,3 +80,20 @@
 .export-view textview text {
   background: none;
 }
+
+.export-view separator {
+  background: @card_shade_color;
+}
+
+.copy-button {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  padding: 9px;
+  outline-offset: 5px;
+}
+
+.copy-button:focus:focus-visible {
+  outline-offset: -1px;
+}

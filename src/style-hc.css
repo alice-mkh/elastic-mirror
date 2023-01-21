@@ -1,3 +1,7 @@
 .export-view button:focus:focus-visible {
   outline-color: alpha(@solarized_accent, .8);
 }
+
+.export-view separator {
+  background: @borders;
+}

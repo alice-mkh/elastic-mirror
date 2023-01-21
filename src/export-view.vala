@@ -55,6 +55,12 @@ public class SpringEditor.ExportView : Adw.Bin {
         notify["use-damping"].connect (update_code);
     }
 
+    static construct {
+        install_action ("export.copy", null, widget => {
+            ((ExportView) widget).copy_snippet ();
+        });
+    }
+
     private void update_style_scheme () {
         var name = Adw.StyleManager.get_default ().dark ? "solarized-dark" : "solarized-light";
         var style_manager = GtkSource.StyleSchemeManager.get_default ();
@@ -217,5 +223,28 @@ public class SpringEditor.ExportView : Adw.Bin {
         python_buffer.text = construct_python_code ();
         rust_buffer.text = construct_rust_code ();
         vala_buffer.text = construct_vala_code ();
+    }
+
+    private void copy_snippet () {
+        GtkSource.Buffer buffer;
+
+        if (stack.visible_child_name == "cc")
+            buffer = c_buffer;
+        else if (stack.visible_child_name == "js")
+            buffer = js_buffer;
+        else if (stack.visible_child_name == "python")
+            buffer = python_buffer;
+        else if (stack.visible_child_name == "rust")
+            buffer = rust_buffer;
+        else if (stack.visible_child_name == "vala")
+            buffer = vala_buffer;
+        else
+            assert_not_reached ();
+
+        var clipboard = get_clipboard ();
+
+        clipboard.set_text (buffer.text);
+
+        ((Window) get_root ()).show_copy_toast ();
     }
 }

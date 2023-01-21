@@ -14,6 +14,8 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     private unowned ViewBasic basic_view;
     [GtkChild]
     private unowned ViewInteractive interactive_view;
+    [GtkChild]
+    private unowned Adw.ToastOverlay toast_overlay;
 
     public bool use_damping { get; set; }
 
@@ -101,5 +103,11 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
             damping_ratio = damping_ratio.clamp (MIN_DAMPING_RATIO, MAX_DAMPING_RATIO);
             damping = Utils.damping_ratio_to_damping (damping_ratio, mass, stiffness);
         }
+    }
+
+    public void show_copy_toast () {
+        var toast = new Adw.Toast (_("Copied to clipboard"));
+
+        toast_overlay.add_toast (toast);
     }
 }

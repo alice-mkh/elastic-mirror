@@ -161,6 +161,26 @@
             </child>
           </object>
         </child>
+        <child>
+          <object class="GtkSeparator"/>
+        </child>
+        <child>
+          <object class="GtkButton">
+            <property name="action-name">export.copy</property>
+            <property name="child">
+              <object class="AdwButtonContent">
+                <property name="halign">center</property>
+                <property name="icon-name">edit-copy-symbolic</property>
+                <property name="label" translatable="yes">_Copy Snippet</property>
+                <property name="use-underline">True</property>
+              </object>
+            </property>
+            <style>
+              <class name="copy-button"/>
+              <class name="flat"/>
+            </style>
+          </object>
+        </child>
       </object>
     </property>
   </template>
