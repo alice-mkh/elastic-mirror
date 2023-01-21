@@ -1,15 +1,2 @@
-.graph-view {
-  border-bottom: 1px solid @borders;
-}
-
-.property-grid flowboxchild {
-  box-shadow: 0 0 0 1px alpha(@borders, .5);
-}
-
-.export-view button:focus:focus-visible {
-  outline-color: alpha(@solarized_accent, .8);
-}
-
-.export-view separator {
-  background: @borders;
-}
+@define-color card_border @borders;
+@define-color solarized_focus alpha(@solarized_accent, .8);

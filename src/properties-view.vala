@@ -57,6 +57,10 @@ public class SpringEditor.PropertiesView : Adw.Bin {
         bind_property ("spring", spring_bindings, "source", DEFAULT);
     }
 
+    static construct {
+        set_css_name ("properties-view");
+    }
+
     private void sync_damping () {
         damping_row.lower = spring.damping_for_damping_ratio (MIN_DAMPING_RATIO);
         damping_row.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);

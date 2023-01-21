@@ -4,7 +4,6 @@
   <requires lib="Adw" version="1.0"/>
   <template class="SpringEditorExportView" parent="AdwBin">
     <style>
-      <class name="export-view"/>
       <class name="card"/>
     </style>
     <property name="child">
@@ -17,6 +16,9 @@
             <property name="margin-start">12</property>
             <property name="margin-end">12</property>
             <property name="halign">center</property>
+            <style>
+              <class name="compact"/>
+            </style>
           </object>
         </child>
         <child>
@@ -47,6 +49,10 @@
                         <property name="highlight-matching-brackets">False</property>
                       </object>
                     </property>
+                    <style>
+                      <class name="compact"/>
+                      <class name="inline"/>
+                    </style>
                   </object>
                 </property>
               </object>
@@ -74,6 +80,10 @@
                         <property name="highlight-matching-brackets">False</property>
                       </object>
                     </property>
+                    <style>
+                      <class name="compact"/>
+                      <class name="inline"/>
+                    </style>
                   </object>
                 </property>
               </object>
@@ -101,6 +111,10 @@
                         <property name="highlight-matching-brackets">False</property>
                       </object>
                     </property>
+                    <style>
+                      <class name="compact"/>
+                      <class name="inline"/>
+                    </style>
                   </object>
                 </property>
               </object>
@@ -128,6 +142,10 @@
                         <property name="highlight-matching-brackets">False</property>
                       </object>
                     </property>
+                    <style>
+                      <class name="compact"/>
+                      <class name="inline"/>
+                    </style>
                   </object>
                 </property>
               </object>
@@ -155,6 +173,10 @@
                         <property name="highlight-matching-brackets">False</property>
                       </object>
                     </property>
+                    <style>
+                      <class name="compact"/>
+                      <class name="inline"/>
+                    </style>
                   </object>
                 </property>
               </object>
@@ -162,7 +184,11 @@
           </object>
         </child>
         <child>
-          <object class="GtkSeparator"/>
+          <object class="GtkSeparator">
+            <style>
+              <class name="card-separator"/>
+            </style>
+          </object>
         </child>
         <child>
           <object class="GtkButton">

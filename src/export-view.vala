@@ -63,6 +63,8 @@ public class SpringEditor.ExportView : Adw.Bin {
         install_action ("export.copy", null, widget => {
             ((ExportView) widget).copy_snippet ();
         });
+
+        set_css_name ("export-view");
     }
 
     private void update_style_scheme () {

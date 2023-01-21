@@ -1,41 +1,11 @@
-.demo-grid flowboxchild {
-  padding: 0;
-}
+@define-color card_border @card_shade_color;
+@define-color export_bg #fdf6e3;
+@define-color export_fg #586e75;
+@define-color export_accent #93a1a1;
+@define-color export_focus alpha(@export_accent, .5);
 
-.htranslate,
-.vtranslate,
-.scale {
-  min-width: 30px;
-  min-height: 30px;
-  border-radius: 24px;
-  background: #33d17a;
-}
-
-.scale {
-  background: linear-gradient(to bottom, @blue_2, @blue_4);
-}
-
-.htranslate {
-  background: linear-gradient(to bottom, @green_2, @green_5);
-}
-
-.vtranslate {
-  background: linear-gradient(to bottom, @yellow_2, @yellow_5);
-}
-
-.rotate {
-  min-width: 54px;
-  min-height: 90px;
-  border-radius: 12px;
-  background: linear-gradient(to bottom, @red_1, @red_3);
-}
-
-.interactive {
-  min-width: 96px;
-  min-height: 96px;
-  border-radius: 48px;
-  background: linear-gradient(to bottom, @red_1, @red_3);
-  color: white;
+.card-separator {
+  background: @card_border;
 }
 
 .circular-large {
@@ -46,48 +16,89 @@
   -gtk-icon-size: 24px;
 }
 
-.graph-view {
-  border-bottom: 1px solid @card_shade_color;
+transforms-view {
+  padding: 20px 0;
 }
 
-.property-grid flowboxchild {
+transforms-view transform-bin {
+  min-width: 120px;
+  min-height: 120px;
+}
+
+transforms-view > flowbox > flowboxchild {
+  padding: 0;
+}
+
+transforms-view .htranslate,
+transforms-view .vtranslate,
+transforms-view .scale {
+  min-width: 30px;
+  min-height: 30px;
+  border-radius: 24px;
+  background: #33d17a;
+}
+
+transforms-view .scale {
+  background: linear-gradient(to bottom, @blue_2, @blue_4);
+}
+
+transforms-view .htranslate {
+  background: linear-gradient(to bottom, @green_2, @green_5);
+}
+
+transforms-view .vtranslate {
+  background: linear-gradient(to bottom, @yellow_2, @yellow_5);
+}
+
+transforms-view .rotate {
+  min-width: 54px;
+  min-height: 90px;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, @red_1, @red_3);
+}
+
+interactive-view .handle {
+  min-width: 96px;
+  min-height: 96px;
+  border-radius: 48px;
+  background: linear-gradient(to bottom, @red_1, @red_3);
+  color: white;
+}
+
+graph-view {
+  border-bottom: 1px solid @card_border;
+}
+
+properties-view > flowbox > flowboxchild {
   /* The shadow from both widgets overlaps each other */
-  box-shadow: 0 0 0 1px alpha(@card_shade_color, .5);
+  box-shadow: 0 0 0 1px alpha(@card_border, .5);
   border-radius: 0;
   padding: 0;
 }
 
-@define-color solarized_bg #fdf6e3;
-@define-color solarized_fg #586e75;
-@define-color solarized_accent #93a1a1;
-
-.export-view {
-  background: @solarized_bg;
-  color: @solarized_fg;
+export-view {
+  background: @export_bg;
+  color: @export_fg;
 }
 
-.export-view button:focus:focus-visible {
-  outline-color: alpha(@solarized_accent, .5);
+export-view button:focus:focus-visible {
+  outline-color: @export_focus;
 }
 
-.export-view stackswitcher button {
+export-view stackswitcher.compact > button {
   min-width: 0;
 }
 
-.export-view textview {
+export-view textview.compact {
   font-size: 10pt;
 }
 
-.export-view textview,
-.export-view textview text {
+export-view textview.inline,
+export-view textview.inline text {
   background: none;
 }
 
-.export-view separator {
-  background: @card_shade_color;
-}
-
-.copy-button {
+export-view .copy-button {
   border-top-left-radius: 0;
   border-top-right-radius: 0;
   border-bottom-left-radius: 12px;
@@ -96,6 +107,6 @@
   outline-offset: 5px;
 }
 
-.copy-button:focus:focus-visible {
+export-view .copy-button:focus:focus-visible {
   outline-offset: -1px;
 }

@@ -5,7 +5,6 @@
   <template class="SpringEditorPropertiesView" parent="AdwBin">
     <property name="overflow">hidden</property>
     <style>
-      <class name="property-grid"/>
       <class name="card"/>
     </style>
     <property name="child">

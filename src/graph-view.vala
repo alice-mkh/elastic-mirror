@@ -60,6 +60,10 @@ public class SpringEditor.GraphView : Adw.Bin {
         animation.follow_enable_animations_setting = false;
     }
 
+    static construct {
+        set_css_name ("graph-view");
+    }
+
     public void run_animation () {
         points = {};
 

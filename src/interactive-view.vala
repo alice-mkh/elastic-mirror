@@ -34,6 +34,10 @@ public class SpringEditor.InteractiveView : TransformBin {
     private double last_x;
     private double last_y;
 
+    static construct {
+        set_css_name ("interactive-view");
+    }
+
     [GtkCallback]
     private void drag_begin_cb (double start_x, double start_y) {
         if (pick (start_x, start_y, Gtk.PickFlags.DEFAULT) != child) {

@@ -28,6 +28,8 @@ public class SpringEditor.BasicView : Adw.Bin {
             else
                 self.transforms_view.run_animation ();
         });
+
+        set_css_name ("basic-view");
     }
 
     construct {

@@ -10,16 +10,11 @@
         <property name="max-children-per-line">2</property>
         <property name="selection-mode">none</property>
         <property name="can-focus">False</property>
-        <style>
-          <class name="demo-grid"/>
-        </style>
         <child>
           <object class="GtkBox">
             <property name="homogeneous">True</property>
             <child>
               <object class="SpringEditorTransformBin" id="scale_bin">
-                <property name="height-request">160</property>
-                <property name="width-request">140</property>
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -33,8 +28,6 @@
             </child>
             <child>
               <object class="SpringEditorTransformBin" id="htranslate_bin">
-                <property name="height-request">160</property>
-                <property name="width-request">140</property>
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -53,8 +46,6 @@
             <property name="homogeneous">True</property>
             <child>
               <object class="SpringEditorTransformBin" id="rotate_bin">
-                <property name="height-request">160</property>
-                <property name="width-request">140</property>
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -68,8 +59,6 @@
             </child>
             <child>
               <object class="SpringEditorTransformBin" id="vtranslate_bin">
-                <property name="height-request">160</property>
-                <property name="width-request">140</property>
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>

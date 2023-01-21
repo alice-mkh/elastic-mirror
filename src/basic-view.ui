@@ -91,7 +91,11 @@
                   </object>
                 </child>
                 <child>
-                  <object class="GtkSeparator"/>
+                  <object class="GtkSeparator">
+                    <style>
+                      <class name="card-separator"/>
+                    </style>
+                  </object>
                 </child>
                 <child>
                   <object class="GtkBox">

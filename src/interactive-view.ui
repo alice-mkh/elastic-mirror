@@ -11,7 +11,7 @@
         <property name="icon-name">spring-interactive-symbolic</property>
         <property name="icon-size">large</property>
         <style>
-          <class name="interactive"/>
+          <class name="handle"/>
         </style>
       </object>
     </property>

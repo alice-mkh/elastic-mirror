@@ -25,4 +25,8 @@ public class SpringEditor.PropertyRow : Adw.Bin {
         scale.add_mark (mark, BOTTOM, null);
         });
     }
+
+    static construct {
+        set_css_name ("property-row");
+    }
 }

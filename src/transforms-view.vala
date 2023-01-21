@@ -44,6 +44,10 @@ public class SpringEditor.TransformsView : Adw.Bin {
         set_value (0);
     }
 
+    static construct {
+        set_css_name ("transforms-view");
+    }
+
     public void run_animation () {
         spring.apply (animation);
 

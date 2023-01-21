@@ -18,6 +18,10 @@ public class SpringEditor.TransformBin : Adw.Bin {
         layout_manager = new Gtk.CustomLayout (null, measure, allocate);
     }
 
+    static construct {
+        set_css_name ("transform-bin");
+    }
+
     private new static void measure (Gtk.Widget widget, Gtk.Orientation orientation, int for_size, out int minimum, out int natural, out int minimum_baseline, out int natural_baseline) {
         var self = widget as TransformBin;
 
