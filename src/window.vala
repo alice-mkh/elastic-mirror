@@ -10,7 +10,6 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     private unowned Adw.ToastOverlay toast_overlay;
 
     public double damping { get; set; }
-    public double damping_ratio { get; set; }
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double epsilon { get; set; }
@@ -32,7 +31,6 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
     construct {
         notify["damping"].connect (values_changed);
-        notify["damping-ratio"].connect (values_changed);
         notify["mass"].connect (values_changed);
         notify["stiffness"].connect (values_changed);
         notify["epsilon"].connect (values_changed);
