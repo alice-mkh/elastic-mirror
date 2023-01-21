@@ -21,14 +21,14 @@ public class SpringEditor.GraphView : Adw.Bin {
     [GtkChild]
     private unowned Gtk.Label max_label;
 
-    private struct PlotPoint {
+    private struct GraphPoint {
         int64 time;
         double value;
     }
 
-    private Adw.SpringAnimation plot_animation;
-    private PlotPoint[]? calculated_points;
-    private PlotPoint[]? points;
+    private Adw.SpringAnimation animation;
+    private GraphPoint[]? calculated_points;
+    private GraphPoint[]? points;
     private int64 start_time;
     private int64 duration;
     private double min;
@@ -37,15 +37,15 @@ public class SpringEditor.GraphView : Adw.Bin {
     construct {
         darea.set_draw_func (draw_cb);
 
-        plot_animation = new Adw.SpringAnimation (
+        animation = new Adw.SpringAnimation (
             this, 0, 1,
             new Adw.SpringParams.full (damping, mass, stiffness),
             new Adw.CallbackAnimationTarget (value => {
-                add_plot_point (get_frame_clock ().get_frame_time (), value);
+                add_graph_point (get_frame_clock ().get_frame_time (), value);
             })
         );
 
-        plot_animation.follow_enable_animations_setting = false;
+        animation.follow_enable_animations_setting = false;
 
         notify["damping"].connect (values_changed);
         notify["mass"].connect (values_changed);
@@ -59,11 +59,11 @@ public class SpringEditor.GraphView : Adw.Bin {
     public void run_animation () {
         points = {};
 
-        add_plot_point (start_time, 0);
+        add_graph_point (start_time, 0);
 
         start_time = get_frame_clock ().get_frame_time ();
 
-        plot_animation.play ();
+        animation.play ();
     }
 
     private void set_min (double min) {
@@ -76,15 +76,15 @@ public class SpringEditor.GraphView : Adw.Bin {
         max_label.label = _("Max: %.2lf").printf (max);
     }
 
-    private void add_plot_point (int64 time, double value) {
-        PlotPoint point = { time - start_time, value };
+    private void add_graph_point (int64 time, double value) {
+        GraphPoint point = { time - start_time, value };
         points += point;
 
         darea.queue_draw ();
     }
 
-    private void prepare_plot () {
-        plot_animation.reset ();
+    private void prepare_graph () {
+        animation.reset ();
 
         calculated_points = {};
 
@@ -94,26 +94,26 @@ public class SpringEditor.GraphView : Adw.Bin {
         min = 0;
         max = 1;
 
-        plot_animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        plot_animation.initial_velocity = velocity;
-        plot_animation.epsilon = epsilon;
+        animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
+        animation.initial_velocity = velocity;
+        animation.epsilon = epsilon;
 
-        if (plot_animation.estimated_duration == uint.MAX) {
+        if (animation.estimated_duration == uint.MAX) {
             duration = -1;
             duration_label.label = _("Duration: ∞");
 
             label_box.opacity = 0;
         } else {
-            duration = (int64) (plot_animation.estimated_duration * 1000);
+            duration = (int64) (animation.estimated_duration * 1000);
             duration_label.label = _("Duration: %.0lfms").printf (duration / 1000.0);
 
             int n_points = int.min ((int) duration / 10000, 1000);
             for (int i = 0; i <= n_points; i++) {
-                uint t = (uint) Math.round ((double) i * plot_animation.estimated_duration / n_points);
-                double value = plot_animation.calculate_value (t);
+                uint t = (uint) Math.round ((double) i * animation.estimated_duration / n_points);
+                double value = animation.calculate_value (t);
                 int64 time = (int64) t * 1000;
 
-                PlotPoint point = { time, value };
+                GraphPoint point = { time, value };
                 calculated_points += point;
 
                 if (value < min)
@@ -133,11 +133,11 @@ public class SpringEditor.GraphView : Adw.Bin {
     }
 
     private void values_changed () {
-        plot_animation.reset ();
+        animation.reset ();
 
         points = {};
 
-        prepare_plot ();
+        prepare_graph ();
     }
 
     private void set_color_from_fg (Gtk.Widget widget, Cairo.Context cr, double alpha_multiplier) {

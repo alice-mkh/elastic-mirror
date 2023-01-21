@@ -54,7 +54,7 @@
                 <child>
                   <object class="GtkToggleButton">
                     <property name="valign">center</property>
-                    <property name="icon-name">spring-plot-symbolic</property>
+                    <property name="icon-name">spring-graph-symbolic</property>
                     <property name="margin-end">12</property>
                     <property name="tooltip-text" translatable="yes">Toggle Graph</property>
                     <property name="action-name">editor.toggle-graph</property>
@@ -106,7 +106,7 @@
                     <child>
                       <object class="GtkToggleButton">
                         <property name="valign">center</property>
-                        <property name="icon-name">spring-plot-symbolic</property>
+                        <property name="icon-name">spring-graph-symbolic</property>
                         <property name="tooltip-text" translatable="yes">Toggle Graph</property>
                         <property name="action-name">editor.toggle-graph</property>
                         <style>
