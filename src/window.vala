@@ -3,8 +3,6 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringEditor.Window : Gtk.ApplicationWindow {
     [GtkChild]
-    private unowned BasicView basic_view;
-    [GtkChild]
     private unowned InteractiveView interactive_view;
     [GtkChild]
     private unowned PropertiesView properties_view;
@@ -29,7 +27,6 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     static construct {
         typeof (BasicView).ensure ();
         typeof (ExportView).ensure ();
-        typeof (InteractiveView).ensure ();
         typeof (PropertiesView).ensure ();
 
         install_action ("editor.reset", null, widget => {
@@ -59,17 +56,12 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     private void values_changed () {
-        properties_view.sync_damping ();
-
         action_set_enabled ("editor.reset",
                             damping != Utils.DEFAULT_DAMPING ||
                             mass != Utils.DEFAULT_MASS ||
                             stiffness != Utils.DEFAULT_STIFFNESS ||
                             epsilon != Utils.DEFAULT_EPSILON ||
                             velocity != Utils.DEFAULT_VELOCITY);
-
-        basic_view.values_changed ();
-        interactive_view.values_changed ();
     }
 
     private void reset () {

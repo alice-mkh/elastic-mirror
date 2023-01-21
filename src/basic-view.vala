@@ -39,6 +39,10 @@ public class SpringEditor.BasicView : Adw.Bin {
 
         animation.follow_enable_animations_setting = false;
 
+        notify["damping"].connect (values_changed);
+        notify["mass"].connect (values_changed);
+        notify["stiffness"].connect (values_changed);
+        notify["epsilon"].connect (values_changed);
         notify["velocity"].connect (values_changed);
 
         set_value (0);
@@ -77,12 +81,10 @@ public class SpringEditor.BasicView : Adw.Bin {
             run_basic ();
     }
 
-    public void values_changed () {
+    private void values_changed () {
         animation.value_from = invert ? 1 : 0;
 
         animation.reset ();
-
-        graph_view.values_changed ();
     }
 
     [GtkCallback]

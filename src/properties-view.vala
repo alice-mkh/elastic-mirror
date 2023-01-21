@@ -38,7 +38,7 @@ public class SpringEditor.PropertiesView : Adw.Bin {
         epsilon = Utils.DEFAULT_EPSILON;
     }
 
-    public void sync_damping () {
+    private void sync_damping () {
         lower_damping = Utils.damping_ratio_to_damping (MIN_DAMPING_RATIO, mass, stiffness);
         upper_damping = Utils.damping_ratio_to_damping (MAX_DAMPING_RATIO, mass, stiffness);
         default_damping = Utils.damping_ratio_to_damping (1.0, mass, stiffness);

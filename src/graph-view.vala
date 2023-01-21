@@ -47,9 +47,23 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         plot_animation.follow_enable_animations_setting = false;
 
+        notify["damping"].connect (values_changed);
+        notify["mass"].connect (values_changed);
+        notify["stiffness"].connect (values_changed);
+        notify["epsilon"].connect (values_changed);
         notify["velocity"].connect (values_changed);
 
         values_changed ();
+    }
+
+    public void run_animation () {
+        points = {};
+
+        add_plot_point (start_time, 0);
+
+        start_time = get_frame_clock ().get_frame_time ();
+
+        plot_animation.play ();
     }
 
     private void set_min (double min) {
@@ -74,7 +88,7 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         calculated_points = {};
 
-        if (mass == 0)
+        if (mass == 0 || epsilon == 0)
             return;
 
         min = 0;
@@ -118,17 +132,7 @@ public class SpringEditor.GraphView : Adw.Bin {
         darea.queue_draw ();
     }
 
-    public void run_animation () {
-        points = {};
-
-        add_plot_point (start_time, 0);
-
-        start_time = get_frame_clock ().get_frame_time ();
-
-        plot_animation.play ();
-    }
-
-    public void values_changed () {
+    private void values_changed () {
         plot_animation.reset ();
 
         points = {};

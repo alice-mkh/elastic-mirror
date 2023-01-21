@@ -37,6 +37,11 @@ public class SpringEditor.InteractiveView : TransformBin {
         set_translation (this.start_x, this.start_y);
 
         child.cursor = new Gdk.Cursor.from_name ("grabbing", null);
+
+        notify["damping"].connect (values_changed);
+        notify["mass"].connect (values_changed);
+        notify["stiffness"].connect (values_changed);
+        notify["epsilon"].connect (values_changed);
     }
 
     [GtkCallback]
@@ -98,7 +103,7 @@ public class SpringEditor.InteractiveView : TransformBin {
         transform = new Gsk.Transform ().translate ({ (float) x, (float) y });
     }
 
-    public void values_changed () {
+    private void values_changed () {
         animation_x.reset ();
         animation_y.reset ();
 
