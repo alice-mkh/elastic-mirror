@@ -33,7 +33,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         typeof (ViewInteractive).ensure ();
 
         install_action ("editor.reset", null, widget => {
-            ((Window) widget).reset_values ();
+            ((Window) widget).reset ();
         });
     }
 
@@ -42,14 +42,14 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
 
         settings.bind ("use-damping", this, "use-damping", GET);
 
-        notify["damping"].connect (reset);
-        notify["damping-ratio"].connect (reset);
-        notify["mass"].connect (reset);
-        notify["stiffness"].connect (reset);
-        notify["epsilon"].connect (reset);
-        notify["velocity"].connect (reset);
+        notify["damping"].connect (values_changed);
+        notify["damping-ratio"].connect (values_changed);
+        notify["mass"].connect (values_changed);
+        notify["stiffness"].connect (values_changed);
+        notify["epsilon"].connect (values_changed);
+        notify["velocity"].connect (values_changed);
 
-        reset_values ();
+        reset ();
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
@@ -58,7 +58,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         interactive_view.snapshot_toplevel (this, snapshot);
     }
 
-    private void reset () {
+    private void values_changed () {
         properties_view.sync_damping ();
 
         action_set_enabled ("editor.reset",
@@ -68,11 +68,11 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
                             epsilon != Utils.DEFAULT_EPSILON ||
                             velocity != Utils.DEFAULT_VELOCITY);
 
-        basic_view.reset ();
-        interactive_view.reset ();
+        basic_view.values_changed ();
+        interactive_view.values_changed ();
     }
 
-    private void reset_values () {
+    private void reset () {
         properties_view.reset ();
 
         velocity = Utils.DEFAULT_VELOCITY;

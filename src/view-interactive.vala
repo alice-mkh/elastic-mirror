@@ -98,7 +98,7 @@ public class SpringEditor.ViewInteractive : TransformBin {
         transform = new Gsk.Transform ().translate ({ (float) x, (float) y });
     }
 
-    public void reset () {
+    public void values_changed () {
         animation_x.reset ();
         animation_y.reset ();
 
@@ -131,7 +131,7 @@ public class SpringEditor.ViewInteractive : TransformBin {
     protected override void unmap () {
         base.unmap ();
 
-        reset ();
+        values_changed ();
     }
 
     public void snapshot_toplevel (Gtk.Widget toplevel, Gtk.Snapshot snapshot) {

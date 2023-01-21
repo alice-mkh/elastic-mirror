@@ -74,8 +74,10 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         animation.follow_enable_animations_setting = false;
         plot_animation.follow_enable_animations_setting = false;
 
+        notify["velocity"].connect (values_changed);
+
         set_value (0);
-        reset ();
+        values_changed ();
     }
 
     private void set_value (double value) {
@@ -186,8 +188,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
             run_basic ();
     }
 
-    [GtkCallback]
-    public void reset () {
+    public void values_changed () {
         animation.value_from = invert ? 1 : 0;
 
         animation.reset ();
@@ -284,6 +285,6 @@ public class SpringEditor.ViewBasic : Adw.Bin {
     protected override void unmap () {
         base.unmap ();
 
-        reset ();
+        values_changed ();
     }
 }

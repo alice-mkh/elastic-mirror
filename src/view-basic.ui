@@ -266,6 +266,5 @@
     <property name="value" bind-source="SpringEditorViewBasic" bind-property="velocity" bind-flags="sync-create|bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
-    <signal name="value-changed" handler="reset"/>
   </object>
 </interface>
