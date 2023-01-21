@@ -17,7 +17,7 @@ public class SpringEditor.BasicView : Adw.Bin {
     private BindingGroup spring_bindings;
 
     static construct {
-        typeof (AdjustmentRow).ensure ();
+        typeof (PropertyRow).ensure ();
 
         install_property_action ("editor.toggle-graph", "showing-graph");
         install_action ("editor.run-animation", null, widget => {

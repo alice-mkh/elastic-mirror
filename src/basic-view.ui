@@ -33,7 +33,7 @@
             <child>
               <object class="GtkBox">
                 <child>
-                  <object class="SpringEditorAdjustmentRow">
+                  <object class="SpringEditorPropertyRow">
                     <property name="width-request">250</property>
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
@@ -75,7 +75,7 @@
               <object class="GtkBox">
                 <property name="orientation">vertical</property>
                 <child>
-                  <object class="SpringEditorAdjustmentRow">
+                  <object class="SpringEditorPropertyRow">
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
                     <property name="hexpand">True</property>

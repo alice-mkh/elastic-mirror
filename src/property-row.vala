@@ -1,7 +1,7 @@
 // This file is part of Spring Editor. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/adjustment-row.ui")]
-public class SpringEditor.AdjustmentRow : Adw.Bin {
+[GtkTemplate (ui = "/org/gnome/design/SpringEditor/property-row.ui")]
+public class SpringEditor.PropertyRow : Adw.Bin {
     [GtkChild]
     private unowned Gtk.Scale scale;
 

@@ -28,7 +28,7 @@ public class SpringEditor.PropertiesView : Adw.Bin {
     public bool use_damping { get; set; }
 
     [GtkChild]
-    private unowned AdjustmentRow damping_row;
+    private unowned PropertyRow damping_row;
     [GtkChild]
     private unowned Gtk.Adjustment damping_adj;
     [GtkChild]
