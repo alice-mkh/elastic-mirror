@@ -7,11 +7,25 @@
   <developer_name>Alexander Mikhaylenko</developer_name>
 
   <name>Spring Editor</name>
-  <summary>TODO</summary>
+  <summary>TODOTODO</summary>
 
   <description>
-    <p>TODO</p>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+      tempor incididunt ut labore et dolore magnam aliquam quaerat voluptatem.
+      Ut enim virtutes, de quibus ante dictum est, sic amicitiam negant posse a
+      voluptate discedere. Nam cum solitudo et vita sine amicis insidiarum et
+      metus et aegritudines ad dolorem.
+    </p>
   </description>
+
+  <releases>
+    <release version="0.1" date="2023-01-21">
+      <description>
+        <p>A nonexistent release until there's an actual one.</p>
+      </description>
+    </release>
+  </releases>
 
   <project_group>GNOME</project_group>
 
