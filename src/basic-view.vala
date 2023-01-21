@@ -17,7 +17,10 @@ public class SpringEditor.BasicView : Adw.Bin {
 
             _showing_graph = value;
 
-            stack.visible_child_name = showing_graph ? "info" : "basic";
+            if (showing_graph)
+                stack.visible_child = graph_view;
+            else
+                stack.visible_child = transforms_view;
         }
     }
 
