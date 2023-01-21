@@ -1,3 +1,7 @@
+.graph-view {
+  border-bottom: 1px solid @borders;
+}
+
 .property-grid flowboxchild {
   box-shadow: 0 0 0 1px alpha(@borders, .5);
 }
