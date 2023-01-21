@@ -14,18 +14,15 @@ public class SpringEditor.PropertyRow : Adw.Bin {
     public double step_increment { get; set; }
     public double page_increment { get; set; }
 
-    private double _default;
-    public double default {
-        get { return _default; }
-        set {
-            _default = value;
-
-            scale.clear_marks ();
-            scale.add_mark (default, BOTTOM, null);
-        }
-    }
+    public double mark { get; set; }
 
     construct {
-        scale.add_mark (default, BOTTOM, null);
+        scale.add_mark (mark, BOTTOM, null);
+
+        notify["mark"].connect (() => {
+        scale.clear_marks ();
+
+        scale.add_mark (mark, BOTTOM, null);
+        });
     }
 }

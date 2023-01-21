@@ -43,7 +43,7 @@
                 <property name="title" translatable="yes">Damping Ratio</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
                 <property name="digits">2</property>
-                <property name="default">1</property>
+                <property name="mark">1</property>
                 <property name="lower">0.01</property>
                 <property name="upper">1.5</property>
                 <property name="step-increment">0.01</property>
@@ -63,7 +63,7 @@
                 <property name="title" translatable="yes">Mass</property>
                 <property name="description" translatable="yes">The mass of the attached object. The higher the mass is, the longer the spring takes to stop.</property>
                 <property name="digits">1</property>
-                <property name="default">1</property>
+                <property name="mark">1</property>
                 <property name="lower">0.1</property>
                 <property name="upper">10</property>
                 <property name="step-increment">0.1</property>
@@ -83,7 +83,7 @@
                 <property name="title" translatable="yes">Stiffness</property>
                 <property name="description" translatable="yes">The stiffness of the spring. The higher the stiffness is, the faster the spring contracts.</property>
                 <property name="digits">1</property>
-                <property name="default">100</property>
+                <property name="mark">100</property>
                 <property name="lower">0.1</property>
                 <property name="upper">1000</property>
                 <property name="step-increment">10</property>
@@ -103,7 +103,7 @@
                 <property name="title" translatable="yes">Epsilon</property>
                 <property name="description" translatable="yes">Determines when to stop the simulation. This value should be large enough that the animation doesn't last too long, but small enough that there’s no visible jump at the end.</property>
                 <property name="digits">5</property>
-                <property name="default">0.001</property>
+                <property name="mark">0.001</property>
                 <property name="lower">0.00001</property>
                 <property name="upper">0.01</property>
                 <property name="step-increment">0.0001</property>

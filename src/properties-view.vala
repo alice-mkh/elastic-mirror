@@ -60,7 +60,7 @@ public class SpringEditor.PropertiesView : Adw.Bin {
     private void sync_damping () {
         damping_row.lower = spring.damping_for_damping_ratio (MIN_DAMPING_RATIO);
         damping_row.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);
-        damping_row.default = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
+        damping_row.mark = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
 
         damping_row.value = damping_row.value.clamp (damping_row.lower, damping_row.upper);
     }
