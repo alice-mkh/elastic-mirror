@@ -33,14 +33,17 @@
             <child>
               <object class="GtkBox">
                 <child>
-                  <object class="SpringEditorPropertyRow">
+                  <object class="SpringEditorPropertyRow" id="wide_velocity_row">
                     <property name="width-request">250</property>
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
                     <property name="hexpand">True</property>
-                    <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
                     <property name="default">0</property>
+                    <property name="lower">-50</property>
+                    <property name="upper">50</property>
+                    <property name="step-increment">1</property>
+                    <property name="page-increment">10</property>
                   </object>
                 </child>
                 <child>
@@ -75,13 +78,16 @@
               <object class="GtkBox">
                 <property name="orientation">vertical</property>
                 <child>
-                  <object class="SpringEditorPropertyRow">
+                  <object class="SpringEditorPropertyRow" id="narrow_velocity_row">
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
                     <property name="hexpand">True</property>
-                    <property name="adjustment">velocity_adj</property>
                     <property name="digits">1</property>
                     <property name="default">0</property>
+                    <property name="lower">-50</property>
+                    <property name="upper">50</property>
+                    <property name="step-increment">1</property>
+                    <property name="page-increment">10</property>
                   </object>
                 </child>
                 <child>
@@ -128,10 +134,4 @@
       </object>
     </property>
   </template>
-  <object class="GtkAdjustment" id="velocity_adj">
-    <property name="lower">-50</property>
-    <property name="upper">50</property>
-    <property name="step-increment">1</property>
-    <property name="page-increment">10</property>
-  </object>
 </interface>

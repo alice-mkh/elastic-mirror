@@ -67,7 +67,7 @@
           <object class="GtkSpinButton">
             <property name="valign">center</property>
             <property name="margin-end">12</property>
-            <property name="adjustment" bind-source="SpringEditorPropertyRow" bind-property="adjustment" bind-flags="sync-create"/>
+            <property name="adjustment">adjustment</property>
             <property name="digits" bind-source="SpringEditorPropertyRow" bind-property="digits" bind-flags="sync-create"/>
             <layout>
               <property name="column">2</property>
@@ -79,7 +79,7 @@
             <property name="valign">center</property>
             <property name="margin-top">3</property>
             <property name="margin-bottom">3</property>
-            <property name="adjustment" bind-source="SpringEditorPropertyRow" bind-property="adjustment" bind-flags="sync-create"/>
+            <property name="adjustment">adjustment</property>
             <layout>
               <property name="column">0</property>
               <property name="row">1</property>
@@ -90,4 +90,11 @@
       </object>
     </property>
   </template>
+  <object class="GtkAdjustment" id="adjustment">
+    <property name="upper"          bind-source="SpringEditorPropertyRow" bind-property="upper"          bind-flags="sync-create"/>
+    <property name="lower"          bind-source="SpringEditorPropertyRow" bind-property="lower"          bind-flags="sync-create"/>
+    <property name="value"          bind-source="SpringEditorPropertyRow" bind-property="value"          bind-flags="sync-create|bidirectional"/>
+    <property name="page-increment" bind-source="SpringEditorPropertyRow" bind-property="page-increment" bind-flags="sync-create"/>
+    <property name="step-increment" bind-source="SpringEditorPropertyRow" bind-property="step-increment" bind-flags="sync-create"/>
+  </object>
 </interface>

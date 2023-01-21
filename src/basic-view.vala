@@ -12,13 +12,13 @@ public class SpringEditor.BasicView : Adw.Bin {
     [GtkChild]
     private unowned GraphView graph_view;
     [GtkChild]
-    private unowned Gtk.Adjustment velocity_adj;
+    private unowned PropertyRow wide_velocity_row;
+    [GtkChild]
+    private unowned PropertyRow narrow_velocity_row;
 
     private BindingGroup spring_bindings;
 
     static construct {
-        typeof (PropertyRow).ensure ();
-
         install_property_action ("editor.toggle-graph", "showing-graph");
         install_action ("editor.run-animation", null, widget => {
             var self = widget as BasicView;
@@ -32,7 +32,8 @@ public class SpringEditor.BasicView : Adw.Bin {
 
     construct {
         spring_bindings = new BindingGroup ();
-        spring_bindings.bind ("velocity", velocity_adj, "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("velocity", wide_velocity_row, "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("velocity", narrow_velocity_row, "value", SYNC_CREATE | BIDIRECTIONAL);
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
 

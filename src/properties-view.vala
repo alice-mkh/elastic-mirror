@@ -30,15 +30,13 @@ public class SpringEditor.PropertiesView : Adw.Bin {
     [GtkChild]
     private unowned PropertyRow damping_row;
     [GtkChild]
-    private unowned Gtk.Adjustment damping_adj;
+    private unowned PropertyRow damping_ratio_row;
     [GtkChild]
-    private unowned Gtk.Adjustment damping_ratio_adj;
+    private unowned PropertyRow mass_row;
     [GtkChild]
-    private unowned Gtk.Adjustment mass_adj;
+    private unowned PropertyRow stiffness_row;
     [GtkChild]
-    private unowned Gtk.Adjustment stiffness_adj;
-    [GtkChild]
-    private unowned Gtk.Adjustment epsilon_adj;
+    private unowned PropertyRow epsilon_row;
 
     private BindingGroup spring_bindings;
 
@@ -50,20 +48,20 @@ public class SpringEditor.PropertiesView : Adw.Bin {
         settings.bind ("use-damping", this, "use-damping", GET);
 
         spring_bindings = new BindingGroup ();
-        spring_bindings.bind ("damping",       damping_adj,       "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("damping-ratio", damping_ratio_adj, "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("mass",          mass_adj,          "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("stiffness",     stiffness_adj,     "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("epsilon",       epsilon_adj,       "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("damping",       damping_row,       "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("damping-ratio", damping_ratio_row, "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("mass",          mass_row,          "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("stiffness",     stiffness_row,     "value", SYNC_CREATE | BIDIRECTIONAL);
+        spring_bindings.bind ("epsilon",       epsilon_row,       "value", SYNC_CREATE | BIDIRECTIONAL);
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
     }
 
     private void sync_damping () {
-        damping_adj.lower = spring.damping_for_damping_ratio (MIN_DAMPING_RATIO);
-        damping_adj.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);
+        damping_row.lower = spring.damping_for_damping_ratio (MIN_DAMPING_RATIO);
+        damping_row.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);
         damping_row.default = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
 
-        damping_adj.value = damping_adj.value.clamp (damping_adj.lower, damping_adj.upper);
+        damping_row.value = damping_row.value.clamp (damping_row.lower, damping_row.upper);
     }
 }

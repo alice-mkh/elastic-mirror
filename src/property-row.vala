@@ -7,8 +7,12 @@ public class SpringEditor.PropertyRow : Adw.Bin {
 
     public string title { get; set; }
     public string description { get; set; }
-    public Gtk.Adjustment adjustment { get; set; }
     public uint digits { get; set; }
+    public double upper { get; set; }
+    public double lower { get; set; }
+    public double value { get; set; }
+    public double step_increment { get; set; }
+    public double page_increment { get; set; }
 
     private double _default;
     public double default {
