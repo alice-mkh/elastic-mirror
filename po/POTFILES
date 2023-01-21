@@ -8,4 +8,6 @@ src/export-view.ui
 src/graph-view.vala
 src/preferences-window.ui
 src/properties-view.ui
+src/property-row.ui
 src/window.ui
+src/window.vala
