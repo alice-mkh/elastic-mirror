@@ -19,6 +19,7 @@ spring_editor_deps = [
   dependency('gtk4'),
   dependency('libadwaita-1'),
   dependency('gtksourceview-5'),
+  dependency('template-glib-1.0'),
   cc.find_library('m', required : false)
 ]
 

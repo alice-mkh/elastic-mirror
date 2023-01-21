@@ -1,0 +1,14 @@
+let target = Adw.PropertyAnimationTarget.new(widget, 'progress');
+{{if use_damping}}
+let params = Adw.SpringParams.new_full({{damping}}, {{mass}}, {{stiffness}});
+{{else}}
+let params = Adw.SpringParams.new({{damping_ratio}}, {{mass}}, {{stiffness}});
+{{endif}}
+let animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target);
+
+{{if has_epsilon}}
+animation.epsilon = {{epsilon}};
+{{endif}}
+{{if has_velocity}}
+animation.initial_velocity = {{velocity}};
+{{endif}}

@@ -32,6 +32,22 @@
     ],
     "modules" : [
         {
+            "name" : "template-glib",
+            "config-opts" : [
+                "--buildtype=debugoptimized",
+                "-Dintrospection=enabled",
+                "-Dvapi=true"
+            ],
+            "buildsystem" : "meson",
+            "sources" : [
+                {
+                    "type" : "git",
+                    "url" : "https://gitlab.gnome.org/GNOME/template-glib.git",
+                    "branch" : "main"
+                }
+            ]
+        },
+        {
             "name" : "libsass",
             "buildsystem" : "meson",
             "sources" : [

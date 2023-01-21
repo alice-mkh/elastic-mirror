@@ -76,153 +76,35 @@ public class SpringEditor.ExportView : Adw.Bin {
         vala_buffer.style_scheme = style_manager.get_scheme (name);
     }
 
-    private string construct_c_code () {
-        var builder = new StringBuilder ();
+    private string create_code (string language) {
+        try {
+            var tmpl = new Template.Template (null);
+            tmpl.parse_resource (@"/org/gnome/design/SpringEditor/templates/$language.tmpl", null);
 
-        builder.append ("AdwAnimationTarget *target;\n");
-        builder.append ("AdwSpringParams *params;\n");
-        builder.append ("AdwAnimation *animation;\n");
-        builder.append ("\n");
+            var scope = new Template.Scope ();
+            scope.set_string ("damping", "%.1lf".printf (spring.damping));
+            scope.set_string ("damping_ratio", "%.2lf".printf (spring.damping_ratio));
+            scope.set_string ("mass", "%.1lf".printf (spring.mass));
+            scope.set_string ("stiffness", "%.1lf".printf (spring.stiffness));
+            scope.set_string ("epsilon", "%.5lf".printf (spring.epsilon));
+            scope.set_string ("velocity", "%.1lf".printf (spring.velocity));
 
-        builder.append ("target = adw_property_animation_target_new (G_OBJECT (widget), \"progress\");\n");
+            scope.set_boolean ("use_damping", use_damping);
+            scope.set_boolean ("has_epsilon", spring.is_epsilon_modified ());
+            scope.set_boolean ("has_velocity", spring.is_velocity_modified ());
 
-        if (use_damping)
-            builder.append_printf ("params = adw_spring_params_new_full (%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
-        else
-            builder.append_printf ("params = adw_spring_params_new (%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
-
-        builder.append ("animation = adw_spring_animation_new (widget, 0.0, 1.0, params, target);\n");
-
-        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
-            builder.append ("\n");
-
-            if (spring.is_epsilon_modified ())
-                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", spring.epsilon);
-
-            if (spring.is_velocity_modified ())
-                builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", spring.velocity);
+            return tmpl.expand_string (scope).chomp ();
+        } catch (Error e) {
+            error ("Error parsing %s template: %s", language, e.message);
         }
-
-        builder.erase (builder.len - 1);
-
-        return builder.str;
-    }
-
-    private string construct_js_code () {
-        var builder = new StringBuilder ();
-
-        builder.append ("let target = Adw.PropertyAnimationTarget.new(widget, 'progress');\n");
-
-        if (use_damping)
-            builder.append_printf ("let params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
-        else
-            builder.append_printf ("let params = new Adw.SpringParams(%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
-
-        builder.append ("let animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target);\n");
-
-        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
-            builder.append ("\n");
-
-            if (spring.is_epsilon_modified ())
-                builder.append_printf ("animation.epsilon = %.5lf;\n", spring.epsilon);
-
-            if (spring.is_velocity_modified ())
-                builder.append_printf ("animation.initial_velocity = %.1lf;\n", spring.velocity);
-        }
-
-        builder.erase (builder.len - 1);
-
-        return builder.str;
-    }
-
-    private string construct_python_code () {
-        var builder = new StringBuilder ();
-
-        builder.append ("target = Adw.PropertyAnimationTarget.new(widget, 'progress')\n");
-
-        if (use_damping)
-            builder.append_printf ("params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf)\n", spring.damping, spring.mass, spring.stiffness);
-        else
-            builder.append_printf ("params = Adw.SpringParams(%.2lf, %.1lf, %.1lf)\n", spring.damping_ratio, spring.mass, spring.stiffness);
-
-        builder.append ("animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target)\n");
-
-        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
-            builder.append ("\n");
-
-            if (spring.is_epsilon_modified ())
-                builder.append_printf ("animation.props.epsilon = %.5lf\n", spring.epsilon);
-
-            if (spring.is_velocity_modified ())
-                builder.append_printf ("animation.props.initial_velocity = %.1lf\n", spring.velocity);
-        }
-
-        builder.erase (builder.len - 1);
-
-        return builder.str;
-    }
-
-    private string construct_rust_code () {
-        var builder = new StringBuilder ();
-
-        builder.append ("let target = adw::PropertyAnimationTarget::new(&widget, \"progress\");\n");
-        if (use_damping)
-            builder.append_printf ("let params = adw::SpringParams::new_full(%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
-        else
-            builder.append_printf ("let params = adw::SpringParams::new(%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
-
-        builder.append ("let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, &params, &target);\n");
-
-        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
-            builder.append ("\n");
-
-            if (spring.is_epsilon_modified ())
-                builder.append_printf ("animation.set_epsilon(%.5lf);\n", spring.epsilon);
-
-            if (spring.is_velocity_modified ())
-                builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", spring.velocity);
-        }
-
-        builder.erase (builder.len - 1);
-
-        return builder.str;
-    }
-
-    private string construct_vala_code () {
-        var builder = new StringBuilder ();
-
-        builder.append ("var target = new Adw.PropertyAnimationTarget (widget, \"progress\");\n");
-
-        if (use_damping)
-            builder.append_printf ("var params = new Adw.SpringParams.full (%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
-        else
-            builder.append_printf ("var params = new Adw.SpringParams (%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
-
-        builder.append ("var animation = new Adw.SpringAnimation (widget, 0.0, 1.0, params, target);");
-
-        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
-            builder.erase (builder.len - 1);
-            builder.append (" {\n");
-
-            if (spring.is_epsilon_modified ())
-                builder.append_printf ("    epsilon = %.5lf,\n", spring.epsilon);
-
-            if (spring.is_velocity_modified ())
-                builder.append_printf ("    initial_velocity = %.1lf,\n", spring.velocity);
-
-            builder.erase (builder.len - 2);
-            builder.append ("\n};");
-        }
-
-        return builder.str;
     }
 
     private void update_code () {
-        c_buffer.text = construct_c_code ();
-        js_buffer.text = construct_js_code ();
-        python_buffer.text = construct_python_code ();
-        rust_buffer.text = construct_rust_code ();
-        vala_buffer.text = construct_vala_code ();
+        c_buffer.text = create_code ("c");
+        js_buffer.text = create_code ("javascript");
+        python_buffer.text = create_code ("python");
+        rust_buffer.text = create_code ("rust");
+        vala_buffer.text = create_code ("vala");
     }
 
     private void copy_snippet () {
