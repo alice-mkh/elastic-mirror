@@ -10,6 +10,7 @@
     <file preprocess="xml-stripblanks">adjustment-row.ui</file>
     <file preprocess="xml-stripblanks">basic-view.ui</file>
     <file preprocess="xml-stripblanks">export-view.ui</file>
+    <file preprocess="xml-stripblanks">graph-view.ui</file>
     <file preprocess="xml-stripblanks">interactive-view.ui</file>
     <file preprocess="xml-stripblanks">preferences-window.ui</file>
     <file preprocess="xml-stripblanks">properties-view.ui</file>
