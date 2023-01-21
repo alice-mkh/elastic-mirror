@@ -97,7 +97,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             builder.append ("\n");
 
             if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.4lf);\n", precision);
+                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", velocity);
@@ -124,7 +124,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             builder.append ("\n");
 
             if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.epsilon = %.4lf;\n", precision);
+                builder.append_printf ("animation.epsilon = %.5lf;\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.initial_velocity = %.1lf;\n", velocity);
@@ -151,7 +151,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             builder.append ("\n");
 
             if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.props.epsilon = %.4lf\n", precision);
+                builder.append_printf ("animation.props.epsilon = %.5lf\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.props.initial_velocity = %.1lf\n", velocity);
@@ -177,7 +177,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             builder.append ("\n");
 
             if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.set_epsilon(%.4lf);\n", precision);
+                builder.append_printf ("animation.set_epsilon(%.5lf);\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", velocity);
@@ -205,7 +205,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             builder.append (" {\n");
 
             if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("    epsilon = %.4lf,\n", precision);
+                builder.append_printf ("    epsilon = %.5lf,\n", precision);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("    initial_velocity = %.1lf,\n", velocity);
