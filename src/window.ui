@@ -73,7 +73,7 @@
                                         <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
                                         <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
                                         <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                                        <property name="precision" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="sync-create"/>
+                                        <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
                                       </object>
                                     </property>
                                   </object>
@@ -86,7 +86,7 @@
                                         <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
                                         <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
                                         <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                                        <property name="precision" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="sync-create"/>
+                                        <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
                                       </object>
                                     </property>
                                   </object>
@@ -225,7 +225,7 @@
                                       <object class="GtkAdjustment">
                                         <property name="lower">0.00001</property>
                                         <property name="upper">0.01</property>
-                                        <property name="value" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="bidirectional"/>
+                                        <property name="value" bind-source="SpringEditorWindow" bind-property="epsilon" bind-flags="bidirectional"/>
                                         <property name="step-increment">0.0001</property>
                                         <property name="page-increment">0.01</property>
                                         <signal name="value-changed" handler="reset"/>
@@ -249,7 +249,7 @@
                             <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
                             <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
                             <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                            <property name="precision" bind-source="SpringEditorWindow" bind-property="precision" bind-flags="sync-create"/>
+                            <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
                             <property name="velocity"  bind-source="basic_view"         bind-property="velocity"  bind-flags="sync-create"/>
                           </object>
                         </child>

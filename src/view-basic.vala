@@ -7,7 +7,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
     public double damping { get; set; default = 10; }
     public double mass { get; set; default = 1; }
     public double stiffness { get; set; default = 100; }
-    public double precision { get; set; default = 0.001; }
+    public double epsilon { get; set; default = 0.001; }
     public double velocity { get; set; }
 
     [GtkChild]
@@ -119,7 +119,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
         plot_animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
         plot_animation.initial_velocity = velocity;
-        plot_animation.epsilon = precision;
+        plot_animation.epsilon = epsilon;
 
         if (plot_animation.estimated_duration == uint.MAX) {
             duration = -1;
@@ -170,7 +170,7 @@ public class SpringEditor.ViewBasic : Adw.Bin {
         animation.value_to = invert ? 0 : 1;
         animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
         animation.initial_velocity = velocity;
-        animation.epsilon = precision;
+        animation.epsilon = epsilon;
 
         animation.play ();
 

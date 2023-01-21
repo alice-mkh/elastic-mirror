@@ -5,7 +5,7 @@ public class SpringEditor.ViewInteractive : TransformBin {
     public double damping { get; set; default = 10; }
     public double mass { get; set; default = 1; }
     public double stiffness { get; set; default = 100; }
-    public double precision { get; set; default = 0.001; }
+    public double epsilon { get; set; default = 0.001; }
 
     [GtkChild]
     private unowned Gtk.Gesture drag_gesture;
@@ -79,8 +79,8 @@ public class SpringEditor.ViewInteractive : TransformBin {
         animation_x.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
         animation_y.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
 
-        animation_x.epsilon = precision;
-        animation_y.epsilon = precision;
+        animation_x.epsilon = epsilon;
+        animation_y.epsilon = epsilon;
 
         animation_x.value_from = last_x;
         animation_y.value_from = last_y;

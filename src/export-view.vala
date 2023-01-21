@@ -21,7 +21,7 @@ public class SpringEditor.ExportView : Adw.Bin {
     public double damping { get; set; }
     public double mass { get; set; }
     public double stiffness { get; set; }
-    public double precision { get; set; }
+    public double epsilon { get; set; }
     public double velocity { get; set; }
 
     public bool use_damping { get; set; }
@@ -50,7 +50,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         notify["damping"].connect (update_code);
         notify["mass"].connect (update_code);
         notify["stiffness"].connect (update_code);
-        notify["precision"].connect (update_code);
+        notify["epsilon"].connect (update_code);
         notify["velocity"].connect (update_code);
         notify["use-damping"].connect (update_code);
     }
@@ -93,11 +93,11 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("animation = adw_spring_animation_new (widget, 0.0, 1.0, params, target);\n");
 
-        if (precision != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", precision);
+            if (epsilon != DEFAULT_EPSILON)
+                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", epsilon);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", velocity);
@@ -120,11 +120,11 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target);\n");
 
-        if (precision != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.epsilon = %.5lf;\n", precision);
+            if (epsilon != DEFAULT_EPSILON)
+                builder.append_printf ("animation.epsilon = %.5lf;\n", epsilon);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.initial_velocity = %.1lf;\n", velocity);
@@ -147,11 +147,11 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target)\n");
 
-        if (precision != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.props.epsilon = %.5lf\n", precision);
+            if (epsilon != DEFAULT_EPSILON)
+                builder.append_printf ("animation.props.epsilon = %.5lf\n", epsilon);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.props.initial_velocity = %.1lf\n", velocity);
@@ -173,11 +173,11 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, &params, &target);\n");
 
-        if (precision != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
             builder.append ("\n");
 
-            if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("animation.set_epsilon(%.5lf);\n", precision);
+            if (epsilon != DEFAULT_EPSILON)
+                builder.append_printf ("animation.set_epsilon(%.5lf);\n", epsilon);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", velocity);
@@ -200,12 +200,12 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("var animation = new Adw.SpringAnimation (widget, 0.0, 1.0, params, target);");
 
-        if (precision != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
+        if (epsilon != DEFAULT_EPSILON || velocity != DEFAULT_VELOCITY) {
             builder.erase (builder.len - 1);
             builder.append (" {\n");
 
-            if (precision != DEFAULT_EPSILON)
-                builder.append_printf ("    epsilon = %.5lf,\n", precision);
+            if (epsilon != DEFAULT_EPSILON)
+                builder.append_printf ("    epsilon = %.5lf,\n", epsilon);
 
             if (velocity != DEFAULT_VELOCITY)
                 builder.append_printf ("    initial_velocity = %.1lf,\n", velocity);

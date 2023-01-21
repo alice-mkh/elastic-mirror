@@ -7,7 +7,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     private const double DEFAULT_DAMPING = 10;
     private const double DEFAULT_MASS = 1;
     private const double DEFAULT_STIFFNESS = 100;
-    private const double DEFAULT_PRECISION = 0.001;
+    private const double DEFAULT_EPSILON = 0.001;
     private const double DEFAULT_VELOCITY = 0;
 
     [GtkChild]
@@ -23,7 +23,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     public double damping_ratio { get; set; }
     public double mass { get; set; }
     public double stiffness { get; set; }
-    public double precision { get; set; }
+    public double epsilon { get; set; }
 
     public double lower_damping { get; set; }
     public double upper_damping { get; set; }
@@ -55,7 +55,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         notify["damping-ratio"].connect (reset);
         notify["mass"].connect (reset);
         notify["stiffness"].connect (reset);
-        notify["precision"].connect (reset);
+        notify["epsilon"].connect (reset);
         basic_view.notify["velocity"].connect (reset);
 
         reset_values ();
@@ -75,7 +75,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
                             damping != DEFAULT_DAMPING ||
                             mass != DEFAULT_MASS ||
                             stiffness != DEFAULT_STIFFNESS ||
-                            precision != DEFAULT_PRECISION ||
+                            epsilon != DEFAULT_EPSILON ||
                             basic_view.velocity != DEFAULT_VELOCITY);
 
         basic_view.reset ();
@@ -87,7 +87,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         damping_ratio = Utils.damping_to_damping_ratio (DEFAULT_DAMPING, DEFAULT_MASS, DEFAULT_STIFFNESS);
         mass = DEFAULT_MASS;
         stiffness = DEFAULT_STIFFNESS;
-        precision = DEFAULT_PRECISION;
+        epsilon = DEFAULT_EPSILON;
         basic_view.velocity = DEFAULT_VELOCITY;
     }
 
