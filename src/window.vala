@@ -9,16 +9,12 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     [GtkChild]
     private unowned Adw.ToastOverlay toast_overlay;
 
-    public bool use_damping { get; set; }
-
     public double damping { get; set; }
     public double damping_ratio { get; set; }
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double epsilon { get; set; }
     public double velocity { get; set; }
-
-    private Settings settings;
 
     public Window (Gtk.Application app) {
         Object (application: app);
@@ -35,10 +31,6 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     construct {
-        settings = new Settings ("org.gnome.design.SpringEditor");
-
-        settings.bind ("use-damping", this, "use-damping", GET);
-
         notify["damping"].connect (values_changed);
         notify["damping-ratio"].connect (values_changed);
         notify["mass"].connect (values_changed);

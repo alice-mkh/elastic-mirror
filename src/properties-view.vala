@@ -17,11 +17,17 @@ public class SpringEditor.PropertiesView : Adw.Bin {
     public double upper_damping { get; set; }
     public double default_damping { get; set; }
 
+    private Settings settings;
+
     static construct {
         typeof (AdjustmentRow).ensure ();
     }
 
     construct {
+        settings = new Settings ("org.gnome.design.SpringEditor");
+
+        settings.bind ("use-damping", this, "use-damping", GET);
+
         notify["damping"].connect (sync_damping);
         notify["damping-ratio"].connect (sync_damping);
         notify["mass"].connect (sync_damping);

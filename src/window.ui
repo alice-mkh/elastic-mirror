@@ -100,7 +100,6 @@
                         <property name="mass"        bind-source="SpringEditorWindow" bind-property="mass"        bind-flags="sync-create|bidirectional"/>
                         <property name="stiffness"   bind-source="SpringEditorWindow" bind-property="stiffness"   bind-flags="sync-create|bidirectional"/>
                         <property name="epsilon"     bind-source="SpringEditorWindow" bind-property="epsilon"     bind-flags="sync-create|bidirectional"/>
-                        <property name="use-damping" bind-source="SpringEditorWindow" bind-property="use-damping" bind-flags="sync-create|bidirectional"/>
                       </object>
                     </child>
                     <child>
