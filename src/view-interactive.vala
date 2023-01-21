@@ -55,14 +55,14 @@ public class SpringEditor.ViewInteractive : TransformBin {
         swipe_gesture.group (drag_gesture);
 
         animation_x = new Adw.SpringAnimation (
-            child, 0, 0, new Adw.SpringParams.full (10, 1, 100),
+            child, 0, 0, new Adw.SpringParams.full (damping, mass, stiffness),
             new Adw.CallbackAnimationTarget (value => {
                 set_translation (animation_x.value, last_y);
             })
         );
 
         animation_y = new Adw.SpringAnimation (
-            child, 0, 0, new Adw.SpringParams.full (10, 1, 100),
+            child, 0, 0, new Adw.SpringParams.full (damping, mass, stiffness),
             new Adw.CallbackAnimationTarget (value => {
                 set_translation (last_y, animation_y.value);
             })

@@ -54,13 +54,13 @@ public class SpringEditor.ViewBasic : Adw.Bin {
 
         animation = new Adw.SpringAnimation (
             this, 0, 1,
-            new Adw.SpringParams.full (10, 1, 100),
+            new Adw.SpringParams.full (damping, mass, stiffness),
             new Adw.CallbackAnimationTarget (set_value)
         );
 
         plot_animation = new Adw.SpringAnimation (
             this, 0, 1,
-            new Adw.SpringParams.full (10, 1, 100),
+            new Adw.SpringParams.full (damping, mass, stiffness),
             new Adw.CallbackAnimationTarget (value => {
                 add_plot_point (get_frame_clock ().get_frame_time (), value);
             })
