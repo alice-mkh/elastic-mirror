@@ -62,12 +62,12 @@
                   </object>
                 </child>
                 <child>
-                  <object class="GtkToggleButton" id="info_btn">
+                  <object class="GtkToggleButton">
                     <property name="valign">center</property>
                     <property name="icon-name">spring-plot-symbolic</property>
                     <property name="margin-end">12</property>
                     <property name="tooltip-text" translatable="yes">Toggle Graph</property>
-                    <signal name="notify::active" handler="active_changed_cb"/>
+                    <property name="action-name">editor.toggle-graph</property>
                     <style>
                       <class name="circular-large"/>
                       <class name="list-button"/>
@@ -80,7 +80,7 @@
                     <property name="valign">center</property>
                     <property name="margin-end">18</property>
                     <property name="tooltip-text" translatable="yes">Run Animation</property>
-                    <signal name="clicked" handler="run_cb"/>
+                    <property name="action-name">editor.run-animation</property>
                     <style>
                       <class name="circular-large"/>
                       <class name="suggested-action"/>
@@ -115,10 +115,10 @@
                     <property name="margin-end">12</property>
                     <child>
                       <object class="GtkToggleButton">
-                        <property name="active" bind-source="info_btn" bind-property="active" bind-flags="bidirectional"/>
                         <property name="valign">center</property>
                         <property name="icon-name">spring-plot-symbolic</property>
                         <property name="tooltip-text" translatable="yes">Toggle Graph</property>
+                        <property name="action-name">editor.toggle-graph</property>
                         <style>
                           <class name="circular-large"/>
                           <class name="list-button"/>
@@ -130,7 +130,7 @@
                         <property name="icon-name">spring-run-symbolic</property>
                         <property name="valign">center</property>
                         <property name="tooltip-text" translatable="yes">Run Animation</property>
-                        <signal name="clicked" handler="run_cb"/>
+                        <property name="action-name">editor.run-animation</property>
                         <style>
                           <class name="circular-large"/>
                           <class name="suggested-action"/>

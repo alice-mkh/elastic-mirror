@@ -8,8 +8,19 @@ public class SpringEditor.BasicView : Adw.Bin {
     public double epsilon { get; set; }
     public double velocity { get; set; }
 
-    [GtkChild]
-    private unowned Gtk.ToggleButton info_btn;
+    private bool _showing_graph;
+    public bool showing_graph {
+        get { return _showing_graph; }
+        set {
+            if (showing_graph == value)
+                return;
+
+            _showing_graph = value;
+
+            stack.visible_child_name = showing_graph ? "info" : "basic";
+        }
+    }
+
     [GtkChild]
     private unowned Gtk.Stack stack;
     [GtkChild]
@@ -19,18 +30,17 @@ public class SpringEditor.BasicView : Adw.Bin {
 
     static construct {
         typeof (AdjustmentRow).ensure ();
+
+        install_property_action ("editor.toggle-graph", "showing-graph");
+        install_action ("editor.run-animation", null, widget => {
+            ((BasicView) widget).run_animation ();
+        });
     }
 
-    [GtkCallback]
-    private void run_cb () {
-        if (info_btn.active)
+    private void run_animation () {
+        if (showing_graph)
             graph_view.run_animation ();
         else
             transforms_view.run_animation ();
-    }
-
-    [GtkCallback]
-    private void active_changed_cb () {
-        stack.visible_child_name = info_btn.active ? "info" : "basic";
     }
 }
