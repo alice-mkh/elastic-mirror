@@ -20,9 +20,9 @@ public class SpringEditor.PropertyRow : Adw.Bin {
         scale.add_mark (mark, BOTTOM, null);
 
         notify["mark"].connect (() => {
-        scale.clear_marks ();
+            scale.clear_marks ();
 
-        scale.add_mark (mark, BOTTOM, null);
+            scale.add_mark (mark, BOTTOM, null);
         });
     }
 

@@ -160,7 +160,9 @@ public class SpringEditor.SpringParams : Object {
     }
 
     public void apply (Adw.SpringAnimation animation) {
-        animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
+        animation.spring_params = new Adw.SpringParams.full (
+            damping, mass, stiffness
+        );
         animation.initial_velocity = velocity;
         animation.epsilon = epsilon;
     }

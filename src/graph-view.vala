@@ -101,18 +101,22 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         spring.apply (animation);
 
-        if (animation.estimated_duration == uint.MAX) {
+        uint estimated = animation.estimated_duration;
+
+        if (estimated == uint.MAX) {
             duration = -1;
             duration_label.label = _("Duration: ∞");
 
             label_box.opacity = 0;
         } else {
-            duration = (int64) (animation.estimated_duration * 1000);
-            duration_label.label = _("Duration: %.0lfms").printf (duration / 1000.0);
+            duration = (int64) (estimated * 1000);
+            duration_label.label = _("Duration: %.0lfms").printf (
+                duration / 1000.0
+            );
 
             int n_points = int.min ((int) duration / 10000, 1000);
             for (int i = 0; i <= n_points; i++) {
-                uint t = (uint) Math.round ((double) i * animation.estimated_duration / n_points);
+                uint t = (uint) Math.round ((double) i * estimated / n_points);
                 double value = animation.calculate_value (t);
                 int64 time = (int64) t * 1000;
 
@@ -143,23 +147,53 @@ public class SpringEditor.GraphView : Adw.Bin {
         prepare_graph ();
     }
 
-    private void set_color_from_fg (Gtk.Widget widget, Cairo.Context cr, double alpha_multiplier) {
+    private void set_color_from_fg (
+        Gtk.Widget widget,
+        Cairo.Context cr,
+        double alpha_multiplier
+    ) {
         Gdk.RGBA rgba = darea.get_color ();
-        cr.set_source_rgba (rgba.red, rgba.green, rgba.blue, rgba.alpha * alpha_multiplier);
+
+        cr.set_source_rgba (
+            rgba.red, rgba.green, rgba.blue,
+            rgba.alpha * alpha_multiplier
+        );
     }
 
-    private void set_color_from_css (Gtk.Widget widget, Cairo.Context cr, string name, double alpha_multiplier) {
+    private void set_color_from_css (
+        Gtk.Widget widget,
+        Cairo.Context cr,
+        string name,
+        double alpha_multiplier
+    ) {
         Gdk.RGBA rgba = { 0, 0, 0, 1 };
+
         darea.get_style_context ().lookup_color (name, out rgba);
-        cr.set_source_rgba (rgba.red, rgba.green, rgba.blue, rgba.alpha * alpha_multiplier);
+
+        cr.set_source_rgba (
+            rgba.red, rgba.green, rgba.blue,
+            rgba.alpha * alpha_multiplier
+        );
+    }
+
+    private inline double inverse_lerp (double a, double b, double t) {
+        return (t - a) / (b - a);
     }
 
     private inline double transform_y (double height, double y) {
         double bottom_padding = label_box.get_allocated_height ();
-        return height - (bottom_padding + (y - min) * (height - TOP_PADDING - bottom_padding) / (max - min));
+
+        height -= bottom_padding;
+
+        return height - (height - TOP_PADDING) * inverse_lerp (min, max, y);
     }
 
-    private void draw_cb (Gtk.DrawingArea darea, Cairo.Context cr, int width, int height) {
+    private void draw_cb (
+        Gtk.DrawingArea darea,
+        Cairo.Context cr,
+        int width,
+        int height
+    ) {
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
         double x = 0;
@@ -171,7 +205,7 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         cr.save ();
         cr.set_dash ({ 4, 2 }, 0);
-        cr.translate(0, 0.5);
+        cr.translate (0, 0.5);
         cr.move_to (0, y1);
         cr.line_to (width, y1);
         cr.move_to (0, y2);

@@ -34,8 +34,15 @@ public class SpringEditor.BasicView : Adw.Bin {
 
     construct {
         spring_bindings = new BindingGroup ();
-        spring_bindings.bind ("velocity", wide_velocity_row, "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("velocity", narrow_velocity_row, "value", SYNC_CREATE | BIDIRECTIONAL);
+
+        spring_bindings.bind (
+            "velocity", wide_velocity_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
+        spring_bindings.bind (
+            "velocity", narrow_velocity_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
 

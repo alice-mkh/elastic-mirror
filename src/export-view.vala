@@ -52,7 +52,8 @@ public class SpringEditor.ExportView : Adw.Bin {
         rust_buffer.language = lang_manager.get_language ("rust");
         vala_buffer.language = lang_manager.get_language ("vala");
 
-        Adw.StyleManager.get_default ().notify["dark"].connect (update_style_scheme);
+        var style_manager = Adw.StyleManager.get_default ();
+        style_manager.notify["dark"].connect (update_style_scheme);
 
         update_style_scheme ();
 
@@ -68,20 +69,23 @@ public class SpringEditor.ExportView : Adw.Bin {
     }
 
     private void update_style_scheme () {
-        var name = Adw.StyleManager.get_default ().dark ? "solarized-dark" : "solarized-light";
-        var style_manager = GtkSource.StyleSchemeManager.get_default ();
+        var style_manager = Adw.StyleManager.get_default ();
+        var name = style_manager.dark ? "solarized-dark" : "solarized-light";
+        var scheme_manager = GtkSource.StyleSchemeManager.get_default ();
 
-        c_buffer.style_scheme = style_manager.get_scheme (name);
-        js_buffer.style_scheme = style_manager.get_scheme (name);
-        python_buffer.style_scheme = style_manager.get_scheme (name);
-        rust_buffer.style_scheme = style_manager.get_scheme (name);
-        vala_buffer.style_scheme = style_manager.get_scheme (name);
+        c_buffer.style_scheme = scheme_manager.get_scheme (name);
+        js_buffer.style_scheme = scheme_manager.get_scheme (name);
+        python_buffer.style_scheme = scheme_manager.get_scheme (name);
+        rust_buffer.style_scheme = scheme_manager.get_scheme (name);
+        vala_buffer.style_scheme = scheme_manager.get_scheme (name);
     }
 
     private string create_code (string language) {
         try {
-            var tmpl = new Template.Template (null);
-            tmpl.parse_resource (@"/org/gnome/design/SpringEditor/templates/$language.tmpl", null);
+            var template_path = @"/org/gnome/design/SpringEditor/templates/$language.tmpl";
+
+            var template = new Template.Template (null);
+            template.parse_resource (template_path, null);
 
             var scope = new Template.Scope ();
             scope.set_string ("damping", "%.1lf".printf (spring.damping));
@@ -95,7 +99,7 @@ public class SpringEditor.ExportView : Adw.Bin {
             scope.set_boolean ("has_epsilon", spring.is_epsilon_modified ());
             scope.set_boolean ("has_velocity", spring.is_velocity_modified ());
 
-            return tmpl.expand_string (scope).chomp ();
+            return template.expand_string (scope).chomp ();
         } catch (Error e) {
             error ("Error parsing %s template: %s", language, e.message);
         }
