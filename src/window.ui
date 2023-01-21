@@ -74,6 +74,7 @@
                                         <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
                                         <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
                                         <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
+                                        <property name="velocity"  bind-source="SpringEditorWindow" bind-property="velocity"  bind-flags="sync-create|bidirectional"/>
                                       </object>
                                     </property>
                                   </object>
@@ -250,7 +251,7 @@
                             <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
                             <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
                             <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
-                            <property name="velocity"  bind-source="basic_view"         bind-property="velocity"  bind-flags="sync-create"/>
+                            <property name="velocity"  bind-source="SpringEditorWindow" bind-property="velocity"  bind-flags="sync-create"/>
                           </object>
                         </child>
                       </object>

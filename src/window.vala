@@ -24,6 +24,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     public double mass { get; set; }
     public double stiffness { get; set; }
     public double epsilon { get; set; }
+    public double velocity { get; set; }
 
     public double lower_damping { get; set; }
     public double upper_damping { get; set; }
@@ -56,7 +57,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         notify["mass"].connect (reset);
         notify["stiffness"].connect (reset);
         notify["epsilon"].connect (reset);
-        basic_view.notify["velocity"].connect (reset);
+        notify["velocity"].connect (reset);
 
         reset_values ();
     }
@@ -76,7 +77,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
                             mass != DEFAULT_MASS ||
                             stiffness != DEFAULT_STIFFNESS ||
                             epsilon != DEFAULT_EPSILON ||
-                            basic_view.velocity != DEFAULT_VELOCITY);
+                            velocity != DEFAULT_VELOCITY);
 
         basic_view.reset ();
         interactive_view.reset ();
@@ -88,7 +89,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         mass = DEFAULT_MASS;
         stiffness = DEFAULT_STIFFNESS;
         epsilon = DEFAULT_EPSILON;
-        basic_view.velocity = DEFAULT_VELOCITY;
+        velocity = DEFAULT_VELOCITY;
     }
 
     private void sync_damping () {
