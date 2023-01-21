@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="spring-editor">
   <enum id="org.gnome.design.SpringEditor.Language">
+    <!-- Nicks have to be 2+ letters, so "c" doesn't work -->
     <value nick="cc" value="0"/>
-    <value nick="js" value="1"/>
+    <value nick="javascript" value="1"/>
     <value nick="python" value="2"/>
     <value nick="rust" value="3"/>
     <value nick="vala" value="4"/>
