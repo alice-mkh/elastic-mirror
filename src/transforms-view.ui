@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="Adw" version="1.0"/>
+  <template class="SpringEditorTransformsView" parent="AdwBin">
+    <property name="child">
+      <object class="GtkFlowBox">
+        <property name="homogeneous">True</property>
+        <property name="min-children-per-line">1</property>
+        <property name="max-children-per-line">2</property>
+        <property name="selection-mode">none</property>
+        <property name="can-focus">False</property>
+        <style>
+          <class name="demo-grid"/>
+        </style>
+        <child>
+          <object class="GtkBox">
+            <property name="homogeneous">True</property>
+            <child>
+              <object class="SpringEditorTransformBin" id="scale_bin">
+                <property name="height-request">160</property>
+                <property name="width-request">140</property>
+                <property name="child">
+                  <object class="AdwBin">
+                    <property name="halign">center</property>
+                    <property name="valign">center</property>
+                    <style>
+                      <class name="scale"/>
+                    </style>
+                  </object>
+                </property>
+              </object>
+            </child>
+            <child>
+              <object class="SpringEditorTransformBin" id="htranslate_bin">
+                <property name="height-request">160</property>
+                <property name="width-request">140</property>
+                <property name="child">
+                  <object class="AdwBin">
+                    <property name="halign">center</property>
+                    <property name="valign">center</property>
+                    <style>
+                      <class name="htranslate"/>
+                    </style>
+                  </object>
+                </property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox">
+            <property name="homogeneous">True</property>
+            <child>
+              <object class="SpringEditorTransformBin" id="rotate_bin">
+                <property name="height-request">160</property>
+                <property name="width-request">140</property>
+                <property name="child">
+                  <object class="AdwBin">
+                    <property name="halign">center</property>
+                    <property name="valign">center</property>
+                    <style>
+                      <class name="rotate"/>
+                    </style>
+                  </object>
+                </property>
+              </object>
+            </child>
+            <child>
+              <object class="SpringEditorTransformBin" id="vtranslate_bin">
+                <property name="height-request">160</property>
+                <property name="width-request">140</property>
+                <property name="child">
+                  <object class="AdwBin">
+                    <property name="halign">center</property>
+                    <property name="valign">center</property>
+                    <style>
+                      <class name="vtranslate"/>
+                    </style>
+                  </object>
+                </property>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </property>
+  </template>
+</interface>

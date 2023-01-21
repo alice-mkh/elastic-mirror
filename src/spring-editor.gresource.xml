@@ -14,6 +14,7 @@
     <file preprocess="xml-stripblanks">interactive-view.ui</file>
     <file preprocess="xml-stripblanks">preferences-window.ui</file>
     <file preprocess="xml-stripblanks">properties-view.ui</file>
+    <file preprocess="xml-stripblanks">transforms-view.ui</file>
     <file preprocess="xml-stripblanks">window.ui</file>
 
     <file>style.css</file>
