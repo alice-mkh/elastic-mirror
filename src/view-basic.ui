@@ -3,10 +3,6 @@
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
   <template class="SpringEditorViewBasic" parent="AdwBin">
-    <property name="overflow">hidden</property>
-    <style>
-      <class name="basic-view"/>
-    </style>
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
