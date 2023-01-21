@@ -68,11 +68,7 @@
                                 <property name="title" translatable="yes">Basic</property>
                                 <property name="child">
                                   <object class="SpringEditorBasicView" id="basic_view">
-                                    <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
-                                    <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
-                                    <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                                    <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
-                                    <property name="velocity"  bind-source="SpringEditorWindow" bind-property="velocity"  bind-flags="sync-create|bidirectional"/>
+                                    <property name="spring" bind-source="SpringEditorWindow" bind-property="spring"/>
                                   </object>
                                 </property>
                               </object>
@@ -82,10 +78,7 @@
                                 <property name="title" translatable="yes">Interactive</property>
                                 <property name="child">
                                   <object class="SpringEditorInteractiveView" id="interactive_view">
-                                    <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
-                                    <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
-                                    <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                                    <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
+                                    <property name="spring" bind-source="SpringEditorWindow" bind-property="spring"/>
                                   </object>
                                 </property>
                               </object>
@@ -95,20 +88,13 @@
                       </object>
                     </child>
                     <child>
-                      <object class="SpringEditorPropertiesView" id="properties_view">
-                        <property name="damping"     bind-source="SpringEditorWindow" bind-property="damping"     bind-flags="sync-create|bidirectional"/>
-                        <property name="mass"        bind-source="SpringEditorWindow" bind-property="mass"        bind-flags="sync-create|bidirectional"/>
-                        <property name="stiffness"   bind-source="SpringEditorWindow" bind-property="stiffness"   bind-flags="sync-create|bidirectional"/>
-                        <property name="epsilon"     bind-source="SpringEditorWindow" bind-property="epsilon"     bind-flags="sync-create|bidirectional"/>
+                      <object class="SpringEditorPropertiesView">
+                        <property name="spring" bind-source="SpringEditorWindow" bind-property="spring"/>
                       </object>
                     </child>
                     <child>
                       <object class="SpringEditorExportView">
-                        <property name="damping"   bind-source="SpringEditorWindow" bind-property="damping"   bind-flags="sync-create"/>
-                        <property name="mass"      bind-source="SpringEditorWindow" bind-property="mass"      bind-flags="sync-create"/>
-                        <property name="stiffness" bind-source="SpringEditorWindow" bind-property="stiffness" bind-flags="sync-create"/>
-                        <property name="epsilon"   bind-source="SpringEditorWindow" bind-property="epsilon"   bind-flags="sync-create"/>
-                        <property name="velocity"  bind-source="SpringEditorWindow" bind-property="velocity"  bind-flags="sync-create"/>
+                        <property name="spring" bind-source="SpringEditorWindow" bind-property="spring"/>
                       </object>
                     </child>
                   </object>

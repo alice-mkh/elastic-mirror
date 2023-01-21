@@ -2,6 +2,27 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/export-view.ui")]
 public class SpringEditor.ExportView : Adw.Bin {
+    private SpringParams _spring;
+    public SpringParams spring {
+        get { return _spring; }
+        set {
+            if (spring == value)
+                return;
+
+            if (spring != null)
+                spring.changed.disconnect (update_code);
+
+            _spring = value;
+
+            if (spring != null)
+                spring.changed.connect (update_code);
+
+            update_code ();
+        }
+    }
+
+    public bool use_damping { get; set; }
+
     [GtkChild]
     private unowned Gtk.Stack stack;
     [GtkChild]
@@ -14,14 +35,6 @@ public class SpringEditor.ExportView : Adw.Bin {
     private unowned GtkSource.Buffer rust_buffer;
     [GtkChild]
     private unowned GtkSource.Buffer vala_buffer;
-
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double epsilon { get; set; }
-    public double velocity { get; set; }
-
-    public bool use_damping { get; set; }
 
     private Settings settings;
 
@@ -42,13 +55,7 @@ public class SpringEditor.ExportView : Adw.Bin {
         Adw.StyleManager.get_default ().notify["dark"].connect (update_style_scheme);
 
         update_style_scheme ();
-        update_code ();
 
-        notify["damping"].connect (update_code);
-        notify["mass"].connect (update_code);
-        notify["stiffness"].connect (update_code);
-        notify["epsilon"].connect (update_code);
-        notify["velocity"].connect (update_code);
         notify["use-damping"].connect (update_code);
     }
 
@@ -69,10 +76,6 @@ public class SpringEditor.ExportView : Adw.Bin {
         vala_buffer.style_scheme = style_manager.get_scheme (name);
     }
 
-    private double get_damping_ratio () {
-        return Utils.damping_to_damping_ratio (damping, mass, stiffness);
-    }
-
     private string construct_c_code () {
         var builder = new StringBuilder ();
 
@@ -84,20 +87,20 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("target = adw_property_animation_target_new (G_OBJECT (widget), \"progress\");\n");
 
         if (use_damping)
-            builder.append_printf ("params = adw_spring_params_new_full (%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("params = adw_spring_params_new_full (%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
         else
-            builder.append_printf ("params = adw_spring_params_new (%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
+            builder.append_printf ("params = adw_spring_params_new (%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
 
         builder.append ("animation = adw_spring_animation_new (widget, 0.0, 1.0, params, target);\n");
 
-        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
+        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
             builder.append ("\n");
 
-            if (epsilon != Utils.DEFAULT_EPSILON)
-                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", epsilon);
+            if (spring.is_epsilon_modified ())
+                builder.append_printf ("adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), %.5lf);\n", spring.epsilon);
 
-            if (velocity != Utils.DEFAULT_VELOCITY)
-                builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", velocity);
+            if (spring.is_velocity_modified ())
+                builder.append_printf ("adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), %.1lf);\n", spring.velocity);
         }
 
         builder.erase (builder.len - 1);
@@ -111,20 +114,20 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("let target = Adw.PropertyAnimationTarget.new(widget, 'progress');\n");
 
         if (use_damping)
-            builder.append_printf ("let params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("let params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
         else
-            builder.append_printf ("let params = new Adw.SpringParams(%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
+            builder.append_printf ("let params = new Adw.SpringParams(%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
 
         builder.append ("let animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target);\n");
 
-        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
+        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
             builder.append ("\n");
 
-            if (epsilon != Utils.DEFAULT_EPSILON)
-                builder.append_printf ("animation.epsilon = %.5lf;\n", epsilon);
+            if (spring.is_epsilon_modified ())
+                builder.append_printf ("animation.epsilon = %.5lf;\n", spring.epsilon);
 
-            if (velocity != Utils.DEFAULT_VELOCITY)
-                builder.append_printf ("animation.initial_velocity = %.1lf;\n", velocity);
+            if (spring.is_velocity_modified ())
+                builder.append_printf ("animation.initial_velocity = %.1lf;\n", spring.velocity);
         }
 
         builder.erase (builder.len - 1);
@@ -138,20 +141,20 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("target = Adw.PropertyAnimationTarget.new(widget, 'progress')\n");
 
         if (use_damping)
-            builder.append_printf ("params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf)\n", damping, mass, stiffness);
+            builder.append_printf ("params = Adw.SpringParams.new_full(%.1lf, %.1lf, %.1lf)\n", spring.damping, spring.mass, spring.stiffness);
         else
-            builder.append_printf ("params = Adw.SpringParams(%.2lf, %.1lf, %.1lf)\n", get_damping_ratio (), mass, stiffness);
+            builder.append_printf ("params = Adw.SpringParams(%.2lf, %.1lf, %.1lf)\n", spring.damping_ratio, spring.mass, spring.stiffness);
 
         builder.append ("animation = Adw.SpringAnimation.new(widget, 0.0, 1.0, params, target)\n");
 
-        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
+        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
             builder.append ("\n");
 
-            if (epsilon != Utils.DEFAULT_EPSILON)
-                builder.append_printf ("animation.props.epsilon = %.5lf\n", epsilon);
+            if (spring.is_epsilon_modified ())
+                builder.append_printf ("animation.props.epsilon = %.5lf\n", spring.epsilon);
 
-            if (velocity != Utils.DEFAULT_VELOCITY)
-                builder.append_printf ("animation.props.initial_velocity = %.1lf\n", velocity);
+            if (spring.is_velocity_modified ())
+                builder.append_printf ("animation.props.initial_velocity = %.1lf\n", spring.velocity);
         }
 
         builder.erase (builder.len - 1);
@@ -164,20 +167,20 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         builder.append ("let target = adw::PropertyAnimationTarget::new(&widget, \"progress\");\n");
         if (use_damping)
-            builder.append_printf ("let params = adw::SpringParams::new_full(%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("let params = adw::SpringParams::new_full(%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
         else
-            builder.append_printf ("let params = adw::SpringParams::new(%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
+            builder.append_printf ("let params = adw::SpringParams::new(%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
 
         builder.append ("let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, &params, &target);\n");
 
-        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
+        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
             builder.append ("\n");
 
-            if (epsilon != Utils.DEFAULT_EPSILON)
-                builder.append_printf ("animation.set_epsilon(%.5lf);\n", epsilon);
+            if (spring.is_epsilon_modified ())
+                builder.append_printf ("animation.set_epsilon(%.5lf);\n", spring.epsilon);
 
-            if (velocity != Utils.DEFAULT_VELOCITY)
-                builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", velocity);
+            if (spring.is_velocity_modified ())
+                builder.append_printf ("animation.set_initial_velocity(%.1lf);\n", spring.velocity);
         }
 
         builder.erase (builder.len - 1);
@@ -191,21 +194,21 @@ public class SpringEditor.ExportView : Adw.Bin {
         builder.append ("var target = new Adw.PropertyAnimationTarget (widget, \"progress\");\n");
 
         if (use_damping)
-            builder.append_printf ("var params = new Adw.SpringParams.full (%.1lf, %.1lf, %.1lf);\n", damping, mass, stiffness);
+            builder.append_printf ("var params = new Adw.SpringParams.full (%.1lf, %.1lf, %.1lf);\n", spring.damping, spring.mass, spring.stiffness);
         else
-            builder.append_printf ("var params = new Adw.SpringParams (%.2lf, %.1lf, %.1lf);\n", get_damping_ratio (), mass, stiffness);
+            builder.append_printf ("var params = new Adw.SpringParams (%.2lf, %.1lf, %.1lf);\n", spring.damping_ratio, spring.mass, spring.stiffness);
 
         builder.append ("var animation = new Adw.SpringAnimation (widget, 0.0, 1.0, params, target);");
 
-        if (epsilon != Utils.DEFAULT_EPSILON || velocity != Utils.DEFAULT_VELOCITY) {
+        if (spring.is_epsilon_modified () || spring.is_velocity_modified ()) {
             builder.erase (builder.len - 1);
             builder.append (" {\n");
 
-            if (epsilon != Utils.DEFAULT_EPSILON)
-                builder.append_printf ("    epsilon = %.5lf,\n", epsilon);
+            if (spring.is_epsilon_modified ())
+                builder.append_printf ("    epsilon = %.5lf,\n", spring.epsilon);
 
-            if (velocity != Utils.DEFAULT_VELOCITY)
-                builder.append_printf ("    initial_velocity = %.1lf,\n", velocity);
+            if (spring.is_velocity_modified ())
+                builder.append_printf ("    initial_velocity = %.1lf,\n", spring.velocity);
 
             builder.erase (builder.len - 2);
             builder.append ("\n};");

@@ -2,18 +2,12 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
 public class SpringEditor.Window : Gtk.ApplicationWindow {
+    public SpringParams spring { get; set; }
+
     [GtkChild]
     private unowned InteractiveView interactive_view;
     [GtkChild]
-    private unowned PropertiesView properties_view;
-    [GtkChild]
     private unowned Adw.ToastOverlay toast_overlay;
-
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double epsilon { get; set; }
-    public double velocity { get; set; }
 
     public Window (Gtk.Application app) {
         Object (application: app);
@@ -25,39 +19,24 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         typeof (PropertiesView).ensure ();
 
         install_action ("editor.reset", null, widget => {
-            ((Window) widget).reset ();
+            ((Window) widget).spring.reset_to_defaults ();
         });
     }
 
     construct {
-        notify["damping"].connect (values_changed);
-        notify["mass"].connect (values_changed);
-        notify["stiffness"].connect (values_changed);
-        notify["epsilon"].connect (values_changed);
-        notify["velocity"].connect (values_changed);
+        spring = new SpringParams ();
 
-        reset ();
+        spring.notify["is-modified"].connect (() => {
+            action_set_enabled ("editor.reset", spring.is_modified);
+        });
+
+        action_set_enabled ("editor.reset", false);
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
         base.snapshot (snapshot);
 
         interactive_view.snapshot_toplevel (this, snapshot);
-    }
-
-    private void values_changed () {
-        action_set_enabled ("editor.reset",
-                            damping != Utils.DEFAULT_DAMPING ||
-                            mass != Utils.DEFAULT_MASS ||
-                            stiffness != Utils.DEFAULT_STIFFNESS ||
-                            epsilon != Utils.DEFAULT_EPSILON ||
-                            velocity != Utils.DEFAULT_VELOCITY);
-    }
-
-    private void reset () {
-        properties_view.reset ();
-
-        velocity = Utils.DEFAULT_VELOCITY;
     }
 
     public void show_copy_toast () {

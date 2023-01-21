@@ -2,27 +2,8 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/basic-view.ui")]
 public class SpringEditor.BasicView : Adw.Bin {
-    public double damping { get; set; }
-    public double mass { get; set; }
-    public double stiffness { get; set; }
-    public double epsilon { get; set; }
-    public double velocity { get; set; }
-
-    private bool _showing_graph;
-    public bool showing_graph {
-        get { return _showing_graph; }
-        set {
-            if (showing_graph == value)
-                return;
-
-            _showing_graph = value;
-
-            if (showing_graph)
-                stack.visible_child = graph_view;
-            else
-                stack.visible_child = transforms_view;
-        }
-    }
+    public SpringParams spring { get; set; }
+    public bool showing_graph { get; set; }
 
     [GtkChild]
     private unowned Gtk.Stack stack;
@@ -30,20 +11,36 @@ public class SpringEditor.BasicView : Adw.Bin {
     private unowned TransformsView transforms_view;
     [GtkChild]
     private unowned GraphView graph_view;
+    [GtkChild]
+    private unowned Gtk.Adjustment velocity_adj;
+
+    private BindingGroup spring_bindings;
 
     static construct {
         typeof (AdjustmentRow).ensure ();
 
         install_property_action ("editor.toggle-graph", "showing-graph");
         install_action ("editor.run-animation", null, widget => {
-            ((BasicView) widget).run_animation ();
+            var self = widget as BasicView;
+
+            if (self.showing_graph)
+                self.graph_view.run_animation ();
+            else
+                self.transforms_view.run_animation ();
         });
     }
 
-    private void run_animation () {
-        if (showing_graph)
-            graph_view.run_animation ();
-        else
-            transforms_view.run_animation ();
+    construct {
+        spring_bindings = new BindingGroup ();
+        spring_bindings.bind ("velocity", velocity_adj, "value", SYNC_CREATE | BIDIRECTIONAL);
+
+        bind_property ("spring", spring_bindings, "source", DEFAULT);
+
+        notify["showing-graph"].connect (() => {
+            if (showing_graph)
+                stack.visible_child = graph_view;
+            else
+                stack.visible_child = transforms_view;
+        });
     }
 }

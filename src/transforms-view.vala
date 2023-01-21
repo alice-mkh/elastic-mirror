@@ -2,11 +2,24 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/transforms-view.ui")]
 public class SpringEditor.TransformsView : Adw.Bin {
-    public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
-    public double mass { get; set; default = Utils.DEFAULT_MASS; }
-    public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }
-    public double epsilon { get; set; default = Utils.DEFAULT_EPSILON; }
-    public double velocity { get; set; default = Utils.DEFAULT_VELOCITY; }
+    private SpringParams _spring;
+    public SpringParams spring {
+        get { return _spring; }
+        set {
+            if (spring == value)
+                return;
+
+            if (spring != null)
+                spring.changed.disconnect (reset_animation);
+
+            _spring = value;
+
+            if (spring != null)
+                spring.changed.connect (reset_animation);
+
+            reset_animation ();
+        }
+    }
 
     [GtkChild]
     private unowned TransformBin scale_bin;
@@ -22,29 +35,20 @@ public class SpringEditor.TransformsView : Adw.Bin {
 
     construct {
         animation = new Adw.SpringAnimation (
-            this, 0, 1,
-            new Adw.SpringParams.full (damping, mass, stiffness),
+            this, 0, 1, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (set_value)
         );
 
         animation.follow_enable_animations_setting = false;
 
-        notify["damping"].connect (values_changed);
-        notify["mass"].connect (values_changed);
-        notify["stiffness"].connect (values_changed);
-        notify["epsilon"].connect (values_changed);
-        notify["velocity"].connect (values_changed);
-
         set_value (0);
-        values_changed ();
     }
 
     public void run_animation () {
+        spring.apply (animation);
+
         animation.value_from = animation.value;
         animation.value_to = invert ? 0 : 1;
-        animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        animation.initial_velocity = velocity;
-        animation.epsilon = epsilon;
 
         animation.play ();
 
@@ -63,7 +67,7 @@ public class SpringEditor.TransformsView : Adw.Bin {
         rotate_bin.transform = new Gsk.Transform ().rotate (r);
     }
 
-    private void values_changed () {
+    private void reset_animation () {
         animation.value_from = invert ? 1 : 0;
 
         animation.reset ();
@@ -72,6 +76,6 @@ public class SpringEditor.TransformsView : Adw.Bin {
     protected override void unmap () {
         base.unmap ();
 
-        values_changed ();
+        reset_animation ();
     }
 }

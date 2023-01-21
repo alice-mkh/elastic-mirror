@@ -4,11 +4,24 @@
 public class SpringEditor.GraphView : Adw.Bin {
     private const int TOP_PADDING = 24;
 
-    public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
-    public double mass { get; set; default = Utils.DEFAULT_MASS; }
-    public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }
-    public double epsilon { get; set; default = Utils.DEFAULT_EPSILON; }
-    public double velocity { get; set; default = Utils.DEFAULT_VELOCITY; }
+    private SpringParams _spring;
+    public SpringParams spring {
+        get { return _spring; }
+        set {
+            if (spring == value)
+                return;
+
+            if (spring != null)
+                spring.changed.disconnect (update_graph);
+
+            _spring = value;
+
+            if (spring != null)
+                spring.changed.connect (update_graph);
+
+            update_graph ();
+        }
+    }
 
     [GtkChild]
     private unowned Gtk.DrawingArea darea;
@@ -38,22 +51,13 @@ public class SpringEditor.GraphView : Adw.Bin {
         darea.set_draw_func (draw_cb);
 
         animation = new Adw.SpringAnimation (
-            this, 0, 1,
-            new Adw.SpringParams.full (damping, mass, stiffness),
+            this, 0, 1, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (value => {
                 add_graph_point (get_frame_clock ().get_frame_time (), value);
             })
         );
 
         animation.follow_enable_animations_setting = false;
-
-        notify["damping"].connect (values_changed);
-        notify["mass"].connect (values_changed);
-        notify["stiffness"].connect (values_changed);
-        notify["epsilon"].connect (values_changed);
-        notify["velocity"].connect (values_changed);
-
-        values_changed ();
     }
 
     public void run_animation () {
@@ -88,15 +92,10 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         calculated_points = {};
 
-        if (mass == 0 || epsilon == 0)
-            return;
-
         min = 0;
         max = 1;
 
-        animation.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        animation.initial_velocity = velocity;
-        animation.epsilon = epsilon;
+        spring.apply (animation);
 
         if (animation.estimated_duration == uint.MAX) {
             duration = -1;
@@ -132,7 +131,7 @@ public class SpringEditor.GraphView : Adw.Bin {
         darea.queue_draw ();
     }
 
-    private void values_changed () {
+    private void update_graph () {
         animation.reset ();
 
         points = {};
@@ -221,6 +220,6 @@ public class SpringEditor.GraphView : Adw.Bin {
     protected override void unmap () {
         base.unmap ();
 
-        values_changed ();
+        update_graph ();
     }
 }

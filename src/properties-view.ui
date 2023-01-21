@@ -19,16 +19,14 @@
             <property name="visible" bind-source="SpringEditorPropertiesView" bind-property="use-damping" bind-flags="sync-create"/>
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorAdjustmentRow">
+              <object class="SpringEditorAdjustmentRow" id="damping_row">
                 <property name="title" translatable="yes">Damping</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
                 <property name="digits">1</property>
-                <property name="default" bind-source="SpringEditorPropertiesView" bind-property="default-damping"/>
                 <property name="adjustment">
-                  <object class="GtkAdjustment">
-                    <property name="lower" bind-source="SpringEditorPropertiesView" bind-property="lower-damping"/>
-                    <property name="upper" bind-source="SpringEditorPropertiesView" bind-property="upper-damping"/>
-                    <property name="value" bind-source="SpringEditorPropertiesView" bind-property="damping" bind-flags="bidirectional"/>
+                  <object class="GtkAdjustment" id="damping_adj">
+                    <property name="lower">0.2</property>
+                    <property name="upper">30</property>
                     <property name="step-increment">0.1</property>
                     <property name="page-increment">0.5</property>
                   </object>
@@ -51,10 +49,9 @@
                 <property name="digits">2</property>
                 <property name="default">1</property>
                 <property name="adjustment">
-                  <object class="GtkAdjustment">
+                  <object class="GtkAdjustment" id="damping_ratio_adj">
                     <property name="lower">0.01</property>
                     <property name="upper">1.5</property>
-                    <property name="value" bind-source="SpringEditorPropertiesView" bind-property="damping-ratio" bind-flags="bidirectional"/>
                     <property name="step-increment">0.01</property>
                     <property name="page-increment">0.05</property>
                   </object>
@@ -76,10 +73,9 @@
                 <property name="digits">1</property>
                 <property name="default">1</property>
                 <property name="adjustment">
-                  <object class="GtkAdjustment">
+                  <object class="GtkAdjustment" id="mass_adj">
                     <property name="lower">0.1</property>
                     <property name="upper">10</property>
-                    <property name="value" bind-source="SpringEditorPropertiesView" bind-property="mass" bind-flags="bidirectional"/>
                     <property name="step-increment">0.1</property>
                     <property name="page-increment">0.5</property>
                   </object>
@@ -101,10 +97,9 @@
                 <property name="digits">1</property>
                 <property name="default">100</property>
                 <property name="adjustment">
-                  <object class="GtkAdjustment">
+                  <object class="GtkAdjustment" id="stiffness_adj">
                     <property name="lower">0.1</property>
                     <property name="upper">1000</property>
-                    <property name="value" bind-source="SpringEditorPropertiesView" bind-property="stiffness" bind-flags="bidirectional"/>
                     <property name="step-increment">10</property>
                     <property name="page-increment">50</property>
                   </object>
@@ -126,10 +121,9 @@
                 <property name="digits">5</property>
                 <property name="default">0.001</property>
                 <property name="adjustment">
-                  <object class="GtkAdjustment">
+                  <object class="GtkAdjustment" id="epsilon_adj">
                     <property name="lower">0.00001</property>
                     <property name="upper">0.01</property>
-                    <property name="value" bind-source="SpringEditorPropertiesView" bind-property="epsilon" bind-flags="bidirectional"/>
                     <property name="step-increment">0.0001</property>
                     <property name="page-increment">0.01</property>
                   </object>

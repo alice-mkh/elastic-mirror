@@ -13,20 +13,12 @@
             <property name="interpolate-size">True</property>
             <child>
               <object class="SpringEditorTransformsView" id="transforms_view">
-                <property name="damping"   bind-source="SpringEditorBasicView" bind-property="damping"   bind-flags="sync-create"/>
-                <property name="mass"      bind-source="SpringEditorBasicView" bind-property="mass"      bind-flags="sync-create"/>
-                <property name="stiffness" bind-source="SpringEditorBasicView" bind-property="stiffness" bind-flags="sync-create"/>
-                <property name="epsilon"   bind-source="SpringEditorBasicView" bind-property="epsilon"   bind-flags="sync-create"/>
-                <property name="velocity"  bind-source="SpringEditorBasicView" bind-property="velocity"  bind-flags="sync-create"/>
+                <property name="spring" bind-source="SpringEditorBasicView" bind-property="spring"/>
               </object>
             </child>
             <child>
               <object class="SpringEditorGraphView" id="graph_view">
-                <property name="damping"   bind-source="SpringEditorBasicView" bind-property="damping"   bind-flags="sync-create"/>
-                <property name="mass"      bind-source="SpringEditorBasicView" bind-property="mass"      bind-flags="sync-create"/>
-                <property name="stiffness" bind-source="SpringEditorBasicView" bind-property="stiffness" bind-flags="sync-create"/>
-                <property name="epsilon"   bind-source="SpringEditorBasicView" bind-property="epsilon"   bind-flags="sync-create"/>
-                <property name="velocity"  bind-source="SpringEditorBasicView" bind-property="velocity"  bind-flags="sync-create"/>
+                <property name="spring" bind-source="SpringEditorBasicView" bind-property="spring"/>
               </object>
             </child>
           </object>
@@ -139,7 +131,6 @@
   <object class="GtkAdjustment" id="velocity_adj">
     <property name="lower">-50</property>
     <property name="upper">50</property>
-    <property name="value" bind-source="SpringEditorBasicView" bind-property="velocity" bind-flags="sync-create|bidirectional"/>
     <property name="step-increment">1</property>
     <property name="page-increment">10</property>
   </object>

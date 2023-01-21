@@ -8,9 +8,9 @@ spring_editor_sources = [
   'main.vala',
   'preferences-window.vala',
   'properties-view.vala',
+  'spring-params.vala',
   'transform-bin.vala',
   'transforms-view.vala',
-  'utils.vala',
   'window.vala',
 ]
 

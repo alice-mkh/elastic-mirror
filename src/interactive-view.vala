@@ -2,10 +2,24 @@
 
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/interactive-view.ui")]
 public class SpringEditor.InteractiveView : TransformBin {
-    public double damping { get; set; default = Utils.DEFAULT_DAMPING; }
-    public double mass { get; set; default = Utils.DEFAULT_MASS; }
-    public double stiffness { get; set; default = Utils.DEFAULT_STIFFNESS; }
-    public double epsilon { get; set; default = Utils.DEFAULT_EPSILON; }
+    private SpringParams _spring;
+    public SpringParams spring {
+        get { return _spring; }
+        set {
+            if (spring == value)
+                return;
+
+            if (spring != null)
+                spring.changed.disconnect (reset_animation);
+
+            _spring = value;
+
+            if (spring != null)
+                spring.changed.connect (reset_animation);
+
+            reset_animation ();
+        }
+    }
 
     [GtkChild]
     private unowned Gtk.Gesture drag_gesture;
@@ -37,11 +51,6 @@ public class SpringEditor.InteractiveView : TransformBin {
         set_translation (this.start_x, this.start_y);
 
         child.cursor = new Gdk.Cursor.from_name ("grabbing", null);
-
-        notify["damping"].connect (values_changed);
-        notify["mass"].connect (values_changed);
-        notify["stiffness"].connect (values_changed);
-        notify["epsilon"].connect (values_changed);
     }
 
     [GtkCallback]
@@ -60,14 +69,14 @@ public class SpringEditor.InteractiveView : TransformBin {
         swipe_gesture.group (drag_gesture);
 
         animation_x = new Adw.SpringAnimation (
-            child, 0, 0, new Adw.SpringParams.full (damping, mass, stiffness),
+            child, 0, 0, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (value => {
                 set_translation (animation_x.value, last_y);
             })
         );
 
         animation_y = new Adw.SpringAnimation (
-            child, 0, 0, new Adw.SpringParams.full (damping, mass, stiffness),
+            child, 0, 0, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (value => {
                 set_translation (last_y, animation_y.value);
             })
@@ -81,11 +90,8 @@ public class SpringEditor.InteractiveView : TransformBin {
     private void animate (double velocity_x, double velocity_y) {
         child.cursor = new Gdk.Cursor.from_name ("grab", null);
 
-        animation_x.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-        animation_y.spring_params = new Adw.SpringParams.full (damping, mass, stiffness);
-
-        animation_x.epsilon = epsilon;
-        animation_y.epsilon = epsilon;
+        spring.apply (animation_x);
+        spring.apply (animation_y);
 
         animation_x.value_from = last_x;
         animation_y.value_from = last_y;
@@ -103,7 +109,7 @@ public class SpringEditor.InteractiveView : TransformBin {
         transform = new Gsk.Transform ().translate ({ (float) x, (float) y });
     }
 
-    private void values_changed () {
+    private void reset_animation () {
         animation_x.reset ();
         animation_y.reset ();
 
@@ -136,7 +142,7 @@ public class SpringEditor.InteractiveView : TransformBin {
     protected override void unmap () {
         base.unmap ();
 
-        values_changed ();
+        reset_animation ();
     }
 
     public void snapshot_toplevel (Gtk.Widget toplevel, Gtk.Snapshot snapshot) {
