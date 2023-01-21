@@ -60,7 +60,7 @@
                 {
                     "type" : "git",
                     "url" : "https://gitlab.gnome.org/GNOME/libadwaita.git",
-                    "branch" : "wip/exalm/spring-api"
+                    "branch" : "wip/exalm/animations-follow-thing"
                 }
             ]
         },

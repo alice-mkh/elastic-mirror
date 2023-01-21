@@ -67,6 +67,9 @@ public class SpringEditor.ViewInteractive : TransformBin {
                 set_translation (last_y, animation_y.value);
             })
         );
+
+        animation_x.follow_enable_animations_setting = false;
+        animation_y.follow_enable_animations_setting = false;
     }
 
     [GtkCallback]

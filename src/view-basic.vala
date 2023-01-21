@@ -66,6 +66,9 @@ public class SpringEditor.ViewBasic : Adw.Bin {
             })
         );
 
+        animation.follow_enable_animations_setting = false;
+        plot_animation.follow_enable_animations_setting = false;
+
         set_value (0);
         reset ();
     }
