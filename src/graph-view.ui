@@ -7,7 +7,7 @@
       <object class="GtkOverlay">
         <property name="child">
           <object class="GtkDrawingArea" id="darea">
-            <property name="height-request">319</property>
+            <property name="height-request">279</property>
           </object>
         </property>
         <child type="overlay">
