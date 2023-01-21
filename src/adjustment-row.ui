@@ -19,9 +19,7 @@
             <property name="halign">start</property>
             <property name="ellipsize">end</property>
             <property name="xalign">0</property>
-            <binding name="label">
-              <lookup name="title">SpringEditorAdjustmentRow</lookup>
-            </binding>
+            <property name="label" bind-source="SpringEditorAdjustmentRow" bind-property="title" bind-flags="sync-create"/>
             <style>
               <class name="title"/>
             </style>
@@ -49,9 +47,7 @@
                         <property name="margin-start">6</property>
                         <property name="margin-end">6</property>
                         <property name="xalign">0</property>
-                        <binding name="label">
-                          <lookup name="description">SpringEditorAdjustmentRow</lookup>
-                        </binding>
+                        <property name="label" bind-source="SpringEditorAdjustmentRow" bind-property="description" bind-flags="sync-create"/>
                       </object>
                     </property>
                   </object>
@@ -71,12 +67,8 @@
           <object class="GtkSpinButton">
             <property name="valign">center</property>
             <property name="margin-end">12</property>
-            <binding name="adjustment">
-              <lookup name="adjustment">SpringEditorAdjustmentRow</lookup>
-            </binding>
-            <binding name="digits">
-              <lookup name="digits">SpringEditorAdjustmentRow</lookup>
-            </binding>
+            <property name="adjustment" bind-source="SpringEditorAdjustmentRow" bind-property="adjustment" bind-flags="sync-create"/>
+            <property name="digits" bind-source="SpringEditorAdjustmentRow" bind-property="digits" bind-flags="sync-create"/>
             <layout>
               <property name="column">2</property>
             </layout>
@@ -87,9 +79,7 @@
             <property name="valign">center</property>
             <property name="margin-top">3</property>
             <property name="margin-bottom">3</property>
-            <binding name="adjustment">
-              <lookup name="adjustment">SpringEditorAdjustmentRow</lookup>
-            </binding>
+            <property name="adjustment" bind-source="SpringEditorAdjustmentRow" bind-property="adjustment" bind-flags="sync-create"/>
             <layout>
               <property name="column">0</property>
               <property name="row">1</property>
