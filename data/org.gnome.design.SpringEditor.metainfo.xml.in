@@ -19,6 +19,25 @@
     </p>
   </description>
 
+  <screenshots>
+    <screenshot type="default">
+      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/transforms.png</image>
+      <caption>Initial screen</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/graph.png</image>
+      <caption>Animation graph</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/interactive.png</image>
+      <caption>Interactive preview</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/export.png</image>
+      <caption>Code export</caption>
+    </screenshot>
+  </screenshots>
+
   <releases>
     <release version="0.1.0" date="2023-01-21">
       <description>
