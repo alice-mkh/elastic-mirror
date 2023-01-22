@@ -137,5 +137,22 @@
         </child>
       </object>
     </property>
+    <child>
+      <object class="GtkShortcutController">
+        <property name="scope">global</property>
+        <child>
+          <object class="GtkShortcut">
+            <property name="trigger">&lt;primary&gt;g</property>
+            <property name="action">action(editor.toggle-graph)</property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkShortcut">
+            <property name="trigger">&lt;primary&gt;r</property>
+            <property name="action">action(editor.run-animation)</property>
+          </object>
+        </child>
+      </object>
+    </child>
   </template>
 </interface>

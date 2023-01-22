@@ -5,6 +5,10 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     public SpringParams spring { get; set; }
 
     [GtkChild]
+    private unowned Gtk.Stack stack;
+    [GtkChild]
+    private unowned BasicView basic_view;
+    [GtkChild]
     private unowned InteractiveView interactive_view;
     [GtkChild]
     private unowned Adw.ToastOverlay toast_overlay;
@@ -14,12 +18,21 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     static construct {
-        typeof (BasicView).ensure ();
-        typeof (ExportView).ensure ();
         typeof (PropertiesView).ensure ();
+        typeof (ExportView).ensure ();
 
         install_action ("editor.reset", null, widget => {
             ((Window) widget).spring.reset_to_defaults ();
+        });
+        install_action ("editor.basic-view", null, widget => {
+            var self = widget as Window;
+
+            self.stack.visible_child = self.basic_view;
+        });
+        install_action ("editor.interactive-view", null, widget => {
+            var self = widget as Window;
+
+            self.stack.visible_child = self.interactive_view;
         });
     }
 
@@ -31,6 +44,17 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
         });
 
         action_set_enabled ("editor.reset", false);
+
+        stack.notify["visible-child"].connect (() => {
+            action_set_enabled (
+                "editor.basic-view",
+                stack.visible_child != basic_view
+            );
+            action_set_enabled (
+                "editor.interactive-view",
+                stack.visible_child != interactive_view
+            );
+        });
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
@@ -40,6 +64,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     public void show_copy_toast () {
+
         var toast = new Adw.Toast (_("Copied to clipboard"));
 
         toast_overlay.add_toast (toast);

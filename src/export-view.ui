@@ -192,7 +192,7 @@
         </child>
         <child>
           <object class="GtkButton">
-            <property name="action-name">export.copy</property>
+            <property name="action-name">editor.copy-snippet</property>
             <property name="child">
               <object class="AdwButtonContent">
                 <property name="halign">center</property>
@@ -209,5 +209,16 @@
         </child>
       </object>
     </property>
+    <child>
+      <object class="GtkShortcutController">
+        <property name="scope">global</property>
+        <child>
+          <object class="GtkShortcut">
+            <property name="trigger">&lt;primary&gt;&lt;shift&gt;c</property>
+            <property name="action">action(editor.copy-snippet)</property>
+          </object>
+        </child>
+      </object>
+    </child>
   </template>
 </interface>

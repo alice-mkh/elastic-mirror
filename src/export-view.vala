@@ -61,7 +61,7 @@ public class SpringEditor.ExportView : Adw.Bin {
     }
 
     static construct {
-        install_action ("export.copy", null, widget => {
+        install_action ("editor.copy-snippet", null, widget => {
             ((ExportView) widget).copy_snippet ();
         });
 
