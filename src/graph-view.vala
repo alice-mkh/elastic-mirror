@@ -251,10 +251,8 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         set_color_from_fg (darea, cr, hc ? 0.65 : 0.25);
 
-        int64 d = duration < 0 ? 1000 : duration;
-
         for (int i = last_index; i < points.length; i++) {
-            x = (double) points[i].time * width / d;
+            x = (double) points[i].time * width / duration;
 
             if (i == last_index)
                 cr.move_to (x, transform_y (height, points[i].value));
@@ -276,7 +274,7 @@ public class SpringEditor.GraphView : Adw.Bin {
                 break;
             }
 
-            x = (double) points[i].time * width / d;
+            x = (double) points[i].time * width / duration;
 
             cr.line_to (x, transform_y (height, points[i].value));
         }
