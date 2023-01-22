@@ -29,8 +29,8 @@
 
   <project_group>GNOME</project_group>
 
-  <url type="homepage">https://gitlab.gnome.org/exalm/spring-animation-demo</url>
-  <url type="bugtracker">https://gitlab.gnome.org/exalm/spring-animation-demo/-/issues</url>
+  <url type="homepage">https://gitlab.gnome.org/exalm/spring-editor</url>
+  <url type="bugtracker">https://gitlab.gnome.org/exalm/spring-editor/-/issues</url>
   <url type="donation">http://www.gnome.org/friends/</url>
 
   <content_rating type="oars-1.1" />
