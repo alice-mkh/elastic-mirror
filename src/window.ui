@@ -5,6 +5,7 @@
   <template class="SpringEditorWindow" parent="GtkApplicationWindow">
     <property name="title" translatable="yes">Spring Editor</property>
     <property name="default-width">800</property>
+    <property name="width-request">360</property>
     <property name="titlebar">
       <object class="GtkHeaderBar">
         <child type="start">
