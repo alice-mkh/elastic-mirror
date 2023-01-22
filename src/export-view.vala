@@ -118,7 +118,7 @@ public class SpringEditor.ExportView : Adw.Bin {
 
         if (stack.visible_child_name == "cc")
             buffer = c_buffer;
-        else if (stack.visible_child_name == "js")
+        else if (stack.visible_child_name == "javascript")
             buffer = js_buffer;
         else if (stack.visible_child_name == "python")
             buffer = python_buffer;
