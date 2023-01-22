@@ -3,6 +3,8 @@
 [GtkTemplate (ui = "/org/gnome/design/SpringEditor/graph-view.ui")]
 public class SpringEditor.GraphView : Adw.Bin {
     private const int TOP_PADDING = 24;
+    private const double START_VALUE = 0;
+    private const double END_VALUE = 1;
 
     private SpringParams _spring;
     public SpringParams spring {
@@ -12,14 +14,14 @@ public class SpringEditor.GraphView : Adw.Bin {
                 return;
 
             if (spring != null)
-                spring.changed.disconnect (update_graph);
+                spring.changed.disconnect (prepare_graph);
 
             _spring = value;
 
             if (spring != null)
-                spring.changed.connect (update_graph);
+                spring.changed.connect (prepare_graph);
 
-            update_graph ();
+            prepare_graph ();
         }
     }
 
@@ -40,24 +42,36 @@ public class SpringEditor.GraphView : Adw.Bin {
     }
 
     private Adw.SpringAnimation animation;
-    private GraphPoint[]? calculated_points;
     private GraphPoint[]? points;
     private int64 start_time;
+    private int64 current_time;
     private int64 duration;
     private double min;
     private double max;
+
+    private int last_index;
 
     construct {
         darea.set_draw_func (draw_cb);
 
         animation = new Adw.SpringAnimation (
-            this, 0, 1, new Adw.SpringParams.full (1, 1, 1),
+            this, START_VALUE, END_VALUE, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (value => {
-                add_graph_point (get_frame_clock ().get_frame_time (), value);
+                current_time = get_frame_clock ().get_frame_time () - start_time;
+                darea.queue_draw ();
             })
         );
 
+        animation.done.connect (() => {
+            current_time = int64.MAX;
+                darea.queue_draw ();
+        });
+
         animation.follow_enable_animations_setting = false;
+
+        darea.notify["scale-factor"].connect (() => {
+            darea.queue_draw ();
+        });
     }
 
     static construct {
@@ -65,10 +79,6 @@ public class SpringEditor.GraphView : Adw.Bin {
     }
 
     public void run_animation () {
-        points = {};
-
-        add_graph_point (start_time, 0);
-
         start_time = get_frame_clock ().get_frame_time ();
 
         animation.play ();
@@ -84,20 +94,15 @@ public class SpringEditor.GraphView : Adw.Bin {
         max_label.label = _("Max: %.2lf").printf (max);
     }
 
-    private void add_graph_point (int64 time, double value) {
-        GraphPoint point = { time - start_time, value };
-        points += point;
-
-        darea.queue_draw ();
-    }
-
     private void prepare_graph () {
         animation.reset ();
 
-        calculated_points = {};
+        points = {};
 
-        min = 0;
-        max = 1;
+        min = double.min (START_VALUE, END_VALUE);
+        max = double.max (START_VALUE, END_VALUE);
+        start_time = current_time = 0;
+        last_index = 0;
 
         spring.apply (animation);
 
@@ -105,7 +110,6 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         if (estimated == uint.MAX) {
             duration = -1;
-            duration_label.label = _("Duration: ∞");
 
             label_box.opacity = 0;
         } else {
@@ -114,6 +118,18 @@ public class SpringEditor.GraphView : Adw.Bin {
                 duration / 1000.0
             );
 
+            // Extrapolate the curve for a second before and after the animation
+            // to ensure the curve is smooth at the ends.
+            double initial_velocity = animation.calculate_velocity (0);
+            double final_velocity = animation.calculate_velocity (estimated);
+
+            GraphPoint initial_point = {
+                -1000000,
+                START_VALUE - initial_velocity
+            };
+
+            points += initial_point;
+
             int n_points = int.min ((int) duration / 10000, 1000);
             for (int i = 0; i <= n_points; i++) {
                 uint t = (uint) Math.round ((double) i * estimated / n_points);
@@ -121,7 +137,7 @@ public class SpringEditor.GraphView : Adw.Bin {
                 int64 time = (int64) t * 1000;
 
                 GraphPoint point = { time, value };
-                calculated_points += point;
+                points += point;
 
                 if (value < min)
                     min = value;
@@ -130,6 +146,13 @@ public class SpringEditor.GraphView : Adw.Bin {
                     max = value;
             }
 
+            GraphPoint final_point = {
+                (estimated + 1000) * 1000,
+                END_VALUE + final_velocity
+            };
+
+            points += final_point;
+
             label_box.opacity = 1;
         }
 
@@ -137,14 +160,6 @@ public class SpringEditor.GraphView : Adw.Bin {
         set_max (max);
 
         darea.queue_draw ();
-    }
-
-    private void update_graph () {
-        animation.reset ();
-
-        points = {};
-
-        prepare_graph ();
     }
 
     private void set_color_from_fg (
@@ -185,7 +200,21 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         height -= bottom_padding;
 
-        return height - (height - TOP_PADDING) * inverse_lerp (min, max, y);
+        if (min == max)
+            return height / 2;
+
+        double start = height - (height - TOP_PADDING) * inverse_lerp (
+            min, max, START_VALUE
+        );
+        double end = height - (height - TOP_PADDING) * inverse_lerp (
+            min, max, END_VALUE
+        );
+
+        // Round to physical pixels so we get better precision on hidpi
+        start = Math.round (start * scale_factor) / scale_factor;
+        end = Math.round (end * scale_factor) / scale_factor;
+
+        return Adw.lerp (start, end, y);
     }
 
     private void draw_cb (
@@ -197,15 +226,22 @@ public class SpringEditor.GraphView : Adw.Bin {
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
         double x = 0;
-        double y1 = transform_y (height, 0);
-        double y2 = transform_y (height, 1);
+        double y1 = transform_y (height, START_VALUE);
+        double y2 = transform_y (height, END_VALUE);
+
+        assert (points != null);
+
+        if (points.length == 0)
+            return;
 
         cr.set_line_width (1);
         set_color_from_fg (darea, cr, hc ? 0.5 : 0.15);
 
         cr.save ();
-        cr.set_dash ({ 4, 2 }, 0);
         cr.translate (0, 0.5);
+
+        cr.save ();
+        cr.set_dash ({ 4, 2 }, 0);
         cr.move_to (0, y1);
         cr.line_to (width, y1);
         cr.move_to (0, y2);
@@ -217,23 +253,32 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         int64 d = duration < 0 ? 1000 : duration;
 
-        foreach (var point in calculated_points) {
-            x = (double) point.time * width / d;
+        for (int i = last_index; i < points.length; i++) {
+            x = (double) points[i].time * width / d;
 
-            cr.line_to (x, transform_y (height, point.value));
+            if (i == last_index)
+                cr.move_to (x, transform_y (height, points[i].value));
+
+            cr.line_to (x, transform_y (height, points[i].value));
         }
 
         cr.stroke ();
+        cr.restore ();
 
-        if (points == null)
+        if (current_time == 0)
             return;
 
         cr.new_path ();
 
-        foreach (var point in points) {
-            x = (double) point.time * width / d;
+        for (int i = 0; i < points.length; i++) {
+            if (points[i].time > current_time) {
+                last_index = i - 1;
+                break;
+            }
 
-            cr.line_to (x, transform_y (height, point.value));
+            x = (double) points[i].time * width / d;
+
+            cr.line_to (x, transform_y (height, points[i].value));
         }
 
         var path = cr.copy_path ();
@@ -258,6 +303,6 @@ public class SpringEditor.GraphView : Adw.Bin {
     protected override void unmap () {
         base.unmap ();
 
-        update_graph ();
+        prepare_graph ();
     }
 }
