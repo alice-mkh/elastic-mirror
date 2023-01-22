@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:foaf="http://xmlns.com/foaf/0.1/"
+    xmlns:gnome="http://api.gnome.org/doap-extensions#"
+    xmlns="http://usefulinc.com/ns/doap#">
+  <name xml:lang="en">Spring Editor</name>
+  <shortdesc xml:lang="en">Design spring animations</shortdesc>
+
+  <homepage rdf:resource="https://gitlab.gnome.org/exalm/spring-editor" />
+  <bug-database rdf:resource="https://gitlab.gnome.org/exalm/spring-editor/-/issues" />
+  <category rdf:resource="http://api.gnome.org/doap-extensions#apps" />
+
+  <programming-language>Vala</programming-language>
+  <platform>GTK 4</platform>
+  <platform>Libadwaita</platform>
+
+  <maintainer>
+    <foaf:Person>
+      <foaf:name>Alexander Mikhaylenko</foaf:name>
+      <foaf:mbox rdf:resource="mailto:alexm@gnome.org" />
+      <gnome:userid>alexm</gnome:userid>
+      <foaf:account>
+        <foaf:OnlineAccount>
+          <foaf:accountServiceHomepage rdf:resource="https://gitlab.gnome.org"/>
+          <foaf:accountName>exalm</foaf:accountName>
+        </foaf:OnlineAccount>
+      </foaf:account>
+    </foaf:Person>
+  </maintainer>
+</Project>
+
