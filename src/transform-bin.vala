@@ -13,7 +13,14 @@ public class SpringEditor.TransformBin : Adw.Bin {
         set_css_name ("transform-bin");
     }
 
-    protected override void measure (Gtk.Orientation orientation, int for_size, out int minimum, out int natural, out int minimum_baseline, out int natural_baseline) {
+    protected override void measure (
+        Gtk.Orientation orientation,
+        int for_size,
+        out int minimum,
+        out int natural,
+        out int minimum_baseline,
+        out int natural_baseline
+    ) {
         if (child == null) {
             minimum = 0;
             natural = 0;
@@ -23,7 +30,11 @@ public class SpringEditor.TransformBin : Adw.Bin {
             return;
         }
 
-        child.measure (orientation, for_size, out minimum, out natural, out minimum_baseline, out natural_baseline);
+        child.measure (
+            orientation, for_size,
+            out minimum, out natural,
+            out minimum_baseline, out natural_baseline
+        );
     }
 
     protected override void size_allocate (int width, int height, int baseline) {

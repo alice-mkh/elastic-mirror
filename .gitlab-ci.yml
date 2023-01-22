@@ -1,0 +1,17 @@
+include:
+  - project: 'gnome/citemplates'
+    file: 'flatpak/flatpak_ci_initiative.yml'
+
+flatpak:
+  extends: '.flatpak'
+  variables:
+    MANIFEST_PATH: 'org.gnome.design.SpringEditor.json'
+    RUNTIME_REPO: 'https://nightly.gnome.org/gnome-nightly.flatpakrepo'
+    FLATPAK_MODULE: 'spring-editor'
+    APP_ID: 'org.gnome.design.SpringEditor'
+    BUNDLE: 'org.gnome.design.SpringEditor.flatpak'
+
+lint:
+  image: "valalang/lint:latest"
+  script:
+    - io.elementary.vala-lint src

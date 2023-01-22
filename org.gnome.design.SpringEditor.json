@@ -3,9 +3,6 @@
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "master",
     "sdk" : "org.gnome.Sdk",
-    "sdk-extensions" : [
-        "org.freedesktop.Sdk.Extension.vala"
-    ],
     "command" : "spring-editor",
     "finish-args" : [
         "--share=network",
@@ -14,10 +11,6 @@
         "--socket=wayland",
         "--device=dri"
     ],
-    "build-options" : {
-        "append-path" : "/usr/lib/sdk/vala/bin",
-        "prepend-ld-library-path" : "/usr/lib/sdk/vala/lib"
-    },
     "cleanup" : [
         "/include",
         "/lib/pkgconfig",
@@ -76,7 +69,7 @@
                 {
                     "type" : "git",
                     "url" : "https://gitlab.gnome.org/GNOME/libadwaita.git",
-                    "branch" : "wip/exalm/animations-follow-thing"
+                    "branch" : "main"
                 }
             ]
         },

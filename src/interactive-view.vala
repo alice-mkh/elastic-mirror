@@ -126,11 +126,11 @@ public class SpringEditor.InteractiveView : TransformBin {
         double child_width = child.get_width ();
         double child_height = child.get_height ();
 
-        if (last_x < -(width - child_width) / 2)
+        if (last_x < (width - child_width) / -2)
             return true;
         if (last_x > (width - child_width) / 2)
             return true;
-        if (last_y < -(height - child_height) / 2)
+        if (last_y < (height - child_height) / -2)
             return true;
         if (last_y > (height - child_height) / 2)
             return true;

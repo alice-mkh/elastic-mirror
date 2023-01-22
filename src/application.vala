@@ -2,7 +2,10 @@
 
 public class SpringEditor.Application : Adw.Application {
     public Application () {
-        Object (application_id: "org.gnome.design.SpringEditor", flags: ApplicationFlags.FLAGS_NONE);
+        Object (
+            application_id: "org.gnome.design.SpringEditor",
+            flags: ApplicationFlags.FLAGS_NONE
+        );
     }
 
     construct {

@@ -48,11 +48,27 @@ public class SpringEditor.PropertiesView : Adw.Bin {
         settings.bind ("use-damping", this, "use-damping", GET);
 
         spring_bindings = new BindingGroup ();
-        spring_bindings.bind ("damping",       damping_row,       "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("damping-ratio", damping_ratio_row, "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("mass",          mass_row,          "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("stiffness",     stiffness_row,     "value", SYNC_CREATE | BIDIRECTIONAL);
-        spring_bindings.bind ("epsilon",       epsilon_row,       "value", SYNC_CREATE | BIDIRECTIONAL);
+
+        spring_bindings.bind (
+            "damping", damping_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
+        spring_bindings.bind (
+            "damping-ratio", damping_ratio_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
+        spring_bindings.bind (
+            "mass", mass_row,
+             "value", SYNC_CREATE | BIDIRECTIONAL
+         );
+        spring_bindings.bind (
+            "stiffness", stiffness_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
+        spring_bindings.bind (
+            "epsilon", epsilon_row,
+            "value", SYNC_CREATE | BIDIRECTIONAL
+        );
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
     }
@@ -66,6 +82,8 @@ public class SpringEditor.PropertiesView : Adw.Bin {
         damping_row.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);
         damping_row.mark = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
 
-        damping_row.value = damping_row.value.clamp (damping_row.lower, damping_row.upper);
+        damping_row.value = damping_row.value.clamp (
+            damping_row.lower, damping_row.upper
+        );
     }
 }
