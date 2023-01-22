@@ -64,7 +64,7 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         animation.done.connect (() => {
             current_time = int64.MAX;
-                darea.queue_draw ();
+            darea.queue_draw ();
         });
 
         animation.follow_enable_animations_setting = false;
