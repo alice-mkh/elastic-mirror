@@ -61,6 +61,8 @@ public class SpringEditor.ExportView : Adw.Bin {
     }
 
     static construct {
+        typeof (InlineStackSwitcher).ensure ();
+
         install_action ("editor.copy-snippet", null, widget => {
             ((ExportView) widget).copy_snippet ();
         });

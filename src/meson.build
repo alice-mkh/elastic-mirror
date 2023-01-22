@@ -3,6 +3,7 @@ spring_editor_sources = [
   'basic-view.vala',
   'export-view.vala',
   'graph-view.vala',
+  'inline-stack-switcher.vala',
   'interactive-view.vala',
   'main.vala',
   'preferences-window.vala',

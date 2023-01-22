@@ -18,6 +18,7 @@ public class SpringEditor.Window : Gtk.ApplicationWindow {
     }
 
     static construct {
+        typeof (InlineStackSwitcher).ensure ();
         typeof (PropertiesView).ensure ();
         typeof (ExportView).ensure ();
 
