@@ -1,2 +1,2 @@
 @define-color card_border @borders;
-@define-color solarized_focus alpha(@solarized_accent, .8);
+@define-color export_focus alpha(@export_accent, .8);
