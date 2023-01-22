@@ -53,6 +53,7 @@ transforms-view {
 transforms-view transform-bin {
   min-width: 120px;
   min-height: 120px;
+  filter: drop-shadow(0 2px 2px alpha(black, .2));
 }
 
 transforms-view > flowbox > flowboxchild {
@@ -92,6 +93,7 @@ interactive-view .handle {
   min-height: 96px;
   border-radius: 48px;
   background: linear-gradient(to bottom, @red_1, @red_3);
+  box-shadow: 0 3px 3px alpha(black, .2);
   color: white;
 }
 
