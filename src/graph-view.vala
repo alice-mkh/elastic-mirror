@@ -5,6 +5,7 @@ public class SpringEditor.GraphView : Adw.Bin {
     private const int TOP_PADDING = 24;
     private const double START_VALUE = 0;
     private const double END_VALUE = 1;
+    private const int N_POINTS = 1000;
 
     private SpringParams _spring;
     public SpringParams spring {
@@ -130,9 +131,8 @@ public class SpringEditor.GraphView : Adw.Bin {
 
             points += initial_point;
 
-            int n_points = int.min ((int) duration / 10000, 1000);
-            for (int i = 0; i <= n_points; i++) {
-                uint t = (uint) Math.round ((double) i * estimated / n_points);
+            for (int i = 0; i <= N_POINTS; i++) {
+                uint t = (uint) Math.round ((double) i * estimated / N_POINTS);
                 double value = animation.calculate_value (t);
                 int64 time = (int64) t * 1000;
 
