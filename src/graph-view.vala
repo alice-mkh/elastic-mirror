@@ -73,6 +73,10 @@ public class SpringEditor.GraphView : Adw.Bin {
         darea.notify["scale-factor"].connect (() => {
             darea.queue_draw ();
         });
+
+        var style_manager = Adw.StyleManager.get_default ();
+        style_manager.notify["dark"].connect (darea.queue_draw);
+        style_manager.notify["high-contrast"].connect (darea.queue_draw);
     }
 
     static construct {
