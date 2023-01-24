@@ -72,7 +72,7 @@ public class SpringEditor.ExportView : Adw.Bin {
 
     private void update_style_scheme () {
         var style_manager = Adw.StyleManager.get_default ();
-        var name = style_manager.dark ? "solarized-dark" : "solarized-light";
+        var name = style_manager.dark ? "Adwaita-dark" : "Adwaita";
         var scheme_manager = GtkSource.StyleSchemeManager.get_default ();
 
         c_buffer.style_scheme = scheme_manager.get_scheme (name);

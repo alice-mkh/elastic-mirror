@@ -1,8 +1,4 @@
 @define-color card_border @card_shade_color;
-@define-color export_bg #fdf6e3;
-@define-color export_fg #586e75;
-@define-color export_accent #93a1a1;
-@define-color export_focus alpha(@export_accent, .5);
 
 .card-separator {
   background: @card_border;
@@ -106,15 +102,6 @@ properties-view > flowbox > flowboxchild {
   box-shadow: 0 0 0 1px alpha(@card_border, .5);
   border-radius: 0;
   padding: 0;
-}
-
-export-view {
-  background: @export_bg;
-  color: @export_fg;
-}
-
-export-view button:focus:focus-visible {
-  outline-color: @export_focus;
 }
 
 export-view textview.compact {
