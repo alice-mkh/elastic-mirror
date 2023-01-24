@@ -134,3 +134,7 @@ export-view .copy-button {
   padding: 9px;
   outline-offset: 5px;
 }
+
+export-view .copy-button:focus:focus-visible {
+  outline-offset: -1px;
+}
