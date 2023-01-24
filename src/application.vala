@@ -47,7 +47,7 @@ public class SpringEditor.Application : Adw.Application {
             developers = developers,
             designers = designers,
             translator_credits = _("translator-credits"),
-            copyright = "© 2021-2023 Alexander Mikhaylenko",
+            copyright = "© 2021, 2023 Alexander Mikhaylenko",
             license_type = GPL_3_0,
             website = "https://gitlab.gnome.org/exalm/spring-editor",
             issue_url = "https://gitlab.gnome.org/exalm/spring-editor/-/issues/new",
