@@ -10,8 +10,13 @@
       <object class="GtkHeaderBar">
         <child type="start">
           <object class="GtkButton">
-            <property name="icon-name">document-revert-symbolic</property>
-            <property name="tooltip-text" translatable="yes">Reset Values</property>
+            <property name="child">
+              <object class="AdwButtonContent">
+                <property name="icon-name">document-revert-symbolic</property>
+                <property name="label" translatable="yes">_Reset</property>
+                <property name="use-underline">True</property>
+              </object>
+            </property>
             <property name="action-name">editor.reset</property>
           </object>
         </child>
