@@ -18,7 +18,7 @@ spring_editor_sources = [
 spring_editor_deps = [
   config_dep,
   dependency('gtk4'),
-  dependency('libadwaita-1'),
+  dependency('libadwaita-1', version: '>= 1.3.beta'),
   dependency('gtksourceview-5'),
   dependency('template-glib-1.0'),
   cc.find_library('m', required : false)
