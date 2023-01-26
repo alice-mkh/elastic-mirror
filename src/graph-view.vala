@@ -221,6 +221,10 @@ public class SpringEditor.GraphView : Adw.Bin {
         return Adw.lerp (start, end, y);
     }
 
+    private inline double transform_x (double width, double x) {
+        return (double) x * width / duration;
+    }
+
     private void draw_cb (
         Gtk.DrawingArea darea,
         Cairo.Context cr,
@@ -229,7 +233,6 @@ public class SpringEditor.GraphView : Adw.Bin {
     ) {
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
-        double x = 0;
         double y1 = transform_y (height, START_VALUE);
         double y2 = transform_y (height, END_VALUE);
 
@@ -256,12 +259,13 @@ public class SpringEditor.GraphView : Adw.Bin {
         set_color_from_fg (darea, cr, hc ? 0.65 : 0.25);
 
         for (int i = last_index; i < points.length; i++) {
-            x = (double) points[i].time * width / duration;
+            double x = transform_x (width, points[i].time);
+            double y = transform_y (height, points[i].value);
 
             if (i == last_index)
-                cr.move_to (x, transform_y (height, points[i].value));
+                cr.move_to (x, y);
 
-            cr.line_to (x, transform_y (height, points[i].value));
+            cr.line_to (x, y);
         }
 
         cr.stroke ();
@@ -272,15 +276,20 @@ public class SpringEditor.GraphView : Adw.Bin {
 
         cr.new_path ();
 
+        double last_x = 0;
+
         for (int i = 0; i < points.length; i++) {
             if (points[i].time > current_time) {
                 last_index = i - 1;
                 break;
             }
 
-            x = (double) points[i].time * width / duration;
+            double x = transform_x (width, points[i].time);
+            double y = transform_y (height, points[i].value);
 
-            cr.line_to (x, transform_y (height, points[i].value));
+            last_x = x;
+
+            cr.line_to (x, y);
         }
 
         var path = cr.copy_path ();
@@ -290,8 +299,9 @@ public class SpringEditor.GraphView : Adw.Bin {
         else
             set_color_from_css (darea, cr, "yellow_1", 0.5);
 
-        cr.line_to (x, height);
-        cr.line_to (-1, height);
+        cr.line_to (last_x, height);
+        cr.line_to (transform_x (width, points[0].time), height);
+        cr.line_to (transform_x (width, points[0].time), transform_y (height, points[0].value));
         cr.close_path ();
         cr.fill ();
 
