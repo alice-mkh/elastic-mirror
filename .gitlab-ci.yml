@@ -2,14 +2,19 @@ include:
   - project: 'gnome/citemplates'
     file: 'flatpak/flatpak_ci_initiative.yml'
 
+variables:
+  MANIFEST_PATH: 'org.gnome.design.SpringEditor.json'
+  RUNTIME_REPO: 'https://nightly.gnome.org/gnome-nightly.flatpakrepo'
+  FLATPAK_MODULE: 'spring-editor'
+  APP_ID: 'org.gnome.design.SpringEditor'
+  BUNDLE: 'org.gnome.design.SpringEditor.flatpak'
+
 flatpak:
   extends: '.flatpak'
-  variables:
-    MANIFEST_PATH: 'org.gnome.design.SpringEditor.json'
-    RUNTIME_REPO: 'https://nightly.gnome.org/gnome-nightly.flatpakrepo'
-    FLATPAK_MODULE: 'spring-editor'
-    APP_ID: 'org.gnome.design.SpringEditor'
-    BUNDLE: 'org.gnome.design.SpringEditor.flatpak'
+
+flatpak-aarch64:
+  extends: '.flatpak@aarch64'
+  stage: test
 
 lint:
   image: "valalang/lint:latest"
