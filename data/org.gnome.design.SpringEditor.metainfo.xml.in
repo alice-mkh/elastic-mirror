@@ -11,12 +11,16 @@
 
   <description>
     <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magnam aliquam quaerat voluptatem.
-      Ut enim virtutes, de quibus ante dictum est, sic amicitiam negant posse a
-      voluptate discedere. Nam cum solitudo et vita sine amicis insidiarum et
-      metus et aegritudines ad dolorem.
+      Spring Editor allows to design and export spring physics-based animations
+      to use with libadwaita.
     </p>
+    <p>Features:</p>
+    <ul>
+      <li>Preview translation, rotation and scaling transformations.</li>
+      <li>See the animation curve and duration on a graph.</li>
+      <li>Drag a handle to see it return back with the spring physics.</li>
+      <li>Export C, JavaScript, Python, Vala or Rust code.</li>
+    </ul>
   </description>
 
   <screenshots>
