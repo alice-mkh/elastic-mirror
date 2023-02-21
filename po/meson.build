@@ -1,1 +1,1 @@
-i18n.gettext('spring-editor', preset: 'glib')
+i18n.gettext('elastic', preset: 'glib')

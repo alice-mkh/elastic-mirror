@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorGraphView" parent="AdwBin">
+  <template class="ElasticGraphView" parent="AdwBin">
     <property name="child">
       <object class="GtkOverlay">
         <property name="child">

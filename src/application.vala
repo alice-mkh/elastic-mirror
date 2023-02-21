@@ -1,9 +1,9 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-public class SpringEditor.Application : Adw.Application {
+public class Elastic.Application : Adw.Application {
     public Application () {
         Object (
-            application_id: "org.gnome.design.SpringEditor",
+            application_id: "app.drey.Elastic",
             flags: ApplicationFlags.FLAGS_NONE
         );
     }
@@ -40,8 +40,8 @@ public class SpringEditor.Application : Adw.Application {
 
         var about = new Adw.AboutWindow () {
             transient_for = this.active_window,
-            application_name = _("Spring Editor"),
-            application_icon = "org.gnome.design.SpringEditor",
+            application_name = _("Elastic"),
+            application_icon = "app.drey.Elastic",
             developer_name = _("Alexander Mikhaylenko"),
             version = Config.VERSION,
             developers = developers,
@@ -49,8 +49,8 @@ public class SpringEditor.Application : Adw.Application {
             translator_credits = _("translator-credits"),
             copyright = "© 2021, 2023 Alexander Mikhaylenko",
             license_type = GPL_3_0,
-            website = "https://gitlab.gnome.org/exalm/spring-editor",
-            issue_url = "https://gitlab.gnome.org/exalm/spring-editor/-/issues/new",
+            website = "https://gitlab.gnome.org/exalm/elastic",
+            issue_url = "https://gitlab.gnome.org/exalm/elastic/-/issues/new",
         };
 
         about.present ();

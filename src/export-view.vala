@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/export-view.ui")]
-public class SpringEditor.ExportView : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/export-view.ui")]
+public class Elastic.ExportView : Adw.Bin {
     private SpringParams _spring;
     public SpringParams spring {
         get { return _spring; }
@@ -39,7 +39,7 @@ public class SpringEditor.ExportView : Adw.Bin {
     private Settings settings;
 
     construct {
-        settings = new Settings ("org.gnome.design.SpringEditor");
+        settings = new Settings ("app.drey.Elastic");
 
         settings.bind ("use-damping", this, "use-damping", GET);
         settings.bind ("last-language", stack, "visible-child-name", DEFAULT);
@@ -84,7 +84,7 @@ public class SpringEditor.ExportView : Adw.Bin {
 
     private string create_code (string language) {
         try {
-            var template_path = @"/org/gnome/design/SpringEditor/templates/$language.tmpl";
+            var template_path = @"/app/drey/Elastic/templates/$language.tmpl";
 
             var template = new Template.Template (null);
             template.parse_resource (template_path, null);

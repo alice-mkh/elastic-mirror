@@ -1,8 +1,8 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
 // For the most part a direct port of gtkstackswitcher.c
 
-public class SpringEditor.InlineStackSwitcher : Gtk.Widget {
+public class Elastic.InlineStackSwitcher : Gtk.Widget {
     private const int TIMEOUT_EXPAND = 500;
 
     private Gtk.Stack _stack;

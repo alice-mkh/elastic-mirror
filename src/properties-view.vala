@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/properties-view.ui")]
-public class SpringEditor.PropertiesView : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/properties-view.ui")]
+public class Elastic.PropertiesView : Adw.Bin {
     private const double MIN_DAMPING_RATIO = 0.01;
     private const double MAX_DAMPING_RATIO = 1.5;
     private const double CRIT_DAMPING_RATIO = 1.0;
@@ -43,7 +43,7 @@ public class SpringEditor.PropertiesView : Adw.Bin {
     private Settings settings;
 
     construct {
-        settings = new Settings ("org.gnome.design.SpringEditor");
+        settings = new Settings ("app.drey.Elastic");
 
         settings.bind ("use-damping", this, "use-damping", GET);
 

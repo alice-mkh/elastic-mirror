@@ -1,6 +1,6 @@
-data/org.gnome.design.SpringEditor.desktop.in
-data/org.gnome.design.SpringEditor.gschema.xml
-data/org.gnome.design.SpringEditor.metainfo.xml.in
+data/app.drey.Elastic.desktop.in
+data/app.drey.Elastic.gschema.xml
+data/app.drey.Elastic.metainfo.xml.in
 src/gtk/help-overlay.ui
 src/application.vala
 src/basic-view.ui

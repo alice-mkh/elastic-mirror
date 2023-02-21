@@ -1,12 +1,12 @@
 {
-    "app-id" : "org.gnome.design.SpringEditor",
+    "app-id" : "app.drey.Elastic",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "master",
     "sdk" : "org.gnome.Sdk",
     "sdk-extensions" : [
         "org.freedesktop.Sdk.Extension.vala"
     ],
-    "command" : "spring-editor",
+    "command" : "app.drey.Elastic",
     "finish-args" : [
         "--share=network",
         "--share=ipc",
@@ -48,13 +48,13 @@
             ]
         },
         {
-            "name" : "spring-editor",
+            "name" : "elastic",
             "builddir" : true,
             "buildsystem" : "meson",
             "sources" : [
                 {
                     "type" : "git",
-                    "url" : "https://gitlab.gnome.org/exalm/spring-editor.git"
+                    "url" : "https://gitlab.gnome.org/exalm/elastic.git"
                 }
             ]
         }

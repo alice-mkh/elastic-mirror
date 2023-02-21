@@ -1,4 +1,4 @@
-application_id = 'org.gnome.design.SpringEditor'
+application_id = 'app.drey.Elastic'
 
 install_data(
   ('@0@.svg').format(application_id),

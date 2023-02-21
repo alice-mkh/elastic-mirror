@@ -1,4 +1,4 @@
-spring_editor_sources = [
+elastic_sources = [
   'application.vala',
   'basic-view.vala',
   'export-view.vala',
@@ -15,7 +15,7 @@ spring_editor_sources = [
   'window.vala',
 ]
 
-spring_editor_deps = [
+elastic_deps = [
   config_dep,
   dependency('gtk4'),
   dependency('libadwaita-1', version: '>= 1.3.beta'),
@@ -24,13 +24,13 @@ spring_editor_deps = [
   cc.find_library('m', required : false)
 ]
 
-spring_editor_sources += gnome.compile_resources('spring-editor-resources',
-  'spring-editor.gresource.xml',
-  c_name: 'spring_editor'
+elastic_sources += gnome.compile_resources('elastic-resources',
+  'elastic.gresource.xml',
+  c_name: 'elastic'
 )
 
-executable('spring-editor', spring_editor_sources,
-  dependencies: spring_editor_deps,
+executable('app.drey.Elastic', elastic_sources,
+  dependencies: elastic_deps,
   include_directories: confinc,
   install: true,
 )

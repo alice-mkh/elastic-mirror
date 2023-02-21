@@ -5,11 +5,11 @@
     xmlns:foaf="http://xmlns.com/foaf/0.1/"
     xmlns:gnome="http://api.gnome.org/doap-extensions#"
     xmlns="http://usefulinc.com/ns/doap#">
-  <name xml:lang="en">Spring Editor</name>
+  <name xml:lang="en">Elastic</name>
   <shortdesc xml:lang="en">Design spring animations</shortdesc>
 
-  <homepage rdf:resource="https://gitlab.gnome.org/exalm/spring-editor" />
-  <bug-database rdf:resource="https://gitlab.gnome.org/exalm/spring-editor/-/issues" />
+  <homepage rdf:resource="https://gitlab.gnome.org/exalm/elastic" />
+  <bug-database rdf:resource="https://gitlab.gnome.org/exalm/elastic/-/issues" />
   <category rdf:resource="http://api.gnome.org/doap-extensions#apps" />
 
   <programming-language>Vala</programming-language>

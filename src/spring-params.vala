@@ -1,6 +1,6 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-public class SpringEditor.SpringParams : Object {
+public class Elastic.SpringParams : Object {
     private const double DEFAULT_DAMPING = 10;
     private const double DEFAULT_MASS = 1;
     private const double DEFAULT_STIFFNESS = 100;
@@ -136,7 +136,7 @@ public class SpringEditor.SpringParams : Object {
     private Settings settings;
 
     construct {
-        settings = new Settings ("org.gnome.design.SpringEditor");
+        settings = new Settings ("app.drey.Elastic");
     }
 
     public void reset_to_defaults () {

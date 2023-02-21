@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorPreferencesWindow" parent="AdwPreferencesWindow">
+  <template class="ElasticPreferencesWindow" parent="AdwPreferencesWindow">
     <property name="search-enabled">False</property>
     <property name="default-height">-1</property>
     <child>

@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
-  <id>org.gnome.design.SpringEditor</id>
+  <id>app.drey.Elastic</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <launchable type="desktop-id">org.gnome.design.SpringEditor.desktop</launchable>
+  <launchable type="desktop-id">app.drey.Elastic.desktop</launchable>
   <developer_name>Alexander Mikhaylenko</developer_name>
 
-  <name>Spring Editor</name>
+  <name>Elastic</name>
   <summary>Design spring animations</summary>
 
   <description>
     <p>
-      Spring Editor allows to design and export spring physics-based animations
-      to use with libadwaita.
+      Elastic allows to design and export spring physics-based animations to use
+      with libadwaita.
     </p>
     <p>Features:</p>
     <ul>
@@ -25,19 +25,19 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/transforms.png</image>
+      <image>https://gitlab.gnome.org/exalm/elastic/raw/main/data/screenshots/transforms.png</image>
       <caption>Initial screen</caption>
     </screenshot>
     <screenshot>
-      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/graph.png</image>
+      <image>https://gitlab.gnome.org/exalm/elastic/raw/main/data/screenshots/graph.png</image>
       <caption>Animation graph</caption>
     </screenshot>
     <screenshot>
-      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/interactive.png</image>
+      <image>https://gitlab.gnome.org/exalm/elastic/raw/main/data/screenshots/interactive.png</image>
       <caption>Interactive preview</caption>
     </screenshot>
     <screenshot>
-      <image>https://gitlab.gnome.org/exalm/spring-editor/raw/main/data/screenshots/export.png</image>
+      <image>https://gitlab.gnome.org/exalm/elastic/raw/main/data/screenshots/export.png</image>
       <caption>Code export</caption>
     </screenshot>
   </screenshots>
@@ -52,12 +52,12 @@
 
   <project_group>GNOME</project_group>
 
-  <url type="homepage">https://gitlab.gnome.org/exalm/spring-editor</url>
-  <url type="bugtracker">https://gitlab.gnome.org/exalm/spring-editor/-/issues</url>
+  <url type="homepage">https://gitlab.gnome.org/exalm/elastic</url>
+  <url type="bugtracker">https://gitlab.gnome.org/exalm/elastic/-/issues</url>
   <url type="donation">http://www.gnome.org/friends/</url>
 
   <content_rating type="oars-1.1" />
-  <translation type="gettext">spring-editor</translation>
+  <translation type="gettext">elastic</translation>
 
   <recommends>
     <control>pointing</control>

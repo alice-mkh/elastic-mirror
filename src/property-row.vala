@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/property-row.ui")]
-public class SpringEditor.PropertyRow : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/property-row.ui")]
+public class Elastic.PropertyRow : Adw.Bin {
     [GtkChild]
     private unowned Gtk.Scale scale;
 

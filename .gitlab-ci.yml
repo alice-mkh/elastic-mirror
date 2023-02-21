@@ -3,11 +3,11 @@ include:
     file: 'flatpak/flatpak_ci_initiative.yml'
 
 variables:
-  MANIFEST_PATH: 'org.gnome.design.SpringEditor.json'
+  MANIFEST_PATH: 'app.drey.Elastic.json'
   RUNTIME_REPO: 'https://nightly.gnome.org/gnome-nightly.flatpakrepo'
-  FLATPAK_MODULE: 'spring-editor'
-  APP_ID: 'org.gnome.design.SpringEditor'
-  BUNDLE: 'org.gnome.design.SpringEditor.flatpak'
+  FLATPAK_MODULE: 'elastic'
+  APP_ID: 'app.drey.Elastic'
+  BUNDLE: 'app.drey.Elastic.flatpak'
 
 flatpak:
   extends: '.flatpak'

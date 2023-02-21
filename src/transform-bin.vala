@@ -1,6 +1,6 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-public class SpringEditor.TransformBin : Adw.Bin {
+public class Elastic.TransformBin : Adw.Bin {
     public Gsk.Transform? transform { get; set; }
 
     construct {

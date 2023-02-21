@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/preferences-window.ui")]
-public class SpringEditor.PreferencesWindow : Adw.PreferencesWindow {
+[GtkTemplate (ui = "/app/drey/Elastic/preferences-window.ui")]
+public class Elastic.PreferencesWindow : Adw.PreferencesWindow {
     public bool use_damping { get; set; }
 
     private Settings settings;
@@ -9,7 +9,7 @@ public class SpringEditor.PreferencesWindow : Adw.PreferencesWindow {
     public PreferencesWindow (Gtk.Window parent) {
         Object (transient_for: parent);
 
-        settings = new Settings ("org.gnome.design.SpringEditor");
+        settings = new Settings ("app.drey.Elastic");
 
         settings.bind ("use-damping", this, "use-damping", DEFAULT);
     }

@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/window.ui")]
-public class SpringEditor.Window : Gtk.ApplicationWindow {
+[GtkTemplate (ui = "/app/drey/Elastic/window.ui")]
+public class Elastic.Window : Gtk.ApplicationWindow {
     public SpringParams spring { get; set; }
 
     [GtkChild]

@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/basic-view.ui")]
-public class SpringEditor.BasicView : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/basic-view.ui")]
+public class Elastic.BasicView : Adw.Bin {
     public SpringParams spring { get; set; }
     public bool showing_graph { get; set; }
 

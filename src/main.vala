@@ -1,4 +1,4 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
 int main (string[] args) {
     Intl.bindtextdomain (Config.GETTEXT_PACKAGE, Config.GNOMELOCALEDIR);
@@ -7,6 +7,6 @@ int main (string[] args) {
 
     GtkSource.init ();
 
-    var app = new SpringEditor.Application ();
+    var app = new Elastic.Application ();
     return app.run (args);
 }

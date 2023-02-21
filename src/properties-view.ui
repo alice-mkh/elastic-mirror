@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorPropertiesView" parent="AdwBin">
+  <template class="ElasticPropertiesView" parent="AdwBin">
     <property name="overflow">hidden</property>
     <style>
       <class name="card"/>
@@ -17,10 +17,10 @@
         <property name="homogeneous">True</property>
         <child>
           <object class="GtkFlowBoxChild">
-            <property name="visible" bind-source="SpringEditorPropertiesView" bind-property="use-damping" bind-flags="sync-create"/>
+            <property name="visible" bind-source="ElasticPropertiesView" bind-property="use-damping" bind-flags="sync-create"/>
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorPropertyRow" id="damping_row">
+              <object class="ElasticPropertyRow" id="damping_row">
                 <property name="title" translatable="yes">Damping</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
                 <property name="digits">1</property>
@@ -34,10 +34,10 @@
         </child>
         <child>
           <object class="GtkFlowBoxChild">
-            <property name="visible" bind-source="SpringEditorPropertiesView" bind-property="use-damping" bind-flags="sync-create|invert-boolean"/>
+            <property name="visible" bind-source="ElasticPropertiesView" bind-property="use-damping" bind-flags="sync-create|invert-boolean"/>
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorPropertyRow" id="damping_ratio_row">
+              <object class="ElasticPropertyRow" id="damping_ratio_row">
                 <property name="title" translatable="yes">Damping Ratio</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
                 <property name="digits">2</property>
@@ -54,7 +54,7 @@
           <object class="GtkFlowBoxChild">
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorPropertyRow" id="mass_row">
+              <object class="ElasticPropertyRow" id="mass_row">
                 <property name="title" translatable="yes">Mass</property>
                 <property name="description" translatable="yes">The mass of the attached object. The higher the mass is, the longer the spring takes to stop.</property>
                 <property name="digits">1</property>
@@ -71,7 +71,7 @@
           <object class="GtkFlowBoxChild">
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorPropertyRow" id="stiffness_row">
+              <object class="ElasticPropertyRow" id="stiffness_row">
                 <property name="title" translatable="yes">Stiffness</property>
                 <property name="description" translatable="yes">The stiffness of the spring. The higher the stiffness is, the faster the spring contracts.</property>
                 <property name="digits">1</property>
@@ -88,7 +88,7 @@
           <object class="GtkFlowBoxChild">
             <property name="focusable">False</property>
             <property name="child">
-              <object class="SpringEditorPropertyRow" id="epsilon_row">
+              <object class="ElasticPropertyRow" id="epsilon_row">
                 <property name="title" translatable="yes">Epsilon</property>
                 <property name="description" translatable="yes">Determines when to stop the simulation. This value should be large enough that the animation doesn't last too long, but small enough that there’s no visible jump at the end.</property>
                 <property name="digits">5</property>

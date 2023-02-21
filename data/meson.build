@@ -1,6 +1,6 @@
 desktop_file = i18n.merge_file(
-        input: 'org.gnome.design.SpringEditor.desktop.in',
-       output: 'org.gnome.design.SpringEditor.desktop',
+        input: 'app.drey.Elastic.desktop.in',
+       output: 'app.drey.Elastic.desktop',
          type: 'desktop',
        po_dir: '../po',
       install: true,
@@ -13,8 +13,8 @@ if desktop_utils.found()
 endif
 
 appstream_file = i18n.merge_file(
-        input: 'org.gnome.design.SpringEditor.metainfo.xml.in',
-       output: 'org.gnome.design.SpringEditor.metainfo.xml',
+        input: 'app.drey.Elastic.metainfo.xml.in',
+       output: 'app.drey.Elastic.metainfo.xml',
        po_dir: '../po',
       install: true,
   install_dir: datadir / 'metainfo'
@@ -25,7 +25,7 @@ if appstream_util.found()
   test('Validate appstream file', appstream_util, args: ['validate', appstream_file])
 endif
 
-install_data('org.gnome.design.SpringEditor.gschema.xml',
+install_data('app.drey.Elastic.gschema.xml',
   install_dir: datadir / 'glib-2.0' / 'schemas'
 )
 
@@ -39,8 +39,8 @@ endif
 service_conf = configuration_data()
 service_conf.set('bindir', bindir)
 configure_file(
-  input: 'org.gnome.design.SpringEditor.service.in',
-  output: 'org.gnome.design.SpringEditor.service',
+  input: 'app.drey.Elastic.service.in',
+  output: 'app.drey.Elastic.service',
   configuration: service_conf,
   install_dir: datadir / 'dbus-1' / 'services'
 )

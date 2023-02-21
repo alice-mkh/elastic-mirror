@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorPropertyRow" parent="AdwBin">
+  <template class="ElasticPropertyRow" parent="AdwBin">
     <property name="hexpand-set">True</property>
     <property name="child">
       <object class="GtkGrid">
@@ -19,7 +19,7 @@
             <property name="halign">start</property>
             <property name="ellipsize">end</property>
             <property name="xalign">0</property>
-            <property name="label" bind-source="SpringEditorPropertyRow" bind-property="title" bind-flags="sync-create"/>
+            <property name="label" bind-source="ElasticPropertyRow" bind-property="title" bind-flags="sync-create"/>
             <style>
               <class name="title"/>
             </style>
@@ -47,7 +47,7 @@
                         <property name="margin-start">6</property>
                         <property name="margin-end">6</property>
                         <property name="xalign">0</property>
-                        <property name="label" bind-source="SpringEditorPropertyRow" bind-property="description" bind-flags="sync-create"/>
+                        <property name="label" bind-source="ElasticPropertyRow" bind-property="description" bind-flags="sync-create"/>
                       </object>
                     </property>
                   </object>
@@ -68,7 +68,7 @@
             <property name="valign">center</property>
             <property name="margin-end">12</property>
             <property name="adjustment">adjustment</property>
-            <property name="digits" bind-source="SpringEditorPropertyRow" bind-property="digits" bind-flags="sync-create"/>
+            <property name="digits" bind-source="ElasticPropertyRow" bind-property="digits" bind-flags="sync-create"/>
             <layout>
               <property name="column">2</property>
             </layout>
@@ -91,10 +91,10 @@
     </property>
   </template>
   <object class="GtkAdjustment" id="adjustment">
-    <property name="upper"          bind-source="SpringEditorPropertyRow" bind-property="upper"          bind-flags="sync-create"/>
-    <property name="lower"          bind-source="SpringEditorPropertyRow" bind-property="lower"          bind-flags="sync-create"/>
-    <property name="value"          bind-source="SpringEditorPropertyRow" bind-property="value"          bind-flags="sync-create|bidirectional"/>
-    <property name="page-increment" bind-source="SpringEditorPropertyRow" bind-property="page-increment" bind-flags="sync-create"/>
-    <property name="step-increment" bind-source="SpringEditorPropertyRow" bind-property="step-increment" bind-flags="sync-create"/>
+    <property name="upper"          bind-source="ElasticPropertyRow" bind-property="upper"          bind-flags="sync-create"/>
+    <property name="lower"          bind-source="ElasticPropertyRow" bind-property="lower"          bind-flags="sync-create"/>
+    <property name="value"          bind-source="ElasticPropertyRow" bind-property="value"          bind-flags="sync-create|bidirectional"/>
+    <property name="page-increment" bind-source="ElasticPropertyRow" bind-property="page-increment" bind-flags="sync-create"/>
+    <property name="step-increment" bind-source="ElasticPropertyRow" bind-property="step-increment" bind-flags="sync-create"/>
   </object>
 </interface>

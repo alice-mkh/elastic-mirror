@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorExportView" parent="AdwBin">
+  <template class="ElasticExportView" parent="AdwBin">
     <style>
       <class name="card"/>
     </style>
@@ -10,7 +10,7 @@
       <object class="GtkBox">
         <property name="orientation">vertical</property>
         <child>
-          <object class="SpringEditorInlineStackSwitcher">
+          <object class="ElasticInlineStackSwitcher">
             <property name="stack">stack</property>
             <property name="margin-top">12</property>
             <property name="margin-start">12</property>

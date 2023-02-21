@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorBasicView" parent="AdwBin">
+  <template class="ElasticBasicView" parent="AdwBin">
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
@@ -12,13 +12,13 @@
             <property name="vhomogeneous">False</property>
             <property name="interpolate-size">True</property>
             <child>
-              <object class="SpringEditorTransformsView" id="transforms_view">
-                <property name="spring" bind-source="SpringEditorBasicView" bind-property="spring"/>
+              <object class="ElasticTransformsView" id="transforms_view">
+                <property name="spring" bind-source="ElasticBasicView" bind-property="spring"/>
               </object>
             </child>
             <child>
-              <object class="SpringEditorGraphView" id="graph_view">
-                <property name="spring" bind-source="SpringEditorBasicView" bind-property="spring"/>
+              <object class="ElasticGraphView" id="graph_view">
+                <property name="spring" bind-source="ElasticBasicView" bind-property="spring"/>
               </object>
             </child>
           </object>
@@ -33,7 +33,7 @@
             <child>
               <object class="GtkBox">
                 <child>
-                  <object class="SpringEditorPropertyRow" id="wide_velocity_row">
+                  <object class="ElasticPropertyRow" id="wide_velocity_row">
                     <property name="width-request">250</property>
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
@@ -78,7 +78,7 @@
               <object class="GtkBox">
                 <property name="orientation">vertical</property>
                 <child>
-                  <object class="SpringEditorPropertyRow" id="narrow_velocity_row">
+                  <object class="ElasticPropertyRow" id="narrow_velocity_row">
                     <property name="title" translatable="yes">Initial Velocity</property>
                     <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
                     <property name="hexpand">True</property>

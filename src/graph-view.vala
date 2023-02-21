@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/graph-view.ui")]
-public class SpringEditor.GraphView : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/graph-view.ui")]
+public class Elastic.GraphView : Adw.Bin {
     private const int TOP_PADDING = 24;
     private const double START_VALUE = 0;
     private const double END_VALUE = 1;

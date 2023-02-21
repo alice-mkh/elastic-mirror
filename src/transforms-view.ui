@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorTransformsView" parent="AdwBin">
+  <template class="ElasticTransformsView" parent="AdwBin">
     <property name="child">
       <object class="GtkFlowBox">
         <property name="homogeneous">True</property>
@@ -14,7 +14,7 @@
           <object class="GtkBox">
             <property name="homogeneous">True</property>
             <child>
-              <object class="SpringEditorTransformBin" id="scale_bin">
+              <object class="ElasticTransformBin" id="scale_bin">
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -27,7 +27,7 @@
               </object>
             </child>
             <child>
-              <object class="SpringEditorTransformBin" id="htranslate_bin">
+              <object class="ElasticTransformBin" id="htranslate_bin">
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -45,7 +45,7 @@
           <object class="GtkBox">
             <property name="homogeneous">True</property>
             <child>
-              <object class="SpringEditorTransformBin" id="rotate_bin">
+              <object class="ElasticTransformBin" id="rotate_bin">
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -58,7 +58,7 @@
               </object>
             </child>
             <child>
-              <object class="SpringEditorTransformBin" id="vtranslate_bin">
+              <object class="ElasticTransformBin" id="vtranslate_bin">
                 <property name="child">
                   <object class="AdwBin">
                     <property name="halign">center</property>
@@ -76,3 +76,4 @@
     </property>
   </template>
 </interface>
+

@@ -1,7 +1,7 @@
-// This file is part of Spring Editor. License: GPL-3.0+.
+// This file is part of Elastic. License: GPL-3.0+.
 
-[GtkTemplate (ui = "/org/gnome/design/SpringEditor/transforms-view.ui")]
-public class SpringEditor.TransformsView : Adw.Bin {
+[GtkTemplate (ui = "/app/drey/Elastic/transforms-view.ui")]
+public class Elastic.TransformsView : Adw.Bin {
     private SpringParams _spring;
     public SpringParams spring {
         get { return _spring; }

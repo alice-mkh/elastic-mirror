@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="SpringEditorInteractiveView" parent="SpringEditorTransformBin">
+  <template class="ElasticInteractiveView" parent="ElasticTransformBin">
     <property name="height-request">320</property>
     <property name="child">
       <object class="GtkImage">

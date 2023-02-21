@@ -1,6 +1,6 @@
-# Spring Editor
+# Elastic
 
-![icon](data/icons/org.gnome.design.SpringEditor.svg)
+![icon](data/icons/app.drey.Elastic.svg)
 <p>Design spring animations.</p>
 
 ## Screenshots
@@ -9,12 +9,11 @@
 ![screenshot](data/screenshots/transforms.png)
 </div>
 
-## Hack on Spring Editor
+## Hack on Elastic
 
-To build the development version of Spring Editor and hack on the code see the
+To build the development version of Elastic and hack on the code see the
 [general guide](https://wiki.gnome.org/Newcomers/BuildProject) for building
 GNOME apps with Flatpak and GNOME Builder.
 
 You are expected to follow the GNOME Code of Conduct when participating in
 project spaces.
-
