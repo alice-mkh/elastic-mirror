@@ -82,6 +82,16 @@ public class Elastic.ExportView : Adw.Bin {
         vala_buffer.style_scheme = scheme_manager.get_scheme (name);
     }
 
+    private inline string format_double (double value, int digits) {
+        var format = @"%.$(digits)lf";
+
+        Intl.setlocale (NUMERIC, "C");
+        var ret = format.printf (value);
+        Intl.setlocale (NUMERIC, "");
+
+        return ret;
+    }
+
     private string create_code (string language) {
         try {
             var template_path = @"/app/drey/Elastic/templates/$language.tmpl";
@@ -90,12 +100,12 @@ public class Elastic.ExportView : Adw.Bin {
             template.parse_resource (template_path, null);
 
             var scope = new Template.Scope ();
-            scope.set_string ("damping", "%.1lf".printf (spring.damping));
-            scope.set_string ("damping_ratio", "%.2lf".printf (spring.damping_ratio));
-            scope.set_string ("mass", "%.1lf".printf (spring.mass));
-            scope.set_string ("stiffness", "%.1lf".printf (spring.stiffness));
-            scope.set_string ("epsilon", "%.5lf".printf (spring.epsilon));
-            scope.set_string ("velocity", "%.1lf".printf (spring.velocity));
+            scope.set_string ("damping", format_double (spring.damping, 1));
+            scope.set_string ("damping_ratio", format_double (spring.damping_ratio, 2));
+            scope.set_string ("mass", format_double (spring.mass, 1));
+            scope.set_string ("stiffness", format_double (spring.stiffness, 1));
+            scope.set_string ("epsilon", format_double (spring.epsilon, 5));
+            scope.set_string ("velocity", format_double (spring.velocity, 1));
 
             scope.set_boolean ("use_damping", use_damping);
             scope.set_boolean ("has_epsilon", spring.is_epsilon_modified ());
