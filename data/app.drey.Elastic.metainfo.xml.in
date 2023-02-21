@@ -43,9 +43,9 @@
   </screenshots>
 
   <releases>
-    <release version="0.1.0" date="2023-01-21">
+    <release version="0.1.0" date="2023-02-21">
       <description>
-        <p>A nonexistent release until there's an actual one.</p>
+        <p>Initial release</p>
       </description>
     </release>
   </releases>
