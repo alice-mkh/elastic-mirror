@@ -43,6 +43,17 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.1" date="2023-02-21">
+      <description>
+        <ul>
+          <li>Add Ctrl+W shortcut for closing the window</li>
+          <li>Clarify tooltips for information buttons</li>
+          <li>Add a tooltip for the reset button</li>
+          <li>Have a scale mark for default damping/damping ratio</li>
+          <li>Fix symbolic icon</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2023-02-21">
       <description>
         <p>Initial release</p>
