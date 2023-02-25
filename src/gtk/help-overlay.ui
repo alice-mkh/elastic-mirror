@@ -30,7 +30,13 @@
             </child>
             <child>
               <object class="GtkShortcutsShortcut">
-                <property name="title" translatable="yes" context="shortcut window">Quit</property>
+                <property name="title" translatable="yes" context="shortcut window">Close Current Window</property>
+                <property name="accelerator">&lt;Control&gt;W</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkShortcutsShortcut">
+                <property name="title" translatable="yes" context="shortcut window">Quit App</property>
                 <property name="action-name">app.quit</property>
               </object>
             </child>
