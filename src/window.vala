@@ -35,6 +35,8 @@ public class Elastic.Window : Gtk.ApplicationWindow {
 
             self.stack.visible_child = self.interactive_view;
         });
+
+        add_binding_action (Gdk.Key.W, CONTROL_MASK, "window.close", null);
     }
 
     construct {
