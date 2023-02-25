@@ -71,7 +71,7 @@
             </child>
             <child>
               <object class="GtkShortcutsShortcut">
-                <property name="title" translatable="yes" context="shortcut window">Reset Values</property>
+                <property name="title" translatable="yes" context="shortcut window">Reset to Defaults</property>
                 <property name="action-name">editor.reset</property>
               </object>
             </child>
@@ -81,4 +81,5 @@
     </child>
   </object>
 </interface>
+
 
