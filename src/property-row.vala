@@ -7,6 +7,7 @@ public class Elastic.PropertyRow : Adw.Bin {
 
     public string title { get; set; }
     public string description { get; set; }
+    public string description_tooltip { get; set; }
     public uint digits { get; set; }
     public double upper { get; set; }
     public double lower { get; set; }
