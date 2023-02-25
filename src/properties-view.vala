@@ -4,6 +4,7 @@
 public class Elastic.PropertiesView : Adw.Bin {
     private const double MIN_DAMPING_RATIO = 0.01;
     private const double MAX_DAMPING_RATIO = 1.5;
+    private const double DEFAULT_DAMPING_RATIO = 0.5;
     private const double CRIT_DAMPING_RATIO = 1.0;
 
     private SpringParams _spring;
@@ -80,7 +81,8 @@ public class Elastic.PropertiesView : Adw.Bin {
     private void sync_damping () {
         damping_row.lower = spring.damping_for_damping_ratio (MIN_DAMPING_RATIO);
         damping_row.upper = spring.damping_for_damping_ratio (MAX_DAMPING_RATIO);
-        damping_row.mark = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
+        damping_row.mark = spring.damping_for_damping_ratio (DEFAULT_DAMPING_RATIO);
+        damping_row.secondary_mark = spring.damping_for_damping_ratio (CRIT_DAMPING_RATIO);
 
         damping_row.value = damping_row.value.clamp (
             damping_row.lower, damping_row.upper

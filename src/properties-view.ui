@@ -23,6 +23,7 @@
               <object class="ElasticPropertyRow" id="damping_row">
                 <property name="title" translatable="yes">Damping</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
+                <property name="has-secondary-mark">True</property>"
                 <property name="digits">1</property>
                 <property name="lower">0.2</property>
                 <property name="upper">30</property>
@@ -40,8 +41,10 @@
               <object class="ElasticPropertyRow" id="damping_ratio_row">
                 <property name="title" translatable="yes">Damping Ratio</property>
                 <property name="description" translatable="yes">How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
+                <property name="has-secondary-mark">True</property>
                 <property name="digits">2</property>
-                <property name="mark">1</property>
+                <property name="mark">0.5</property>
+                <property name="secondary-mark">1</property>
                 <property name="lower">0.01</property>
                 <property name="upper">1.5</property>
                 <property name="step-increment">0.01</property>

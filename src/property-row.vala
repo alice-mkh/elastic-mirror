@@ -15,15 +15,24 @@ public class Elastic.PropertyRow : Adw.Bin {
     public double page_increment { get; set; }
 
     public double mark { get; set; }
+    public double secondary_mark { get; set; }
+    public bool has_secondary_mark { get; set; }
 
     construct {
+        update_marks ();
+
+        notify["mark"].connect (update_marks);
+        notify["secondary-mark"].connect (update_marks);
+        notify["has-secondary-mark"].connect (update_marks);
+    }
+
+    private void update_marks () {
+        scale.clear_marks ();
+
         scale.add_mark (mark, BOTTOM, null);
 
-        notify["mark"].connect (() => {
-            scale.clear_marks ();
-
-            scale.add_mark (mark, BOTTOM, null);
-        });
+        if (has_secondary_mark)
+            scale.add_mark (secondary_mark, BOTTOM, null);
     }
 
     static construct {
