@@ -2,7 +2,7 @@ AdwAnimationTarget *target;
 AdwSpringParams *params;
 AdwAnimation *animation;
 
-target = adw_property_animation_target_new (G_OBJECT (widget), "progresss");
+target = adw_property_animation_target_new (G_OBJECT (widget), "progress");
 {{if use_damping}}
 params = adw_spring_params_new_full ({{damping}}, {{mass}}, {{stiffness}});
 {{else}}
