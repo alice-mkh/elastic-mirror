@@ -43,6 +43,15 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.3" date="2023-03-15">
+      <description>
+        <p>Spelling fixes:</p>
+        <ul>
+          <li>"progresss" the C example</li>
+          <li>"1381ms" with no space in the graph view</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.2" date="2023-02-25">
       <description>
         <p>Fixed 0.1.1 release description</p>
