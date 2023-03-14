@@ -119,7 +119,7 @@ public class Elastic.GraphView : Adw.Bin {
             label_box.opacity = 0;
         } else {
             duration = (int64) (estimated * 1000);
-            duration_label.label = _("Duration: %.0lfms").printf (
+            duration_label.label = _("Duration: %.0lf ms").printf (
                 duration / 1000.0
             );
 
