@@ -49,8 +49,8 @@ public class Elastic.Application : Adw.Application {
             translator_credits = _("translator-credits"),
             copyright = "© 2021, 2023 Alexander Mikhaylenko",
             license_type = GPL_3_0,
-            website = "https://gitlab.gnome.org/exalm/elastic",
-            issue_url = "https://gitlab.gnome.org/exalm/elastic/-/issues/new",
+            website = "https://gitlab.gnome.org/World/elastic",
+            issue_url = "https://gitlab.gnome.org/World/elastic/-/issues/new",
         };
 
         about.present ();

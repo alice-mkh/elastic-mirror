@@ -8,8 +8,8 @@
   <name xml:lang="en">Elastic</name>
   <shortdesc xml:lang="en">Design spring animations</shortdesc>
 
-  <homepage rdf:resource="https://gitlab.gnome.org/exalm/elastic" />
-  <bug-database rdf:resource="https://gitlab.gnome.org/exalm/elastic/-/issues" />
+  <homepage rdf:resource="https://gitlab.gnome.org/World/elastic" />
+  <bug-database rdf:resource="https://gitlab.gnome.org/World/elastic/-/issues" />
   <category rdf:resource="http://api.gnome.org/doap-extensions#apps" />
 
   <programming-language>Vala</programming-language>
