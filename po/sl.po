@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-02 09:15+0000\n"
-"PO-Revision-Date: 2023-04-02 11:58+0200\n"
+"POT-Creation-Date: 2023-04-02 09:59+0000\n"
+"PO-Revision-Date: 2023-04-07 23:26+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -92,7 +92,6 @@ msgid "Initial screen"
 msgstr "Začetni zaslon"
 
 #: data/app.drey.Elastic.metainfo.xml.in:33
-#, fuzzy
 msgid "Animation graph"
 msgstr "Graf animacije"
 
@@ -155,7 +154,6 @@ msgid "Run Animation"
 msgstr "Zaženi animacijo"
 
 #: src/gtk/help-overlay.ui:68
-#, fuzzy
 msgctxt "shortcut window"
 msgid "Toggle Graph"
 msgstr "Preklopi graf"
@@ -195,7 +193,6 @@ msgstr ""
 "odskakovanja v obe smeri."
 
 #: src/basic-view.ui:55 src/basic-view.ui:114
-#, fuzzy
 msgid "Toggle Graph"
 msgstr "Preklopi graf"
 
@@ -317,7 +314,6 @@ msgid "Epsilon"
 msgstr "Epsilon"
 
 #: src/properties-view.ui:100
-#, fuzzy
 msgid "Information about Epsilon"
 msgstr "Informacije o Epsilonu"
 
