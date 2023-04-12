@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-02 09:59+0000\n"
-"PO-Revision-Date: 2023-04-07 23:26+0200\n"
+"POT-Creation-Date: 2023-04-07 21:27+0000\n"
+"PO-Revision-Date: 2023-04-12 21:19+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -70,7 +70,6 @@ msgid "Features:"
 msgstr "Zmožnosti:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
-#, fuzzy
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "Predogled transformacij translacije, vrtenja in spreminjanja merila."
 
@@ -221,7 +220,6 @@ msgid "Duration: %.0lf ms"
 msgstr "Trajanje: %.0lf ms"
 
 #: src/preferences-window.ui:12
-#, fuzzy
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -238,7 +236,6 @@ msgstr ""
 "namesto tega preklopite na dušenje."
 
 #: src/preferences-window.ui:18
-#, fuzzy
 msgid "Prefer damping instead of damping ratio"
 msgstr "Prednost ima dušenje, ne faktor dušenja"
 
@@ -251,7 +248,6 @@ msgid "Information about Damping"
 msgstr "Informacije o dušenju"
 
 #: src/properties-view.ui:26
-#, fuzzy
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -270,13 +266,12 @@ msgid "Information about Damping Ratio"
 msgstr "Informacije o faktorju dušenja"
 
 #: src/properties-view.ui:45
-#, fuzzy
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"Koliko niha vmet. Nastavite na 1, da se bo vzmet čim prej umirila brez "
+"Koliko niha vzmet. Nastavite na 1, da se bo vzmet čim prej umirila brez "
 "nihanja, nižje vrednosti ustvarjajo nihanje, višje vrednosti upočasnijo "
 "vzmet."
 
@@ -303,11 +298,10 @@ msgid "Information about Stiffness"
 msgstr "Informacije o togosti"
 
 #: src/properties-view.ui:83
-#, fuzzy
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
-msgstr "Togost vzmeti. Višja je togost, hitreje se vzmet krči."
+msgstr "Togost vzmeti. Večja kot je togost, hitreje se vzmet krči."
 
 #: src/properties-view.ui:99
 msgid "Epsilon"
