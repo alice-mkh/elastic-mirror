@@ -1,0 +1,348 @@
+# Indonesian translation for Elastic.
+# Copyright (C) 2023 Elastic's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Elastic package.
+# Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Elastic main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-04-17 15:13+0000\n"
+"PO-Revision-Date: 2023-04-18 10:00+0700\n"
+"Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
+"Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: src/application.vala:43 src/window.ui:6
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+msgid "Design spring animations"
+msgstr "Desain animasi pegas"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:14
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "pegas;animasi;animasi;GNOME;GTK;Adwaita;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+msgid "Use Damping"
+msgstr "Gunakan Redaman"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "Apakah akan menggunakan redaman alih-alih rasio redaman."
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "Bahasa Terakhir"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "Bahasa yang terakhir dipilih."
+
+#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
+msgid "Alexander Mikhaylenko"
+msgstr "Alexander Mikhaylenko"
+
+#: data/app.drey.Elastic.metainfo.xml.in:13
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr ""
+"Elastic memungkinkan untuk merancang dan mengekspor animasi berbasis fisika "
+"pegas untuk digunakan dengan libadwaita."
+
+#: data/app.drey.Elastic.metainfo.xml.in:17
+msgid "Features:"
+msgstr "Fitur:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "Pratinjau terjemahan, rotasi, dan transformasi penskalaan."
+
+#: data/app.drey.Elastic.metainfo.xml.in:20
+msgid "See the animation curve and duration on a graph."
+msgstr "Lihat kurva animasi dan durasi pada grafik."
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr "Seret pegangan untuk melihatnya kembali dengan fisika pegas."
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "Ekspor kode C, JavaScript, Python, Vala atau Rust."
+
+#: data/app.drey.Elastic.metainfo.xml.in:29
+msgid "Initial screen"
+msgstr "Layar awal"
+
+#: data/app.drey.Elastic.metainfo.xml.in:33
+msgid "Animation graph"
+msgstr "Grafik animasi"
+
+#: data/app.drey.Elastic.metainfo.xml.in:37
+msgid "Interactive preview"
+msgstr "Pratinjau interaktif"
+
+#: data/app.drey.Elastic.metainfo.xml.in:41
+msgid "Code export"
+msgstr "Ekspor kode"
+
+#: src/gtk/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umum"
+
+#: src/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Buka Menu"
+
+#: src/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Tampilkan Preferensi"
+
+#: src/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Tampilkan Pintasan"
+
+#: src/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Close Current Window"
+msgstr "Tutup Jendela Kini"
+
+#: src/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Quit App"
+msgstr "Keluar dari Aplikasi"
+
+#: src/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Editor"
+msgstr "Penyunting"
+
+#: src/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Basic View"
+msgstr "Tampilan Dasar"
+
+#: src/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Interactive View"
+msgstr "Tampilan Interaktif"
+
+#: src/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Run Animation"
+msgstr "Jalankan Animasi"
+
+#: src/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Toggle Graph"
+msgstr "Jungkitkan Grafik"
+
+#: src/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Copy Snippet"
+msgstr "Salin Potongan"
+
+#: src/gtk/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Reset to Defaults"
+msgstr "Atur Ulang ke Bawaan"
+
+#: src/application.vala:49
+msgid "translator-credits"
+msgstr "Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2023."
+
+#: src/basic-view.ui:38 src/basic-view.ui:83
+msgid "Initial Velocity"
+msgstr "Kecepatan Awal"
+
+#: src/basic-view.ui:39 src/basic-view.ui:84
+msgid "Information about Initial Velocity"
+msgstr "Informasi tentang Kecepatan Awal"
+
+#: src/basic-view.ui:40 src/basic-view.ui:85
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+"Kecepatan awal mempengaruhi awal kurva animasi tanpa mengubah durasi. Ini "
+"berguna saat menyelesaikan gerakan dengan animasi, atau untuk membuatnya "
+"memantul lebih banyak ke arah mana pun."
+
+#: src/basic-view.ui:55 src/basic-view.ui:114
+msgid "Toggle Graph"
+msgstr "Jungkitkan Grafik"
+
+#: src/basic-view.ui:68 src/basic-view.ui:126
+msgid "Run Animation"
+msgstr "Jalankan Animasi"
+
+#: src/export-view.ui:200
+msgid "_Copy Snippet"
+msgstr "_Salin Potongan"
+
+#: src/graph-view.vala:94
+#, c-format
+msgid "Min: %.2lf"
+msgstr "Min: %.2lf"
+
+#: src/graph-view.vala:99
+#, c-format
+msgid "Max: %.2lf"
+msgstr "Maks: %.2lf"
+
+#: src/graph-view.vala:122
+#, c-format
+msgid "Duration: %.0lf ms"
+msgstr "Durasi: %.0lf ms"
+
+#: src/preferences-window.ui:12
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it's easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+"Redaman menentukan seberapa banyak pegas berosilasi. Rasio redaman adalah "
+"parameter yang lebih nyaman disesuaikan untuk berperilaku dengan cara yang "
+"sama terlepas dari massa dan kekakuan, dan sebagian besar waktu lebih mudah "
+"untuk digunakan.\n"
+"\n"
+"Jika Anda perlu mengimpor nilai dari framework lain yang menggunakan "
+"redaman, Anda dapat beralih ke redaman."
+
+#: src/preferences-window.ui:18
+msgid "Prefer damping instead of damping ratio"
+msgstr "Lebih suka redaman daripada rasio redaman"
+
+#: src/properties-view.ui:24
+msgid "Damping"
+msgstr "Redaman"
+
+#: src/properties-view.ui:25
+msgid "Information about Damping"
+msgstr "Informasi tentang Redaman"
+
+#: src/properties-view.ui:26
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+"Berapa banyak pegas berosilasi. Atur ke nilai yang ditandai untuk membuat "
+"pegas beristirahat sesegera mungkin tanpa osilasi, nilai yang lebih rendah "
+"untuk membuat osilasi, nilai yang lebih tinggi untuk memperlambat pegas."
+
+#: src/properties-view.ui:43
+msgid "Damping Ratio"
+msgstr "Rasio Redaman"
+
+#: src/properties-view.ui:44
+msgid "Information about Damping Ratio"
+msgstr "Informasi tentang Rasio Redaman"
+
+#: src/properties-view.ui:45
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+"Berapa banyak pegas berosilasi. Atur ke 1 untuk membuat pegas beristirahat "
+"sesegera mungkin tanpa osilasi, nilai yang lebih rendah untuk membuat "
+"osilasi, nilai yang lebih tinggi untuk memperlambat pegas."
+
+#: src/properties-view.ui:63
+msgid "Mass"
+msgstr "Massa"
+
+#: src/properties-view.ui:64
+msgid "Information about Mass"
+msgstr "Informasi tentang Massa"
+
+#: src/properties-view.ui:65
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+"Massa benda yang terpasang. Semakin tinggi massanya, semakin lama pegas "
+"berhenti."
+
+#: src/properties-view.ui:81
+msgid "Stiffness"
+msgstr "Kekakuan"
+
+#: src/properties-view.ui:82
+msgid "Information about Stiffness"
+msgstr "Informasi tentang Kekakuan"
+
+#: src/properties-view.ui:83
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr ""
+"Kekakuan pegas. Semakin tinggi kekakuannya, semakin cepat pegas berkontraksi."
+
+#: src/properties-view.ui:99
+msgid "Epsilon"
+msgstr "Epsilon"
+
+#: src/properties-view.ui:100
+msgid "Information about Epsilon"
+msgstr "Informasi tentang Epsilon"
+
+#: src/properties-view.ui:101
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn't last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+"Menentukan kapan harus menghentikan simulasi. Nilai ini harus cukup besar "
+"sehingga animasi tidak bertahan terlalu lama, tetapi cukup kecil sehingga "
+"tidak ada lompatan yang terlihat di akhir."
+
+#: src/window.ui:16
+msgid "_Reset"
+msgstr "Atu_r Ulang"
+
+#: src/window.ui:28
+msgid "Main Menu"
+msgstr "Menu Utama"
+
+#: src/window.ui:75
+msgid "Basic"
+msgstr "Dasar"
+
+#: src/window.ui:85
+msgid "Interactive"
+msgstr "Interaktif"
+
+#: src/window.ui:119
+msgid "_Preferences"
+msgstr "_Preferensi"
+
+#: src/window.ui:123
+msgid "_Keyboard Shortcuts"
+msgstr "Pintasan Papan Ti_k"
+
+#: src/window.ui:127
+msgid "_About Elastic"
+msgstr "Tent_ang Elastic"
+
+#: src/window.vala:71
+msgid "Copied to clipboard"
+msgstr "Disalin ke papan klip"
