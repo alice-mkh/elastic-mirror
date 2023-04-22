@@ -2,14 +2,14 @@
 # Copyright (C) 2023 Elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Elastic package.
 #
-# Martin <miles@filmsi.net>, 2023.
+# Martin Srebotnjak <miles@filmsi.net>, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-07 21:27+0000\n"
-"PO-Revision-Date: 2023-04-12 21:19+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-04-12 19:20+0000\n"
+"PO-Revision-Date: 2023-04-22 09:51+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -78,9 +78,8 @@ msgid "See the animation curve and duration on a graph."
 msgstr "Oglejte si krivuljo animacije in trajanje na grafu."
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
-#, fuzzy
 msgid "Drag a handle to see it return back with the spring physics."
-msgstr "Povlecite ročico, da se vrne nazaj s fiziko vzmeti."
+msgstr "Povlecite ročico, da se vrne nazaj s fizikalnimi pravili vzmeti."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "Export C, JavaScript, Python, Vala or Rust code."
@@ -158,7 +157,6 @@ msgid "Toggle Graph"
 msgstr "Preklopi graf"
 
 #: src/gtk/help-overlay.ui:74
-#, fuzzy
 msgctxt "shortcut window"
 msgid "Copy Snippet"
 msgstr "Kopira delček"
@@ -181,7 +179,6 @@ msgid "Information about Initial Velocity"
 msgstr "Informacije o začetni hitrosti"
 
 #: src/basic-view.ui:40 src/basic-view.ui:85
-#, fuzzy
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -200,7 +197,6 @@ msgid "Run Animation"
 msgstr "Zaženi animacijo"
 
 #: src/export-view.ui:200
-#, fuzzy
 msgid "_Copy Snippet"
 msgstr "_Kopiraj delček"
 
@@ -334,7 +330,6 @@ msgid "Basic"
 msgstr "Osnovno"
 
 #: src/window.ui:85
-#, fuzzy
 msgid "Interactive"
 msgstr "Odzivno"
 
