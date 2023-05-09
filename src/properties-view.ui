@@ -98,7 +98,7 @@
               <object class="ElasticPropertyRow" id="epsilon_row">
                 <property name="title" translatable="yes">Epsilon</property>
                 <property name="description-tooltip" translatable="yes">Information about Epsilon</property>
-                <property name="description" translatable="yes">Determines when to stop the simulation. This value should be large enough that the animation doesn't last too long, but small enough that there’s no visible jump at the end.</property>
+                <property name="description" translatable="yes">Determines when to stop the simulation. This value should be large enough that the animation doesn’t last too long, but small enough that there’s no visible jump at the end.</property>
                 <property name="digits">5</property>
                 <property name="mark">0.001</property>
                 <property name="lower">0.00001</property>
