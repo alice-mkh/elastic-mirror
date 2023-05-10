@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-01 11:05+0000\n"
-"PO-Revision-Date: 2023-04-01 22:33+0300\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-05-10 08:57+0000\n"
+"PO-Revision-Date: 2023-05-10 22:23+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -22,7 +22,7 @@ msgstr ""
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
 #: src/application.vala:43 src/window.ui:6
 msgid "Elastic"
-msgstr "Гнучке"
+msgstr "Еластік"
 
 #: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
 msgid "Design spring animations"
@@ -53,17 +53,17 @@ msgid "Last selected language."
 msgstr "Остання вибрана мова."
 
 #: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Олександр Михайленко"
+#| msgid "Alexander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Еліс Михайленко"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
 msgstr ""
-"«Elastic» надає змогу розробляти і експортувати  allows to design and export"
-" spring physics-based animations to use "
-"with libadwaita."
+"«Elastic» надає змогу розробляти і експортувати  allows to design and export "
+"spring physics-based animations to use with libadwaita."
 
 #: data/app.drey.Elastic.metainfo.xml.in:17
 msgid "Features:"
@@ -81,8 +81,8 @@ msgstr "Перегляд кривої анімації та тривалості
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
-"Перетягніть елемент керування, щоб переглянути, як він повернеться у"
-" початковий стан у результаті фізики пружини."
+"Перетягніть елемент керування, щоб переглянути, як він повернеться у "
+"початковий стан у результаті фізики пружини."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "Export C, JavaScript, Python, Vala or Rust code."
@@ -187,9 +187,9 @@ msgid ""
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
 msgstr ""
-"Початкова швидкість впливає на початок кривої анімації, не змінюючи її"
-" тривалість. Корисно для завершення жестів анімацією або збільшення коливань"
-" у якомусь напрямку."
+"Початкова швидкість впливає на початок кривої анімації, не змінюючи її "
+"тривалість. Корисно для завершення жестів анімацією або збільшення коливань "
+"у якомусь напрямку."
 
 #: src/basic-view.ui:55 src/basic-view.ui:114
 msgid "Toggle Graph"
@@ -203,36 +203,43 @@ msgstr "Запустити анімацію"
 msgid "_Copy Snippet"
 msgstr "_Копіювати фрагмент"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Мін.: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Макс.: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Тривалість: %.0lf мс"
 
 #: src/preferences-window.ui:12
+#| msgid ""
+#| "Damping determines how much the spring oscillates. Damping ratio is a "
+#| "more convenient parameter adjusted to behave the same way regardless of "
+#| "mass and stiffness, and most of the time it's easier to work with.\n"
+#| "\n"
+#| "If you need to import values from another framework that uses damping, "
+#| "you can switch to damping instead."
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
-"В'язкість визначає рівень коливань пружини. Коефіцієнт в'язкості є"
-" зручнішими параметром, оскільки реакція на його зміну не залежить від маси"
-" і жорсткості. Здебільшого, з ним зручніше працювати.\n"
+"В'язкість визначає рівень коливань пружини. Коефіцієнт в'язкості є "
+"зручнішими параметром, оскільки реакція на його зміну не залежить від маси і "
+"жорсткості. Здебільшого, з ним зручніше працювати.\n"
 "\n"
-"Якщо вам потрібно імпортувати значення з іншої бібліотеки, де використано"
-" в'язкість, ви можете перемкнути програму на використання в'язкості."
+"Якщо вам потрібно імпортувати значення з іншої бібліотеки, де використано "
+"в'язкість, ви можете перемкнути програму на використання в'язкості."
 
 #: src/preferences-window.ui:18
 msgid "Prefer damping instead of damping ratio"
@@ -252,9 +259,9 @@ msgid ""
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr ""
-"Рівень коливань пружини. Встановіть позначене значення для якомога"
-" спокійнішої поведінки пружини без коливань. Зменшіть значення, щоб створити"
-" коливання. Збільште його, щоб уповільнити пружину."
+"Рівень коливань пружини. Встановіть позначене значення для якомога "
+"спокійнішої поведінки пружини без коливань. Зменшіть значення, щоб створити "
+"коливання. Збільште його, щоб уповільнити пружину."
 
 #: src/properties-view.ui:43
 msgid "Damping Ratio"
@@ -270,9 +277,9 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"Рівень коливань пружини. Встановіть значення 1 для якомога спокійнішої"
-" поведінки пружини без коливань. Зменшіть значення, щоб створити коливання."
-" Збільште його, щоб уповільнити пружину."
+"Рівень коливань пружини. Встановіть значення 1 для якомога спокійнішої "
+"поведінки пружини без коливань. Зменшіть значення, щоб створити коливання. "
+"Збільште його, щоб уповільнити пружину."
 
 #: src/properties-view.ui:63
 msgid "Mass"
@@ -313,14 +320,18 @@ msgid "Information about Epsilon"
 msgstr "Відомості щодо епсилон"
 
 #: src/properties-view.ui:101
+#| msgid ""
+#| "Determines when to stop the simulation. This value should be large enough "
+#| "that the animation doesn't last too long, but small enough that there’s "
+#| "no visible jump at the end."
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
-"Визначає, коли слід припинити імітацію. Це значення має бути достатньо"
-" великим, щоб імітація не тривала надто довго, але достатньо малим, щоб не"
-" було видимого стрибка наприкінці."
+"Визначає, коли слід припинити імітацію. Це значення має бути достатньо "
+"великим, щоб імітація не тривала надто довго, але достатньо малим, щоб не "
+"було видимого стрибка наприкінці."
 
 #: src/window.ui:16
 msgid "_Reset"
