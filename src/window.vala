@@ -1,7 +1,7 @@
 // This file is part of Elastic. License: GPL-3.0+.
 
 [GtkTemplate (ui = "/app/drey/Elastic/window.ui")]
-public class Elastic.Window : Gtk.ApplicationWindow {
+public class Elastic.Window : Adw.ApplicationWindow {
     public SpringParams spring { get; set; }
 
     [GtkChild]
