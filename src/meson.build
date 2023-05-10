@@ -26,7 +26,8 @@ elastic_deps = [
 
 elastic_sources += gnome.compile_resources('elastic-resources',
   'elastic.gresource.xml',
-  c_name: 'elastic'
+  c_name: 'elastic',
+  dependencies: appstream_file
 )
 
 executable('app.drey.Elastic', elastic_sources,
