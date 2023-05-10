@@ -1,7 +1,7 @@
 // This file is part of Elastic. License: GPL-3.0+.
 
 [GtkTemplate (ui = "/app/drey/Elastic/transforms-view.ui")]
-public class Elastic.TransformsView : Adw.Bin {
+public class Elastic.TransformsView : Gtk.Widget {
     private SpringParams _spring;
     public SpringParams spring {
         get { return _spring; }
@@ -18,6 +18,34 @@ public class Elastic.TransformsView : Adw.Bin {
                 spring.changed.connect (reset_animation);
 
             reset_animation ();
+        }
+    }
+
+    private bool _compact;
+    public bool compact {
+        get { return _compact; }
+        set {
+            if (compact == value)
+                return;
+
+            _compact = value;
+
+            var rotate_child = layout_manager.get_layout_child (rotate_bin) as Gtk.GridLayoutChild;
+            var vtranslate_bin = layout_manager.get_layout_child (vtranslate_bin) as Gtk.GridLayoutChild;
+
+            if (compact) {
+                rotate_child.column = 0;
+                rotate_child.row = 1;
+
+                vtranslate_bin.column = 1;
+                vtranslate_bin.row = 1;
+            } else {
+                rotate_child.column = 2;
+                rotate_child.row = 0;
+
+                vtranslate_bin.column = 3;
+                vtranslate_bin.row = 0;
+            }
         }
     }
 
@@ -46,6 +74,12 @@ public class Elastic.TransformsView : Adw.Bin {
 
     static construct {
         set_css_name ("transforms-view");
+    }
+
+    protected override void dispose () {
+        dispose_template (typeof (TransformsView));
+
+        base.dispose ();
     }
 
     public void run_animation () {

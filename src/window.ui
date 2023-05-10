@@ -6,6 +6,7 @@
     <property name="title" translatable="yes">Elastic</property>
     <property name="default-width">800</property>
     <property name="width-request">360</property>
+    <property name="height-request">200</property>
     <property name="content">
       <object class="AdwToastOverlay" id="toast_overlay">
         <property name="child">
@@ -97,7 +98,7 @@
                           </object>
                         </child>
                         <child>
-                          <object class="ElasticPropertiesView">
+                          <object class="ElasticPropertiesView" id="properties">
                             <property name="spring" bind-source="ElasticWindow" bind-property="spring"/>
                           </object>
                         </child>
@@ -116,6 +117,13 @@
         </property>
       </object>
     </property>
+    <child>
+      <object class="AdwBreakpoint">
+        <condition>max-width: 450pt</condition>
+        <setter object="basic_view" property="compact">True</setter>
+        <setter object="properties" property="compact">True</setter>
+      </object>
+    </child>
   </template>
   <menu id="primary_menu">
     <section>

@@ -54,10 +54,6 @@ transforms-view transform-bin {
   filter: drop-shadow(0 2px 2px alpha(black, .2));
 }
 
-transforms-view > flowbox > flowboxchild {
-  padding: 0;
-}
-
 transforms-view .htranslate,
 transforms-view .vtranslate,
 transforms-view .scale {
@@ -99,7 +95,7 @@ graph-view {
   border-bottom: 1px solid @card_border;
 }
 
-properties-view > flowbox > flowboxchild {
+properties-view > property-row {
   /* The shadow from both widgets overlaps each other */
   box-shadow: 0 0 0 1px alpha(@card_border, .5);
   border-radius: 0;

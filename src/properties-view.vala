@@ -1,7 +1,7 @@
 // This file is part of Elastic. License: GPL-3.0+.
 
 [GtkTemplate (ui = "/app/drey/Elastic/properties-view.ui")]
-public class Elastic.PropertiesView : Adw.Bin {
+public class Elastic.PropertiesView : Gtk.Widget {
     private const double MIN_DAMPING_RATIO = 0.01;
     private const double MAX_DAMPING_RATIO = 1.5;
     private const double DEFAULT_DAMPING_RATIO = 0.5;
@@ -27,6 +27,37 @@ public class Elastic.PropertiesView : Adw.Bin {
     }
 
     public bool use_damping { get; set; }
+
+    private bool _compact;
+    public bool compact {
+        get { return _compact; }
+        set {
+            if (compact == value)
+                return;
+
+            _compact = value;
+
+            var mass_child = layout_manager.get_layout_child (mass_row) as Gtk.GridLayoutChild;
+            var stiffness_child = layout_manager.get_layout_child (stiffness_row) as Gtk.GridLayoutChild;
+            var epsilon_child = layout_manager.get_layout_child (epsilon_row) as Gtk.GridLayoutChild;
+
+            if (compact) {
+                mass_child.column = 0;
+                epsilon_child.column = 0;
+
+                mass_child.row = 1;
+                stiffness_child.row = 2;
+                epsilon_child.row = 3;
+            } else {
+                mass_child.column = 1;
+                epsilon_child.column = 1;
+
+                mass_child.row = 0;
+                stiffness_child.row = 1;
+                epsilon_child.row = 1;
+            }
+        }
+    }
 
     [GtkChild]
     private unowned PropertyRow damping_row;
@@ -76,6 +107,12 @@ public class Elastic.PropertiesView : Adw.Bin {
 
     static construct {
         set_css_name ("properties-view");
+    }
+
+    protected override void dispose () {
+        dispose_template (typeof (PropertiesView));
+
+        base.dispose ();
     }
 
     private void sync_damping () {

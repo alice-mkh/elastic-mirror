@@ -98,8 +98,10 @@ public class Elastic.InlineStackSwitcher : Gtk.Widget {
             accessible_role = TAB,
             hexpand = true,
             vexpand = true,
-            focus_on_click = false
+            focus_on_click = false,
         };
+
+        button.can_shrink = true;
 
         button.add_css_class ("flat");
 

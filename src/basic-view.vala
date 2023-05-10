@@ -5,6 +5,31 @@ public class Elastic.BasicView : Adw.Bin {
     public SpringParams spring { get; set; }
     public bool showing_graph { get; set; }
 
+    private bool _compact;
+    public bool compact {
+        get { return _compact; }
+        set {
+            if (compact == value)
+                return;
+
+            _compact = value;
+
+            if (compact) {
+                bottom_box.orientation = VERTICAL;
+                bottom_box.margin_end = 0;
+                bottom_separator.visible = true;
+                button_box.margin_top = 12;
+                button_box.margin_bottom = 12;
+            } else {
+                bottom_box.orientation = HORIZONTAL;
+                bottom_box.margin_end = 18;
+                bottom_separator.visible = false;
+                button_box.margin_top = 0;
+                button_box.margin_bottom = 0;
+            }
+        }
+    }
+
     [GtkChild]
     private unowned Gtk.Stack stack;
     [GtkChild]
@@ -12,9 +37,13 @@ public class Elastic.BasicView : Adw.Bin {
     [GtkChild]
     private unowned GraphView graph_view;
     [GtkChild]
-    private unowned PropertyRow wide_velocity_row;
+    private unowned Gtk.Box bottom_box;
     [GtkChild]
-    private unowned PropertyRow narrow_velocity_row;
+    private unowned Gtk.Separator bottom_separator;
+    [GtkChild]
+    private unowned Gtk.Box button_box;
+    [GtkChild]
+    private unowned PropertyRow velocity_row;
 
     private BindingGroup spring_bindings;
 
@@ -36,11 +65,7 @@ public class Elastic.BasicView : Adw.Bin {
         spring_bindings = new BindingGroup ();
 
         spring_bindings.bind (
-            "velocity", wide_velocity_row,
-            "value", SYNC_CREATE | BIDIRECTIONAL
-        );
-        spring_bindings.bind (
-            "velocity", narrow_velocity_row,
+            "velocity", velocity_row,
             "value", SYNC_CREATE | BIDIRECTIONAL
         );
 

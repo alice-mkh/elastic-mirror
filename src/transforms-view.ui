@@ -2,78 +2,82 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="ElasticTransformsView" parent="AdwBin">
-    <property name="child">
-      <object class="GtkFlowBox">
-        <property name="homogeneous">True</property>
-        <property name="min-children-per-line">1</property>
-        <property name="max-children-per-line">2</property>
-        <property name="selection-mode">none</property>
-        <property name="can-focus">False</property>
-        <child>
-          <object class="GtkBox">
-            <property name="homogeneous">True</property>
-            <child>
-              <object class="ElasticTransformBin" id="scale_bin">
-                <property name="child">
-                  <object class="AdwBin">
-                    <property name="halign">center</property>
-                    <property name="valign">center</property>
-                    <style>
-                      <class name="scale"/>
-                    </style>
-                  </object>
-                </property>
-              </object>
-            </child>
-            <child>
-              <object class="ElasticTransformBin" id="htranslate_bin">
-                <property name="child">
-                  <object class="AdwBin">
-                    <property name="halign">center</property>
-                    <property name="valign">center</property>
-                    <style>
-                      <class name="htranslate"/>
-                    </style>
-                  </object>
-                </property>
-              </object>
-            </child>
-          </object>
-        </child>
-        <child>
-          <object class="GtkBox">
-            <property name="homogeneous">True</property>
-            <child>
-              <object class="ElasticTransformBin" id="rotate_bin">
-                <property name="child">
-                  <object class="AdwBin">
-                    <property name="halign">center</property>
-                    <property name="valign">center</property>
-                    <style>
-                      <class name="rotate"/>
-                    </style>
-                  </object>
-                </property>
-              </object>
-            </child>
-            <child>
-              <object class="ElasticTransformBin" id="vtranslate_bin">
-                <property name="child">
-                  <object class="AdwBin">
-                    <property name="halign">center</property>
-                    <property name="valign">center</property>
-                    <style>
-                      <class name="vtranslate"/>
-                    </style>
-                  </object>
-                </property>
-              </object>
-            </child>
-          </object>
-        </child>
+  <template class="ElasticTransformsView" parent="GtkWidget">
+    <property name="can-focus">False</property>
+    <property name="layout-manager">
+      <object class="GtkGridLayout">
+        <property name="column-homogeneous">True</property>
+        <property name="row-homogeneous">True</property>
       </object>
     </property>
+    <child>
+      <object class="ElasticTransformBin" id="scale_bin">
+        <layout>
+          <property name="column">0</property>
+          <property name="row">0</property>
+        </layout>
+        <property name="child">
+          <object class="AdwBin">
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            <style>
+              <class name="scale"/>
+            </style>
+          </object>
+        </property>
+      </object>
+    </child>
+    <child>
+      <object class="ElasticTransformBin" id="htranslate_bin">
+        <layout>
+          <property name="column">1</property>
+          <property name="row">0</property>
+        </layout>
+        <property name="child">
+          <object class="AdwBin">
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            <style>
+              <class name="htranslate"/>
+            </style>
+          </object>
+        </property>
+      </object>
+    </child>
+    <child>
+      <object class="ElasticTransformBin" id="rotate_bin">
+        <layout>
+          <property name="column">2</property>
+          <property name="row">0</property>
+        </layout>
+        <property name="child">
+          <object class="AdwBin">
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            <style>
+              <class name="rotate"/>
+            </style>
+          </object>
+        </property>
+      </object>
+    </child>
+    <child>
+      <object class="ElasticTransformBin" id="vtranslate_bin">
+        <layout>
+          <property name="column">3</property>
+          <property name="row">0</property>
+        </layout>
+        <property name="child">
+          <object class="AdwBin">
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            <style>
+              <class name="vtranslate"/>
+            </style>
+          </object>
+        </property>
+      </object>
+    </child>
   </template>
 </interface>
 
