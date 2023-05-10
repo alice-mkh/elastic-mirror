@@ -7,6 +7,9 @@ public class Elastic.GraphView : Adw.Bin {
     private const double END_VALUE = 1;
     private const int N_POINTS = 1000;
 
+    private const string YELLOW_1 = "#f9f06b";
+    private const string YELLOW_5 = "#e5a50a";
+
     private SpringParams _spring;
     public SpringParams spring {
         get { return _spring; }
@@ -169,30 +172,27 @@ public class Elastic.GraphView : Adw.Bin {
     private void set_color_from_fg (
         Gtk.Widget widget,
         Cairo.Context cr,
-        double alpha_multiplier
+        float alpha_multiplier
     ) {
         Gdk.RGBA rgba = darea.get_color ();
 
-        cr.set_source_rgba (
-            rgba.red, rgba.green, rgba.blue,
-            rgba.alpha * alpha_multiplier
-        );
+        rgba.alpha *= alpha_multiplier;
+
+        Gdk.cairo_set_source_rgba (cr, rgba);
     }
 
-    private void set_color_from_css (
+    private void set_color_from_string (
         Gtk.Widget widget,
         Cairo.Context cr,
-        string name,
-        double alpha_multiplier
+        string color,
+        float alpha_multiplier
     ) {
         Gdk.RGBA rgba = { 0, 0, 0, 1 };
 
-        darea.get_style_context ().lookup_color (name, out rgba);
+        rgba.parse (color);
+        rgba.alpha *= alpha_multiplier;
 
-        cr.set_source_rgba (
-            rgba.red, rgba.green, rgba.blue,
-            rgba.alpha * alpha_multiplier
-        );
+        Gdk.cairo_set_source_rgba (cr, rgba);
     }
 
     private inline double inverse_lerp (double a, double b, double t) {
@@ -242,7 +242,7 @@ public class Elastic.GraphView : Adw.Bin {
             return;
 
         cr.set_line_width (1);
-        set_color_from_fg (darea, cr, hc ? 0.5 : 0.15);
+        set_color_from_fg (darea, cr, hc ? 0.5f : 0.15f);
 
         cr.save ();
         cr.translate (0, 0.5);
@@ -256,7 +256,7 @@ public class Elastic.GraphView : Adw.Bin {
         cr.stroke ();
         cr.restore ();
 
-        set_color_from_fg (darea, cr, hc ? 0.65 : 0.25);
+        set_color_from_fg (darea, cr, hc ? 0.65f : 0.25f);
 
         for (int i = last_index; i < points.length; i++) {
             double x = transform_x (width, points[i].time);
@@ -295,9 +295,9 @@ public class Elastic.GraphView : Adw.Bin {
         var path = cr.copy_path ();
 
         if (dark)
-            set_color_from_css (darea, cr, "yellow_5", 0.25);
+            set_color_from_string (darea, cr, YELLOW_5, 0.25f);
         else
-            set_color_from_css (darea, cr, "yellow_1", 0.5);
+            set_color_from_string (darea, cr, YELLOW_1, 0.5f);
 
         cr.line_to (last_x, height);
         cr.line_to (transform_x (width, points[0].time), height);
@@ -308,7 +308,7 @@ public class Elastic.GraphView : Adw.Bin {
         cr.append_path (path);
 
         cr.set_line_width (2);
-        set_color_from_css (darea, cr, dark ? "yellow_1" : "yellow_5", 1);
+        set_color_from_string (darea, cr, dark ? YELLOW_1 : YELLOW_5, 1);
         cr.stroke ();
     }
 
