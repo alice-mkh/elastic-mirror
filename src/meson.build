@@ -17,8 +17,8 @@ elastic_sources = [
 
 elastic_deps = [
   config_dep,
-  dependency('gtk4'),
-  dependency('libadwaita-1', version: '>= 1.3.beta'),
+  dependency('gtk4', version: '>= 4.11.2'),
+  dependency('libadwaita-1', version: '>= 1.4.alpha'),
   dependency('gtksourceview-5'),
   dependency('template-glib-1.0'),
   cc.find_library('m', required : false)
