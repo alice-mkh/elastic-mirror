@@ -35,19 +35,19 @@ public class Elastic.Application : Adw.Application {
     }
 
     private void on_about_action () {
-        string[] developers = { "Alexander Mikhaylenko" };
+        string[] developers = { "Alice Mikhaylenko" };
         string[] designers = { "Tobias Bernard" };
 
         var about = new Adw.AboutWindow () {
             transient_for = this.active_window,
             application_name = _("Elastic"),
             application_icon = "app.drey.Elastic",
-            developer_name = _("Alexander Mikhaylenko"),
+            developer_name = _("Alice Mikhaylenko"),
             version = Config.VERSION,
             developers = developers,
             designers = designers,
             translator_credits = _("translator-credits"),
-            copyright = "© 2021, 2023 Alexander Mikhaylenko",
+            copyright = "© 2021, 2023 Alice Mikhaylenko",
             license_type = GPL_3_0,
             website = "https://gitlab.gnome.org/World/elastic",
             issue_url = "https://gitlab.gnome.org/World/elastic/-/issues/new",
