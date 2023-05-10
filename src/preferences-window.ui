@@ -16,7 +16,7 @@ If you need to import values from another framework that uses damping, you can s
               <object class="AdwSwitchRow">
                 <property name="title" translatable="yes">Use Damping</property>
                 <property name="subtitle" translatable="yes">Prefer damping instead of damping ratio</property>
-                <property name="action-name">preferences.use-damping</property>
+                <property name="active" bind-source="ElasticPreferencesWindow" bind-property="use_damping" bind-flags="bidirectional"/>
               </object>
             </child>
           </object>

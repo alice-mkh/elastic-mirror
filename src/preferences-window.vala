@@ -13,8 +13,4 @@ public class Elastic.PreferencesWindow : Adw.PreferencesWindow {
 
         settings.bind ("use-damping", this, "use-damping", DEFAULT);
     }
-
-    static construct {
-        install_property_action ("preferences.use-damping", "use-damping");
-    }
 }
