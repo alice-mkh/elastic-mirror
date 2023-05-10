@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-04-12 19:20+0000\n"
-"PO-Revision-Date: 2023-04-22 09:51+0200\n"
+"POT-Creation-Date: 2023-05-10 08:57+0000\n"
+"PO-Revision-Date: 2023-05-10 11:17+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0) ;\n"
 "X-Poedit-SourceCharset: utf-8\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.3\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
 #: src/application.vala:43 src/window.ui:6
@@ -53,8 +53,8 @@ msgid "Last selected language."
 msgstr "Zadnji izbrani jezik."
 
 #: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Aleksander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 #, fuzzy
@@ -200,17 +200,17 @@ msgstr "Zaženi animacijo"
 msgid "_Copy Snippet"
 msgstr "_Kopiraj delček"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Najm.: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Najv.: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Trajanje: %.0lf ms"
@@ -219,7 +219,7 @@ msgstr "Trajanje: %.0lf ms"
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
@@ -310,7 +310,7 @@ msgstr "Informacije o Epsilonu"
 #: src/properties-view.ui:101
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Določa, kdaj ustaviti simulacijo. Ta vrednost mora biti dovolj velika, da "
