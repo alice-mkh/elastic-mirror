@@ -9,16 +9,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: app.drey.Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-04-12 19:20+0000\n"
-"PO-Revision-Date: 2023-04-07 01:09+0300\n"
+"POT-Creation-Date: 2023-05-10 08:57+0000\n"
+"PO-Revision-Date: 2023-05-12 11:33+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
-"Language-Team: Turkish <gnome-turk@gnome.org>\n"
+"Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.2.2\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
 #: src/application.vala:43 src/window.ui:6
@@ -51,8 +51,8 @@ msgid "Last selected language."
 msgstr "Son seçilen dil."
 
 #: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Alexander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 msgid ""
@@ -199,17 +199,17 @@ msgstr "Canlandırmayı Çalıştır"
 msgid "_Copy Snippet"
 msgstr "Parçayı _Kopyala"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Asgari: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Azami: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Süre: %.0lf ms"
@@ -218,14 +218,14 @@ msgstr "Süre: %.0lf ms"
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
 "Sönümleme, yayın ne denli salınacağını belirler. Sönümleme oranı, kütle ve "
-"sertliğe bağlı olmaksızın aynı davranacak biçimde ayarlanabilen daha "
-"uygun bir parametredir ve çoğu zaman daha kolay çalışmak için yeğlenir.\n"
+"sertliğe bağlı olmaksızın aynı davranacak biçimde ayarlanabilen daha uygun "
+"bir parametredir ve çoğu zaman daha kolay çalışmak için yeğlenir.\n"
 "\n"
 "Sönümleme kullanan başka bir çerçeveden (framework) değerleri içe aktarmanız "
 "gerekiyorsa, sönümlemeye geçiş yapabilirsiniz."
@@ -311,7 +311,7 @@ msgstr "Epsilon ile ilgili bilgi"
 #: src/properties-view.ui:101
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Simülasyonun ne zaman durdurulacağını belirler. Bu değer, canlandırmanın çok "
