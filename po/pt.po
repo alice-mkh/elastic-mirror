@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-03 07:29+0000\n"
-"PO-Revision-Date: 2023-04-05 10:16+0100\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-05-10 08:57+0000\n"
+"PO-Revision-Date: 2023-06-06 12:13+0100\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <pt@li.org>\n"
 "Language: pt\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.3.1\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
 #: src/application.vala:43 src/window.ui:6
@@ -49,8 +49,9 @@ msgid "Last selected language."
 msgstr "Última linguagem selecionada."
 
 #: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Alexander Mikhaylenko"
+#| msgid "Alexander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 msgid ""
@@ -171,7 +172,7 @@ msgstr "Velocidade inicial"
 
 #: src/basic-view.ui:39 src/basic-view.ui:84
 msgid "Information about Initial Velocity"
-msgstr "Informação sobre velocidade inicial"
+msgstr "Informação sobre Velocidade inicial"
 
 #: src/basic-view.ui:40 src/basic-view.ui:85
 msgid ""
@@ -195,17 +196,17 @@ msgstr "Executar animação"
 msgid "_Copy Snippet"
 msgstr "_Copiar fragmento"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Mín: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Máx: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Duração: %.0lf ms"
@@ -214,7 +215,7 @@ msgstr "Duração: %.0lf ms"
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
@@ -237,7 +238,7 @@ msgstr "Amortecimento"
 
 #: src/properties-view.ui:25
 msgid "Information about Damping"
-msgstr "Informação sobre o amortecimento"
+msgstr "Informação sobre o Amortecimento"
 
 #: src/properties-view.ui:26
 msgid ""
@@ -255,7 +256,7 @@ msgstr "Taxa de amortecimento"
 
 #: src/properties-view.ui:44
 msgid "Information about Damping Ratio"
-msgstr "Informação sobre a taxa de amortecimento"
+msgstr "Informação sobre a Taxa de amortecimento"
 
 #: src/properties-view.ui:45
 msgid ""
@@ -273,7 +274,7 @@ msgstr "Massa"
 
 #: src/properties-view.ui:64
 msgid "Information about Mass"
-msgstr "Informação sobre a massa"
+msgstr "Informação sobre a Massa"
 
 #: src/properties-view.ui:65
 msgid ""
@@ -289,7 +290,7 @@ msgstr "Rigidez"
 
 #: src/properties-view.ui:82
 msgid "Information about Stiffness"
-msgstr "Informações sobre a rigidez"
+msgstr "Informações sobre a Rigidez"
 
 #: src/properties-view.ui:83
 msgid ""
@@ -305,12 +306,12 @@ msgstr "Épsilon"
 
 #: src/properties-view.ui:100
 msgid "Information about Epsilon"
-msgstr "Informação sobre o épsilon"
+msgstr "Informação sobre o Épsilon"
 
 #: src/properties-view.ui:101
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Determina quando parar a simulação. Este valor deve ser suficientemente "
