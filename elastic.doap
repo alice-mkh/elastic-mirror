@@ -19,12 +19,12 @@
   <maintainer>
     <foaf:Person>
       <foaf:name>Alice Mikhaylenko</foaf:name>
-      <foaf:mbox rdf:resource="mailto:alexm@gnome.org" />
-      <gnome:userid>alexm</gnome:userid>
+      <foaf:mbox rdf:resource="mailto:alicem@gnome.org" />
+      <gnome:userid>alicem</gnome:userid>
       <foaf:account>
         <foaf:OnlineAccount>
           <foaf:accountServiceHomepage rdf:resource="https://gitlab.gnome.org"/>
-          <foaf:accountName>exalm</foaf:accountName>
+          <foaf:accountName>alicem</foaf:accountName>
         </foaf:OnlineAccount>
       </foaf:account>
     </foaf:Person>
