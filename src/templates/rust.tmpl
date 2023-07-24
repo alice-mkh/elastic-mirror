@@ -4,7 +4,7 @@ let params = adw::SpringParams::new_full({{damping}}, {{mass}}, {{stiffness}});
 {{else}}
 let params = adw::SpringParams::new({{damping_ratio}}, {{mass}}, {{stiffness}});
 {{endif}}
-let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, &params, &target);
+let animation = adw::SpringAnimation::new(&widget, 0.0, 1.0, params, target);
 
 {{if has_epsilon}}
 animation.set_epsilon({{epsilon}});
