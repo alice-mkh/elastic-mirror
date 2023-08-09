@@ -19,7 +19,7 @@
                       <object class="AdwButtonContent">
                         <property name="icon-name">document-revert-symbolic</property>
                         <property name="label" translatable="yes">_Reset</property>
-                        <property name="tooltip-text">Reset to Defaults</property>
+                        <property name="tooltip-text" translatable="yes">Reset to Defaults</property>
                         <property name="use-underline">True</property>
                       </object>
                     </property>
