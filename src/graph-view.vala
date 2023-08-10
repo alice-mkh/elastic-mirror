@@ -200,7 +200,7 @@ public class Elastic.GraphView : Adw.Bin {
     }
 
     private inline double transform_y (double height, double y) {
-        double bottom_padding = label_box.get_allocated_height ();
+        double bottom_padding = label_box.get_height ();
 
         height -= bottom_padding;
 
