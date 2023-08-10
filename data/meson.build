@@ -20,7 +20,7 @@ appstream_file = i18n.merge_file(
   install_dir: datadir / 'metainfo'
 )
 
-appstreamcli = find_program('appstream-util', required: false)
+appstreamcli = find_program('appstreamcli', required: false)
 if appstreamcli.found()
   test('Validate appstream file', appstreamcli,
     args: ['validate', '--no-net', '--explain', appstream_file]
