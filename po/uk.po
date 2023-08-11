@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-05-10 08:57+0000\n"
-"PO-Revision-Date: 2023-05-10 22:23+0300\n"
+"POT-Creation-Date: 2023-08-09 22:40+0000\n"
+"PO-Revision-Date: 2023-08-11 21:39+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Lokalize 20.12.0\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Еластік"
 
@@ -52,8 +52,7 @@ msgstr "Остання мова"
 msgid "Last selected language."
 msgstr "Остання вибрана мова."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-#| msgid "Alexander Mikhaylenko"
+#: data/app.drey.Elastic.metainfo.xml.in:7
 msgid "Alice Mikhaylenko"
 msgstr "Еліс Михайленко"
 
@@ -169,19 +168,19 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Повернути типові значення"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr "Юрій Чорноіван <yurchor@ukr.net>, 2023"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Ініціалізувати"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Відомості щодо початкової швидкості"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -191,11 +190,11 @@ msgstr ""
 "тривалість. Корисно для завершення жестів анімацією або збільшення коливань "
 "у якомусь напрямку."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Увімкнути або вимкнути графік"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Запустити анімацію"
 
@@ -219,13 +218,6 @@ msgid "Duration: %.0lf ms"
 msgstr "Тривалість: %.0lf мс"
 
 #: src/preferences-window.ui:12
-#| msgid ""
-#| "Damping determines how much the spring oscillates. Damping ratio is a "
-#| "more convenient parameter adjusted to behave the same way regardless of "
-#| "mass and stiffness, and most of the time it's easier to work with.\n"
-#| "\n"
-#| "If you need to import values from another framework that uses damping, "
-#| "you can switch to damping instead."
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -245,15 +237,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Пріоритет в'язкості над коефіцієнтом в'язкості"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "В’язкість"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Відомості щодо в'язкості"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -263,15 +255,15 @@ msgstr ""
 "спокійнішої поведінки пружини без коливань. Зменшіть значення, щоб створити "
 "коливання. Збільште його, щоб уповільнити пружину."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Коефіцієнт в'язкості"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Відомості щодо коефіцієнта в'язкості"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -281,49 +273,45 @@ msgstr ""
 "поведінки пружини без коливань. Зменшіть значення, щоб створити коливання. "
 "Збільште його, щоб уповільнити пружину."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Маса"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Відомості щодо маси"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
 "Маса з'єднаного об'єкта. Чим вищою є маса, тим довше зупинятиметься пружина."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Жорсткість"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Відомості щодо жорсткості"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
 "Жорсткість пружини. Чим вищою є жорсткість, тим швидше стискається пружина."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Епсилон"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Відомості щодо епсилон"
 
-#: src/properties-view.ui:101
-#| msgid ""
-#| "Determines when to stop the simulation. This value should be large enough "
-#| "that the animation doesn't last too long, but small enough that there’s "
-#| "no visible jump at the end."
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -333,31 +321,37 @@ msgstr ""
 "великим, щоб імітація не тривала надто довго, але достатньо малим, щоб не "
 "було видимого стрибка наприкінці."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "С_кинути"
 
-#: src/window.ui:28
+#: src/window.ui:22
+#| msgctxt "shortcut window"
+#| msgid "Reset to Defaults"
+msgid "Reset to Defaults"
+msgstr "Повернути типові значення"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Головне меню"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Базовий"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Інтерактивний"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Налаштування"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "_Клавіатурні скорочення"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "_Про «Elastic»"
 
