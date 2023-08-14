@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-05-10 08:57+0000\n"
-"PO-Revision-Date: 2023-06-06 12:13+0100\n"
+"POT-Creation-Date: 2023-08-09 22:40+0000\n"
+"PO-Revision-Date: 2023-08-14 15:56+0100\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <pt@li.org>\n"
 "Language: pt\n"
@@ -16,10 +16,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.1\n"
+"X-Generator: Poedit 3.3.2\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Elástico"
 
@@ -48,8 +48,7 @@ msgstr "Última linguagem"
 msgid "Last selected language."
 msgstr "Última linguagem selecionada."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-#| msgid "Alexander Mikhaylenko"
+#: data/app.drey.Elastic.metainfo.xml.in:7
 msgid "Alice Mikhaylenko"
 msgstr "Alice Mikhaylenko"
 
@@ -162,19 +161,19 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Repor predefinições"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr "Hugo Carvalho <hugokarvalho@hotmail.com>"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Velocidade inicial"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Informação sobre Velocidade inicial"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -184,11 +183,11 @@ msgstr ""
 "duração. Isto é útil quando se termina os gestos com uma animação, ou para a "
 "fazer saltar mais em qualquer direção."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Alternar gráfico"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Executar animação"
 
@@ -232,15 +231,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Preferir o amortecimento em vez da taxa de amortecimento"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "Amortecimento"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Informação sobre o Amortecimento"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -250,15 +249,15 @@ msgstr ""
 "mais rapidamente possível sem oscilação, valores mais baixos para criar "
 "oscilação, valores mais altos para abrandar a mola."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Taxa de amortecimento"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Informação sobre a Taxa de amortecimento"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -268,15 +267,15 @@ msgstr ""
 "rapidamente possível sem oscilação, valores mais baixos para criar "
 "oscilação, valores mais altos para abrandar a mola."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Informação sobre a Massa"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -284,15 +283,15 @@ msgstr ""
 "A massa do objeto anexo. Quanto maior for a massa, mais tempo a mola demora "
 "a parar."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Rigidez"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Informações sobre a Rigidez"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -300,15 +299,15 @@ msgstr ""
 "A rigidez da mola. Quanto maior for a rigidez, mais rápida é a contração da "
 "mola."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Épsilon"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Informação sobre o Épsilon"
 
-#: src/properties-view.ui:101
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -318,31 +317,35 @@ msgstr ""
 "grande para que a animação não dure demasiado tempo, mas suficientemente "
 "pequeno para que não haja saltos visíveis no final."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "_Repor"
 
-#: src/window.ui:28
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Repor predefinições"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Básico"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Interativo"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Preferências"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "_Teclas de atalho"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "_Acerca do Elástico"
 
