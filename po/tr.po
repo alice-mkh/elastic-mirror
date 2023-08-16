@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: app.drey.Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-05-10 08:57+0000\n"
-"PO-Revision-Date: 2023-05-12 11:33+0300\n"
+"POT-Creation-Date: 2023-08-09 22:40+0000\n"
+"PO-Revision-Date: 2023-08-13 06:09+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Poedit 3.2.2\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -50,7 +50,7 @@ msgstr "Son Dil"
 msgid "Last selected language."
 msgstr "Son seçilen dil."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
+#: data/app.drey.Elastic.metainfo.xml.in:7
 msgid "Alice Mikhaylenko"
 msgstr "Alice Mikhaylenko"
 
@@ -163,21 +163,21 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Öntanımlı Değerlere Sıfırla"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr ""
 "Sabri Ünal <libreajans@gmail.com>\n"
 "Emin Tufan Çetin <etcetin@gmail.com>"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Başlangıç Hızı"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Başlangıç Hızı ile ilgili bilgi"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -187,11 +187,11 @@ msgstr ""
 "etkiler. Bu, canlandırmayla hareketleri bitirirken ya da hareketin her iki "
 "yönde de daha çok sekmesini sağlamak için kullanışlıdır."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Grafiği Aç/Kapat"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Canlandırmayı Çalıştır"
 
@@ -234,15 +234,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Sönümleme oranı yerine sönümleme yeğle"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "Sönümleme"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Sönümleme ile ilgili bilgi"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -252,15 +252,15 @@ msgstr ""
 "belirtilen değere ayarlayın, salınım oluşturmak için daha düşük değerler, "
 "yayı yavaşlatmak için daha yüksek değerler kullanın."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Sönümleme Oranı"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Sönümleme Oranı ile ilgili bilgi"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -270,15 +270,15 @@ msgstr ""
 "olarak ayarlayın, salınım oluşturmak için daha düşük değerler, yayı "
 "yavaşlatmak için daha yüksek değerler kullanın."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Kütle"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Kütle ile ilgili bilgi"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -286,29 +286,29 @@ msgstr ""
 "Ekli nesnenin kütlesi. Kütle ne denli yüksekse, yayın durması o denli uzun "
 "sürer."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Sertlik"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Sertlik ile ilgili bilgi"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "Yayın sertliği. Sertlik ne denli yüksekse, yay o denli hızlı kasılır."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Epsilon ile ilgili bilgi"
 
-#: src/properties-view.ui:101
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -318,31 +318,35 @@ msgstr ""
 "uzun sürmemesi için yeterince büyük olmalı, ancak sonunda herhangi bir "
 "görünür atlama olmamalıdır."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "_Sıfırla"
 
-#: src/window.ui:28
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Öntanımlı Değerlere Sıfırla"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Ana Menü"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Temel"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Etkileşimli"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Tercihler"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "_Klavye Kısayolları"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "Elastic _Hakkında"
 
