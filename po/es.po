@@ -1,0 +1,334 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Daniel Mustieles <daniel.mustieles@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-08-18 14:26+0000\n"
+"PO-Revision-Date: 2023-08-22 14:11+0200\n"
+"Last-Translator: Daniel Mustieles <daniel.mustieles@gmail.com>\n"
+"Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"X-Generator: Gtranslator 45.alpha0\n"
+"X-DL-Lang: es\n"
+"X-DL-Module: \n"
+"X-DL-Branch: \n"
+"X-DL-Domain: es\n"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: src/window.ui:6
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+msgid "Design spring animations"
+msgstr "Diseñar animaciones spring"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:14
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr ""
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+msgid "Use Damping"
+msgstr "Usar Damping"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr ""
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr ""
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:7
+msgid "Alice Mikhaylenko"
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:13
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:17
+msgid "Features:"
+msgstr "Funciones:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Preview translation, rotation and scaling transformations."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:20
+msgid "See the animation curve and duration on a graph."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:29
+msgid "Initial screen"
+msgstr "Pantalla inicial"
+
+#: data/app.drey.Elastic.metainfo.xml.in:33
+msgid "Animation graph"
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:37
+msgid "Interactive preview"
+msgstr ""
+
+#: data/app.drey.Elastic.metainfo.xml.in:41
+msgid "Code export"
+msgstr ""
+
+#: src/gtk/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "General"
+
+#: src/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Abrir menú"
+
+#: src/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Mostrar las preferencias"
+
+#: src/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Mostrar atajos"
+
+#: src/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Close Current Window"
+msgstr "Cerrar la ventana actual"
+
+#: src/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Quit App"
+msgstr "Salir de la aplicación"
+
+#: src/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Editor"
+msgstr "Editor"
+
+#: src/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Basic View"
+msgstr "Vista básica"
+
+#: src/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Interactive View"
+msgstr "Vista interactiva"
+
+#: src/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Run Animation"
+msgstr "Ejecutar animación"
+
+#: src/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Toggle Graph"
+msgstr ""
+
+#: src/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Copy Snippet"
+msgstr "Copiar fragmento"
+
+#: src/gtk/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Reset to Defaults"
+msgstr "Restablecer los valores predeterminados"
+
+#: src/application.vala:46
+msgid "translator-credits"
+msgstr "Daniel Mustieles <daniel.mustieles@gmail.com> 2023"
+
+#: src/basic-view.ui:32
+msgid "Initial Velocity"
+msgstr "Velocidad inicial"
+
+#: src/basic-view.ui:33
+msgid "Information about Initial Velocity"
+msgstr "Información sobre la velocidad inicial"
+
+#: src/basic-view.ui:34
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+
+#: src/basic-view.ui:60
+msgid "Toggle Graph"
+msgstr ""
+
+#: src/basic-view.ui:72
+msgid "Run Animation"
+msgstr "Ejecutar animación"
+
+#: src/export-view.ui:200
+msgid "_Copy Snippet"
+msgstr "_Copiar fragmento"
+
+#: src/graph-view.vala:97
+#, c-format
+msgid "Min: %.2lf"
+msgstr "Min: %.2lf"
+
+#: src/graph-view.vala:102
+#, c-format
+msgid "Max: %.2lf"
+msgstr "Máx: %.2lf"
+
+#: src/graph-view.vala:125
+#, c-format
+msgid "Duration: %.0lf ms"
+msgstr "Duración: %.0lf ms"
+
+#: src/preferences-window.ui:12
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+
+#: src/preferences-window.ui:18
+msgid "Prefer damping instead of damping ratio"
+msgstr ""
+
+#: src/properties-view.ui:21
+msgid "Damping"
+msgstr "Damping"
+
+#: src/properties-view.ui:22
+msgid "Information about Damping"
+msgstr ""
+
+#: src/properties-view.ui:23
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+
+#: src/properties-view.ui:39
+msgid "Damping Ratio"
+msgstr ""
+
+#: src/properties-view.ui:40
+msgid "Information about Damping Ratio"
+msgstr ""
+
+#: src/properties-view.ui:41
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+
+#: src/properties-view.ui:58
+msgid "Mass"
+msgstr ""
+
+#: src/properties-view.ui:59
+msgid "Information about Mass"
+msgstr ""
+
+#: src/properties-view.ui:60
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+
+#: src/properties-view.ui:75
+msgid "Stiffness"
+msgstr ""
+
+#: src/properties-view.ui:76
+msgid "Information about Stiffness"
+msgstr ""
+
+#: src/properties-view.ui:77
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr ""
+
+#: src/properties-view.ui:92
+msgid "Epsilon"
+msgstr "Epsilon"
+
+#: src/properties-view.ui:93
+msgid "Information about Epsilon"
+msgstr ""
+
+#: src/properties-view.ui:94
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+
+#: src/window.ui:21
+msgid "_Reset"
+msgstr "_Restablecer"
+
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Restablecer los valores predeterminados"
+
+#: src/window.ui:33
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: src/window.ui:78
+msgid "Basic"
+msgstr "Básico"
+
+#: src/window.ui:88
+msgid "Interactive"
+msgstr "Interactivo"
+
+#: src/window.ui:131
+msgid "_Preferences"
+msgstr "_Preferencias"
+
+#: src/window.ui:135
+msgid "_Keyboard Shortcuts"
+msgstr "_Atajos del teclado"
+
+#: src/window.ui:139
+msgid "_About Elastic"
+msgstr "Acerca _de Elastic"
+
+#: src/window.vala:71
+msgid "Copied to clipboard"
+msgstr "Copiado al portapapeles"
