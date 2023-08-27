@@ -6,20 +6,20 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-02 07:17+0000\n"
-"PO-Revision-Date: 2023-04-02 10:51+0200\n"
-"Last-Translator: Philip Goto <philip.goto@gmail.com>\n"
-"Language-Team: Dutch <https://matrix.to/#/#nl:gnome.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-08-16 17:48+0000\n"
+"PO-Revision-Date: 2023-08-27 17:13+0200\n"
+"Last-Translator: Nathan Follens <nfollens@gnome.org>\n"
+"Language-Team: GNOME-NL <https://matrix.to/#/#nl:gnome.org>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.3.2\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -50,9 +50,10 @@ msgstr "Laatste taal"
 msgid "Last selected language."
 msgstr "Meest recent geselecteerde taal."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Alexander Mikhaylenko"
+#: data/app.drey.Elastic.metainfo.xml.in:7
+#| msgid "Alexander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 msgid ""
@@ -165,21 +166,21 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Standaardinstellingen herstellen"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr ""
 "Philip Goto <philip.goto@gmail.com>\n"
 "Meer info over GNOME-NL https://nl.gnome.org"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Initiële snelheid"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Informatie over initiële snelheid"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -189,11 +190,11 @@ msgstr ""
 "te veranderen. Dit is nuttig bij het afmaken van gebaren met een animatie, "
 "of om het meer te laten stuiteren in beide richtingen."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Grafiek omschakelen"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Animatie starten"
 
@@ -201,17 +202,17 @@ msgstr "Animatie starten"
 msgid "_Copy Snippet"
 msgstr "Fragment _kopiëren"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Min: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Max: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Duur: %.0lf ms"
@@ -220,7 +221,7 @@ msgstr "Duur: %.0lf ms"
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
@@ -236,15 +237,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Voorkeur geven aan demping in plaats van dempingsverhouding"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "Demping"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Informatie over demping"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -254,15 +255,15 @@ msgstr ""
 "zo snel mogelijk tot stilstand te brengen zonder trilling. Gebruik lagere "
 "waarden om trilling te creëren, of hogere waarden om de veer af te remmen."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Dempingsverhouding"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Informatie over dempingsverhouding"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -272,15 +273,15 @@ msgstr ""
 "tot stilstand te brengen zonder trilling. Gebruik lagere waarden om trilling "
 "te creëren, of hogere waarden om de veer af te remmen."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Informatie over massa"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -288,15 +289,15 @@ msgstr ""
 "De massa van het gekoppelde voorwerp. Hoe hoger de massa, hoe langer het "
 "duurt voordat de veer stopt."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Stijfheid"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Informatie over stijfheid"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -304,49 +305,53 @@ msgstr ""
 "De stijfheid van de veer. Hoe hoger de stijfheid, hoe sneller de veer "
 "samentrekt."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Informatie over Epsilon"
 
-#: src/properties-view.ui:101
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Bepaalt wanneer de simulatie moet stoppen. Deze waarde moet groot genoeg "
 "zijn zodat de animatie niet te lang duurt, maar klein genoeg zodat er geen "
 "zichtbare sprong aan het einde is."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "_Resetten"
 
-#: src/window.ui:28
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Standaardinstellingen herstellen"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Basis"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Interactief"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Voorkeuren"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "Snel_toetsen"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "_Over Elastic"
 
