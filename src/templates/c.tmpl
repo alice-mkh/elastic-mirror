@@ -16,3 +16,6 @@ adw_spring_animation_set_epsilon (ADW_SPRING_ANIMATION (animation), {{epsilon}})
 {{if has_velocity}}
 adw_spring_animation_set_initial_velocity (ADW_SPRING_ANIMATION (animation), {{velocity}});
 {{endif}}
+{{if has_clamp}}
+adw_spring_animation_set_clamp (ADW_SPRING_ANIMATION (animation), {{CLAMP}});
+{{endif}}

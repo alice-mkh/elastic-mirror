@@ -106,10 +106,14 @@ public class Elastic.ExportView : Adw.Bin {
             scope.set_string ("stiffness", format_double (spring.stiffness, 1));
             scope.set_string ("epsilon", format_double (spring.epsilon, 5));
             scope.set_string ("velocity", format_double (spring.velocity, 1));
+            scope.set_string ("clamp", spring.clamp ? "true" : "false");
+            scope.set_string ("Clamp", spring.clamp ? "True" : "False");
+            scope.set_string ("CLAMP", spring.clamp ? "TRUE" : "FALSE");
 
             scope.set_boolean ("use_damping", use_damping);
             scope.set_boolean ("has_epsilon", spring.is_epsilon_modified ());
             scope.set_boolean ("has_velocity", spring.is_velocity_modified ());
+            scope.set_boolean ("has_clamp", spring.is_clamp_modified ());
 
             return template.expand_string (scope).chomp ();
         } catch (Error e) {

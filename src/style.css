@@ -96,10 +96,41 @@ graph-view {
 }
 
 properties-view > property-row {
-  /* The shadow from both widgets overlaps each other */
-  box-shadow: 0 0 0 1px alpha(@card_border, .5);
   border-radius: 0;
   padding: 0;
+  background-clip: padding-box;
+}
+
+properties-view > .boxed-list {
+  box-shadow: none;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  background-clip: padding-box;
+}
+
+properties-view > property-row:not(.bottom),
+properties-view > .boxed-list:not(.bottom) {
+  border-bottom: 1px solid @card_border;
+}
+
+properties-view > property-row:not(.end):dir(ltr),
+properties-view > .boxed-list:not(.end):dir(ltr) {
+  border-right: 1px solid @card_border;
+}
+
+properties-view > property-row:not(.end):dir(rtl),
+properties-view > .boxed-list:not(.end):dir(rtl) {
+  border-left: 1px solid @card_border;
+}
+
+properties-view > .boxed-list > row {
+  border-radius: 0;
+}
+
+properties-view > .boxed-list.bottom > row:last-child {
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 
 export-view textview.compact {

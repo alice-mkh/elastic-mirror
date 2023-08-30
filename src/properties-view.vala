@@ -40,6 +40,7 @@ public class Elastic.PropertiesView : Gtk.Widget {
             var mass_child = layout_manager.get_layout_child (mass_row) as Gtk.GridLayoutChild;
             var stiffness_child = layout_manager.get_layout_child (stiffness_row) as Gtk.GridLayoutChild;
             var epsilon_child = layout_manager.get_layout_child (epsilon_row) as Gtk.GridLayoutChild;
+            var clamp_child = layout_manager.get_layout_child (clamp_listbox) as Gtk.GridLayoutChild;
 
             if (compact) {
                 mass_child.column = 0;
@@ -48,6 +49,13 @@ public class Elastic.PropertiesView : Gtk.Widget {
                 mass_child.row = 1;
                 stiffness_child.row = 2;
                 epsilon_child.row = 3;
+                clamp_child.row = 4;
+
+                clamp_child.column_span = 1;
+
+                stiffness_row.add_css_class ("end");
+                damping_row.add_css_class ("end");
+                damping_ratio_row.add_css_class ("end");
             } else {
                 mass_child.column = 1;
                 epsilon_child.column = 1;
@@ -55,6 +63,13 @@ public class Elastic.PropertiesView : Gtk.Widget {
                 mass_child.row = 0;
                 stiffness_child.row = 1;
                 epsilon_child.row = 1;
+                clamp_child.row = 2;
+
+                clamp_child.column_span = 2;
+
+                stiffness_row.remove_css_class ("end");
+                damping_row.remove_css_class ("end");
+                damping_ratio_row.remove_css_class ("end");
             }
         }
     }
@@ -69,6 +84,10 @@ public class Elastic.PropertiesView : Gtk.Widget {
     private unowned PropertyRow stiffness_row;
     [GtkChild]
     private unowned PropertyRow epsilon_row;
+    [GtkChild]
+    private unowned Gtk.ListBox clamp_listbox;
+    [GtkChild]
+    private unowned Adw.SwitchRow clamp_row;
 
     private BindingGroup spring_bindings;
 
@@ -100,6 +119,10 @@ public class Elastic.PropertiesView : Gtk.Widget {
         spring_bindings.bind (
             "epsilon", epsilon_row,
             "value", SYNC_CREATE | BIDIRECTIONAL
+        );
+        spring_bindings.bind (
+            "clamp", clamp_row,
+            "active", SYNC_CREATE | BIDIRECTIONAL
         );
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);

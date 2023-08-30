@@ -6,6 +6,7 @@ public class Elastic.SpringParams : Object {
     private const double DEFAULT_STIFFNESS = 100;
     private const double DEFAULT_EPSILON = 0.001;
     private const double DEFAULT_VELOCITY = 0;
+    private const bool DEFAULT_CLAMP = false;
 
     private double _damping = DEFAULT_DAMPING;
     public double damping {
@@ -121,13 +122,32 @@ public class Elastic.SpringParams : Object {
         }
     }
 
+    private bool _clamp = DEFAULT_CLAMP;
+    public bool clamp {
+        get { return _clamp; }
+        set {
+            if (clamp == value)
+                return;
+
+            bool was_modified = is_modified;
+
+            _clamp = value;
+
+            if (was_modified != is_modified)
+                notify_property ("is-modified");
+
+            changed ();
+        }
+    }
+
     public bool is_modified {
         get {
             return damping != DEFAULT_DAMPING ||
                    mass != DEFAULT_MASS ||
                    stiffness != DEFAULT_STIFFNESS ||
                    epsilon != DEFAULT_EPSILON ||
-                   velocity != DEFAULT_VELOCITY;
+                   velocity != DEFAULT_VELOCITY ||
+                   clamp != DEFAULT_CLAMP;
         }
     }
 
@@ -145,6 +165,7 @@ public class Elastic.SpringParams : Object {
         damping = DEFAULT_DAMPING;
         epsilon = DEFAULT_EPSILON;
         velocity = DEFAULT_VELOCITY;
+        clamp = DEFAULT_CLAMP;
     }
 
     public double damping_ratio_for_damping (double damping) {
@@ -165,6 +186,7 @@ public class Elastic.SpringParams : Object {
         );
         animation.initial_velocity = velocity;
         animation.epsilon = epsilon;
+        animation.clamp = clamp;
     }
 
     public bool is_epsilon_modified () {
@@ -173,5 +195,9 @@ public class Elastic.SpringParams : Object {
 
     public bool is_velocity_modified () {
         return velocity != DEFAULT_VELOCITY;
+    }
+
+    public bool is_clamp_modified () {
+        return clamp != DEFAULT_CLAMP;
     }
 }

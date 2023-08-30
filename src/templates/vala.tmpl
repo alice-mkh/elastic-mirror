@@ -4,15 +4,24 @@ var params = new Adw.SpringParams.full ({{damping}}, {{mass}}, {{stiffness}});
 {{else}}
 var params = new Adw.SpringParams ({{damping_ratio}}, {{mass}}, {{stiffness}});
 {{endif}}
-{{if has_epsilon || has_velocity}}
+{{if has_epsilon || has_velocity || has_clamp}}
 var animation = new Adw.SpringAnimation (widget, 0.0, 1.0, params, target) {
-{{if has_epsilon && has_velocity}}
+{{if has_epsilon}}
+{{if has_velocity || has_clamp}}
     epsilon = {{epsilon}},
-    initial_velocity = {{velocity}}
-{{else if has_epsilon}}
+{{else}}
     epsilon = {{epsilon}}
+{{endif}}
+{{endif}}
+{{if has_velocity}}
+{{if has_clamp}}
+    initial_velocity = {{velocity}},
 {{else}}
     initial_velocity = {{velocity}}
+{{endif}}
+{{endif}}
+{{if has_clamp}}
+    clamp = {{clamp}}
 {{endif}}
 };
 {{else}}

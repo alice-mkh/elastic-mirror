@@ -6,12 +6,8 @@
     <property name="layout-manager">
       <object class="GtkGridLayout">
         <property name="column-homogeneous">True</property>
-        <property name="row-homogeneous">True</property>
-        <property name="column-spacing">1</property>
-        <property name="row-spacing">1</property>
       </object>
     </property>
-    <property name="overflow">hidden</property>
     <style>
       <class name="card"/>
     </style>
@@ -64,6 +60,9 @@
         <property name="upper">10</property>
         <property name="step-increment">0.1</property>
         <property name="page-increment">0.5</property>
+        <style>
+          <class name="end"/>
+        </style>
         <layout>
           <property name="column">1</property>
           <property name="row">0</property>
@@ -98,9 +97,33 @@
         <property name="upper">0.01</property>
         <property name="step-increment">0.0001</property>
         <property name="page-increment">0.01</property>
+        <style>
+          <class name="end"/>
+        </style>
         <layout>
           <property name="column">1</property>
           <property name="row">1</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="GtkListBox" id="clamp_listbox">
+        <property name="selection-mode">none</property>
+        <style>
+          <class name="boxed-list"/>
+          <class name="bottom"/>
+          <class name="end"/>
+        </style>
+        <child>
+          <object class="AdwSwitchRow" id="clamp_row">
+            <property name="title" translatable="yes">Clamp</property>
+            <property name="subtitle" translatable="yes">Stop the animation immediately when it reaches the end point, even if its velocity is not at 0</property>
+          </object>
+        </child>
+        <layout>
+          <property name="column">0</property>
+          <property name="row">2</property>
+          <property name="column-span">2</property>
         </layout>
       </object>
     </child>
