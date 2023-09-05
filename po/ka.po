@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-09 22:40+0000\n"
-"PO-Revision-Date: 2023-08-11 09:22+0200\n"
+"POT-Creation-Date: 2023-08-16 17:48+0000\n"
+"PO-Revision-Date: 2023-09-05 06:11+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -24,20 +24,20 @@ msgstr "Elastic"
 
 #: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
 msgid "Design spring animations"
-msgstr ""
+msgstr "ზამბარული ანიმაციების დიზაინი"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:14
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr ""
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;ანიმაციები;ანიმაცია;"
 
 #: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
 msgid "Use Damping"
-msgstr ""
+msgstr "დემპფინგის გამოყენება"
 
 #: data/app.drey.Elastic.gschema.xml:15
 msgid "Whether to use damping instead of damping ratio."
-msgstr ""
+msgstr "დემპფინგის გამოყენება დემპფინგის კოეფიციენტის მაგიერ."
 
 #: data/app.drey.Elastic.gschema.xml:19
 msgid "Last Language"
@@ -56,6 +56,8 @@ msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
 msgstr ""
+"Elastic საშუალებას გაძლევთ, დააპროექტოთ და გაიტანოთ ზამბარის პრინციპზე "
+"დაფუძნებული ანიმაციები, მათი libadwaita-სთან ერთად გამოსაყენებლად."
 
 #: data/app.drey.Elastic.metainfo.xml.in:17
 msgid "Features:"
@@ -63,19 +65,21 @@ msgstr "თვისებები:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Preview translation, rotation and scaling transformations."
-msgstr ""
+msgstr "გადატანის, ბრუნვისა და მასშტაბირების ტრანსფორმაციის მინიატურა."
 
 #: data/app.drey.Elastic.metainfo.xml.in:20
 msgid "See the animation curve and duration on a graph."
-msgstr ""
+msgstr "გრაფიკზე ანიმაციის მრუდისა და ხანგრძლივობის ჩვენება."
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
+"გადმოათრიეთ სახელური, რათა დაინახოთ, ის, ზამბარის ფიზიკის გავლენით, უკან "
+"როგორ ბრუნდება."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "Export C, JavaScript, Python, Vala or Rust code."
-msgstr ""
+msgstr "გაიტანეთ C, JavaScript, Python, Vala ან Rust-ის კოდის სახით."
 
 #: data/app.drey.Elastic.metainfo.xml.in:29
 msgid "Initial screen"
@@ -168,7 +172,7 @@ msgstr "საწყისი აჩქარება"
 
 #: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
-msgstr ""
+msgstr "ინფორმაცია საწყისი აჩქარების შესახებ"
 
 #: src/basic-view.ui:34
 msgid ""
@@ -176,6 +180,9 @@ msgid ""
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
 msgstr ""
+"საწყის აჩქარებას გავლენა ანიმაციის მრუდის დასაწყისში აქვს, მისი "
+"ხანგრძლივობის შეცვლის გარეშე. ეს სასარგებლოა, როცა ჟესტებს ანიმაციით "
+"ასრულებთ, ან მას რომელიმე მიმართულებით ახტუნავებთ."
 
 #: src/basic-view.ui:60
 msgid "Toggle Graph"
@@ -216,7 +223,7 @@ msgstr ""
 
 #: src/preferences-window.ui:18
 msgid "Prefer damping instead of damping ratio"
-msgstr ""
+msgstr "დემპფინგის გამოყენება დემპფინგის კოეფიციენტის მაგიერ"
 
 #: src/properties-view.ui:21
 msgid "Damping"
@@ -224,7 +231,7 @@ msgstr "ჩაქრობა"
 
 #: src/properties-view.ui:22
 msgid "Information about Damping"
-msgstr ""
+msgstr "ინფორმაცია დემპფირების შესახებ"
 
 #: src/properties-view.ui:23
 msgid ""
@@ -235,11 +242,11 @@ msgstr ""
 
 #: src/properties-view.ui:39
 msgid "Damping Ratio"
-msgstr ""
+msgstr "დემპფირების კოეფიციენტი"
 
 #: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
-msgstr ""
+msgstr "ინფორმაცია დემპფირების კოეფიციენტის შესახებ"
 
 #: src/properties-view.ui:41
 msgid ""
@@ -254,13 +261,15 @@ msgstr "მასა"
 
 #: src/properties-view.ui:59
 msgid "Information about Mass"
-msgstr ""
+msgstr "ინფორმაცია მასის შესახებ"
 
 #: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
+"მიმაგრებული ობიექტის მასა. რაც მეტია მასა, ზამბარას გასაჩერებლად მით მეტი "
+"დრო დასჭირდება."
 
 #: src/properties-view.ui:75
 msgid "Stiffness"
@@ -268,13 +277,15 @@ msgstr "სიმყიფე"
 
 #: src/properties-view.ui:76
 msgid "Information about Stiffness"
-msgstr ""
+msgstr "ინფორმაცია სიმყიფის შესახებ"
 
 #: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
+"ზამბარის სიმყიფე. რაც მეტია სიმყიფე, ზამბარა თავის საწყის მდგომარეობას მით "
+"მალე დაუბრუნდება."
 
 #: src/properties-view.ui:92
 msgid "Epsilon"
@@ -290,6 +301,9 @@ msgid ""
 "that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
+"განსაზღვრავს, როდის წყდება ანიმაცია. მნიშვნელობა საკმარისად დიდი უნდა იყოს, "
+"რომ ანიმაცია დიდხანს არ გაგრძელდეს და საკმარისად მცირე, რომ ბოლოში ხილული "
+"ნახტომი არ იყოს."
 
 #: src/window.ui:21
 msgid "_Reset"
