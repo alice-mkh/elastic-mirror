@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-07-26 06:29+0000\n"
-"PO-Revision-Date: 2023-07-30 17:44+0200\n"
+"POT-Creation-Date: 2023-08-16 17:48+0000\n"
+"PO-Revision-Date: 2023-09-05 19:00+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.04.1\n"
+"X-Generator: Lokalize 23.04.3\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
 #: src/window.ui:6
@@ -320,6 +320,10 @@ msgstr ""
 #: src/window.ui:21
 msgid "_Reset"
 msgstr "_Visszaállítás"
+
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Visszaállítás az alapértékekre"
 
 #: src/window.ui:33
 msgid "Main Menu"
