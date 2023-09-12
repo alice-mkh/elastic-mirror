@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-05 09:17+0000\n"
-"PO-Revision-Date: 2023-04-10 08:43+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-08-16 17:48+0000\n"
+"PO-Revision-Date: 2023-09-11 08:08+0200\n"
 "Last-Translator: Alan Mortensen <alanmortensen.am@gmail.com>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Poedit 3.0.1\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -48,9 +48,10 @@ msgstr "Seneste sprog"
 msgid "Last selected language."
 msgstr "Senest valgte sprog."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Alexander Mikhaylenko"
+#: data/app.drey.Elastic.metainfo.xml.in:7
+#| msgid "Alexander Mikhaylenko"
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:13
 msgid ""
@@ -164,7 +165,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Gendan standardindstillinger"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr ""
 "Alan Mortensen\n"
@@ -172,15 +173,15 @@ msgstr ""
 "Dansk-gruppen <dansk@dansk-gruppen.dk>\n"
 "Mere info: http://www.dansk-gruppen.dk"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Starthastighed"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Oplysninger om starthastighed"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -190,11 +191,11 @@ msgstr ""
 "varigheden. Dette er nyttigt, når du afslutter bevægelser med en animation, "
 "eller for at få den til at hoppe mere i en af retningerne."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Slå graf til/fra"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Kør animation"
 
@@ -202,17 +203,17 @@ msgstr "Kør animation"
 msgid "_Copy Snippet"
 msgstr "_Kopiér kodestump"
 
-#: src/graph-view.vala:94
+#: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
 msgstr "Min: %.2lf"
 
-#: src/graph-view.vala:99
+#: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
 msgstr "Maks: %.2lf"
 
-#: src/graph-view.vala:122
+#: src/graph-view.vala:125
 #, c-format
 msgid "Duration: %.0lf ms"
 msgstr "Varighed: %.0lf ms"
@@ -221,7 +222,7 @@ msgstr "Varighed: %.0lf ms"
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
@@ -237,15 +238,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Foretræk dæmpning i stedet for dæmpningsforhold"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "Dæmpning"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Oplysninger om dæmpning"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -255,15 +256,15 @@ msgstr ""
 "bringe fjederen til hvile så hurtigt som muligt uden svingninger, lavere "
 "værdier for at skabe svingninger, højere værdier for at bremse fjederen."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Dæmpningsforhold"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Oplysninger om dæmpningsforhold"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -273,15 +274,15 @@ msgstr ""
 "hvile så hurtigt som muligt uden svingninger, lavere værdier for at skabe "
 "svingninger, højere værdier for at bremse fjederen."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Masse"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Oplysninger om masse"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -289,15 +290,15 @@ msgstr ""
 "Massen på det fastgjorte objekt. Jo større massen er, jo længere tid tager "
 "det for fjederen at stoppe."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Stivhed"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Oplysninger om stivhed"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -305,49 +306,53 @@ msgstr ""
 "Fjederens stivhed. Jo højere stivhed, desto hurtigere trækker fjederen sig "
 "sammen."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Oplysninger om epsilon"
 
-#: src/properties-view.ui:101
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Bestemmer, hvornår simuleringen skal stoppes. Denne værdi skal være stor nok "
 "til, at animationen ikke varer for længe, men lille nok til, at der ikke er "
 "noget synligt spring i slutningen."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "_Nulstil"
 
-#: src/window.ui:28
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Gendan standardindstillinger"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Hovedmenu"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Grundlæggende"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Interaktiv"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Indstillinger"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "_Tastaturgenveje"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "_Om Elastic"
 
