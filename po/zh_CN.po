@@ -1,0 +1,342 @@
+# Chinese (China) translation for elastic.
+# Copyright (C) 2023 elastic's COPYRIGHT HOLDER
+# This file is distributed under the same license as the elastic package.
+# Luming Zh <lumingzh@qq.com>, 2023.
+# lumingzh <lumingzh@qq.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: elastic main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-09-12 05:51+0000\n"
+"PO-Revision-Date: 2023-09-15 10:27+0800\n"
+"Last-Translator: lumingzh <lumingzh@qq.com>\n"
+"Language-Team: Chinese - China <i18n-zh@googlegroups.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"X-Generator: Gtranslator 42.0\n"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: src/window.ui:6
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+msgid "Design spring animations"
+msgstr "设计弹簧动画"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:14
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;弹簧;跳跃;动画;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+msgid "Use Damping"
+msgstr "使用阻尼"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "是否使用阻尼代替阻尼比。"
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "上次语言"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "上次选择的语言。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:7
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
+
+#: data/app.drey.Elastic.metainfo.xml.in:13
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr "Elastic 允许设计和导出基于物理的弹簧动画以配合 libadwaita 使用。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:17
+msgid "Features:"
+msgstr "特性："
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "预览平移、旋转和缩放变换。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:20
+msgid "See the animation curve and duration on a graph."
+msgstr "在图表上查看动画曲线和时长。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr "拖拽手柄来查看基于弹簧物理的回弹。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "导出 C、JavaScript、Python、Vala 或 Rust 代码。"
+
+#: data/app.drey.Elastic.metainfo.xml.in:29
+msgid "Initial screen"
+msgstr "初始屏幕"
+
+#: data/app.drey.Elastic.metainfo.xml.in:33
+msgid "Animation graph"
+msgstr "动画图表"
+
+#: data/app.drey.Elastic.metainfo.xml.in:37
+msgid "Interactive preview"
+msgstr "交互预览"
+
+#: data/app.drey.Elastic.metainfo.xml.in:41
+msgid "Code export"
+msgstr "代码导出"
+
+#: src/gtk/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "常规"
+
+#: src/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "打开菜单"
+
+#: src/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "显示首选项"
+
+#: src/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "显示快捷键"
+
+#: src/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Close Current Window"
+msgstr "关闭当前窗口"
+
+#: src/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Quit App"
+msgstr "退出应用"
+
+#: src/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Editor"
+msgstr "编辑器"
+
+#: src/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Basic View"
+msgstr "基础视图"
+
+#: src/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Interactive View"
+msgstr "交互视图"
+
+#: src/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Run Animation"
+msgstr "运行动画"
+
+#: src/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Toggle Graph"
+msgstr "切换图表"
+
+#: src/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Copy Snippet"
+msgstr "复制代码片段"
+
+#: src/gtk/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Reset to Defaults"
+msgstr "重置为默认值"
+
+#: src/application.vala:46
+msgid "translator-credits"
+msgstr "lumingzh <lumingzh@qq.com>"
+
+#: src/basic-view.ui:32
+msgid "Initial Velocity"
+msgstr "初始速率"
+
+#: src/basic-view.ui:33
+msgid "Information about Initial Velocity"
+msgstr "关于初始速率的信息"
+
+#: src/basic-view.ui:34
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+"初始速率影响动画曲线的开始而不改变时长。这在使用动画结束手势时有用，或使其在"
+"任一方向弹跳更多。"
+
+#: src/basic-view.ui:60
+msgid "Toggle Graph"
+msgstr "切换图表"
+
+#: src/basic-view.ui:72
+msgid "Run Animation"
+msgstr "运行动画"
+
+#: src/export-view.ui:200
+msgid "_Copy Snippet"
+msgstr "复制片段(_C)"
+
+#: src/graph-view.vala:97
+#, c-format
+msgid "Min: %.2lf"
+msgstr "最小：%.2lf"
+
+#: src/graph-view.vala:102
+#, c-format
+msgid "Max: %.2lf"
+msgstr "最大：%.2lf"
+
+#: src/graph-view.vala:125
+#, c-format
+msgid "Duration: %.0lf ms"
+msgstr "时长：%.0lf ms"
+
+#: src/preferences-window.ui:12
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+"阻尼决定了弹簧振动的程度。阻尼比则是不论质量和刚性表现相同的调节更加便利的参"
+"数，且大多时候它更易于使用。\n"
+"\n"
+"如果您需要从另一个使用阻尼的框架导入数值，您可以相应的切换为阻尼。"
+
+#: src/preferences-window.ui:18
+msgid "Prefer damping instead of damping ratio"
+msgstr "首选阻尼而不是阻尼比"
+
+#: src/properties-view.ui:21
+msgid "Damping"
+msgstr "阻尼"
+
+#: src/properties-view.ui:22
+msgid "Information about Damping"
+msgstr "关于阻尼的信息"
+
+#: src/properties-view.ui:23
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+"弹簧振动的程度。设为标记的数值可不带振动的将弹簧尽可能快速带至静止状态，较低"
+"的数值会创造振动，较高的数值会减慢弹簧。"
+
+#: src/properties-view.ui:39
+msgid "Damping Ratio"
+msgstr "阻尼比"
+
+#: src/properties-view.ui:40
+msgid "Information about Damping Ratio"
+msgstr "关于阻尼比的信息"
+
+#: src/properties-view.ui:41
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+"弹簧振动的程度。设为 1 可不带振动的将弹簧尽可能快速带至静止状态，较低的数值会"
+"创造振动，较高的数值会减慢弹簧。"
+
+#: src/properties-view.ui:58
+msgid "Mass"
+msgstr "质量"
+
+#: src/properties-view.ui:59
+msgid "Information about Mass"
+msgstr "关于质量的信息"
+
+#: src/properties-view.ui:60
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr "附带对象的质量。质量越大，弹簧静止需要的时间越长。"
+
+#: src/properties-view.ui:75
+msgid "Stiffness"
+msgstr "刚性"
+
+#: src/properties-view.ui:76
+msgid "Information about Stiffness"
+msgstr "关于刚性的信息"
+
+#: src/properties-view.ui:77
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr "弹簧的刚性。刚性越大，弹簧收缩越快。"
+
+#: src/properties-view.ui:92
+msgid "Epsilon"
+msgstr "伊普西隆"
+
+#: src/properties-view.ui:93
+msgid "Information about Epsilon"
+msgstr "关于伊普西隆的信息"
+
+#: src/properties-view.ui:94
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+"决定停止模拟的时间。该数值应足够大而使动画不至于持续太长，但也应足够小使动画"
+"末尾没有可见的跳过。"
+
+#: src/window.ui:21
+msgid "_Reset"
+msgstr "重置(_R)"
+
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "重置为默认值"
+
+#: src/window.ui:33
+msgid "Main Menu"
+msgstr "主菜单"
+
+#: src/window.ui:78
+msgid "Basic"
+msgstr "基础"
+
+#: src/window.ui:88
+msgid "Interactive"
+msgstr "交互"
+
+#: src/window.ui:131
+msgid "_Preferences"
+msgstr "首选项(_P)"
+
+#: src/window.ui:135
+msgid "_Keyboard Shortcuts"
+msgstr "键盘快捷键(_K)"
+
+#: src/window.ui:139
+msgid "_About Elastic"
+msgstr "关于 Elastic(_A)"
+
+#: src/window.vala:71
+msgid "Copied to clipboard"
+msgstr "已复制到剪贴板"
