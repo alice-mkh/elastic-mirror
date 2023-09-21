@@ -43,6 +43,33 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.4" date="2023-09-21">
+      <description>
+        <p>Visual refinements to match newer GNOME apps</p>
+        <p>Fix Rust template</p>
+        <p>Fix typography</p>
+        <p>New translations:</p>
+        <ul>
+          <li>Basque</li>
+          <li>Brazilian Portuguese</li>
+          <li>Chinese (China)</li>
+          <li>Danish</li>
+          <li>Dutch</li>
+          <li>French</li>
+          <li>Georgian</li>
+          <li>German</li>
+          <li>Hungarian</li>
+          <li>Indonesian</li>
+          <li>Italian</li>
+          <li>Portuguese</li>
+          <li>Russian</li>
+          <li>Slovenian</li>
+          <li>Spanish</li>
+          <li>Turkish</li>
+          <li>Ukrainian</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.3" date="2023-03-15">
       <description>
         <p>Spelling fixes:</p>
