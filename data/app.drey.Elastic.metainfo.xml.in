@@ -106,6 +106,8 @@
   <url type="homepage">https://gitlab.gnome.org/World/elastic</url>
   <url type="bugtracker">https://gitlab.gnome.org/World/elastic/-/issues</url>
   <url type="donation">https://www.gnome.org/friends/</url>
+  <url type="vcs-browser">https://gitlab.gnome.org/World/elastic</url>
+  <url type="translate">https://l10n.gnome.org/module/elastic/</url>
 
   <content_rating type="oars-1.1" />
   <translation type="gettext">elastic</translation>
