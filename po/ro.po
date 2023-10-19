@@ -1,0 +1,358 @@
+# Romanian translation for elastic.
+# Copyright (C) 2023 elastic's COPYRIGHT HOLDER
+# This file is distributed under the same license as the elastic package.
+# Florentina Mușat <florentina.musat.28@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: elastic main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2023-09-28 18:11+0000\n"
+"PO-Revision-Date: 2023-10-13 14:14+0300\n"
+"Last-Translator: Florentina Mușat <florentina [dot] musat [dot] 28 [at] "
+"gmail [dot] com>\n"
+"Language-Team: Romanian <gnomero-list@lists.sourceforge.net>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);;\n"
+"X-Generator: Poedit 3.4\n"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: src/window.ui:6
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+msgid "Design spring animations"
+msgstr "Proiectează animații de arcuri"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:14
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;arc;animație;animații;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+msgid "Use Damping"
+msgstr "Utilizează amortizarea"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "Dacă să se utilizeze amortizarea în loc de coeficientul de amortizare."
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "Ultimul limbaj"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "Ultimul limbaj selectat."
+
+#: data/app.drey.Elastic.metainfo.xml.in:7
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
+
+#: data/app.drey.Elastic.metainfo.xml.in:13
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr ""
+"Elastic vă permite să proiectați și să exportați animații bazate pe fizica "
+"arcurilor pentru a le utiliza cu libadwaita."
+
+#: data/app.drey.Elastic.metainfo.xml.in:17
+msgid "Features:"
+msgstr "Caracteristici:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "Previzualizează translația, rotația și transformările de scalare."
+
+#: data/app.drey.Elastic.metainfo.xml.in:20
+msgid "See the animation curve and duration on a graph."
+msgstr "Vedeți curba animației și durata pe un grafic."
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr ""
+"Trageți un mâner pentru a vedea cum se întoarce înapoi cu fizica arcurilor."
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "Exportă cod C, JavaScript, Python, Vala sau Rust."
+
+#: data/app.drey.Elastic.metainfo.xml.in:29
+msgid "Initial screen"
+msgstr "Ecran inițial"
+
+#: data/app.drey.Elastic.metainfo.xml.in:33
+msgid "Animation graph"
+msgstr "Grafic de animație"
+
+#: data/app.drey.Elastic.metainfo.xml.in:37
+msgid "Interactive preview"
+msgstr "Previzualizare interactivă"
+
+#: data/app.drey.Elastic.metainfo.xml.in:41
+msgid "Code export"
+msgstr "Exportare de cod"
+
+#: src/gtk/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Generale"
+
+#: src/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Deschide meniul"
+
+#: src/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Arată preferințele"
+
+#: src/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Arată scurtăturile"
+
+#: src/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Close Current Window"
+msgstr "Închide fereastra curentă"
+
+#: src/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Quit App"
+msgstr "Ieși din aplicație"
+
+#: src/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Editor"
+msgstr "Editor"
+
+#: src/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Basic View"
+msgstr "Vizualizare de bază"
+
+#: src/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Interactive View"
+msgstr "Vizualizare interactivă"
+
+#: src/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Run Animation"
+msgstr "Rulează animația"
+
+#: src/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Toggle Graph"
+msgstr "Comută graficul"
+
+#: src/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Copy Snippet"
+msgstr "Copiază fragmentul"
+
+#: src/gtk/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Reset to Defaults"
+msgstr "Restabilește la implicite"
+
+#: src/application.vala:46
+msgid "translator-credits"
+msgstr ""
+"Florentina Mușat <florentina [dot] musat [dot] 28 [at] gmail [dot] com>, 2023"
+
+#: src/basic-view.ui:32
+msgid "Initial Velocity"
+msgstr "Viteza inițială"
+
+#: src/basic-view.ui:33
+msgid "Information about Initial Velocity"
+msgstr "Informații despre viteza inițială"
+
+#: src/basic-view.ui:34
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+"Viteza inițială afectează începutul curbei animației fără a modifica durata. "
+"Acest lucru este util cât terminați gesturile cu o animație sau pentru a o "
+"face să sară mai mult în ambele direcții."
+
+#: src/basic-view.ui:60
+msgid "Toggle Graph"
+msgstr "Comută graficul"
+
+#: src/basic-view.ui:72
+msgid "Run Animation"
+msgstr "Rulează animația"
+
+#: src/export-view.ui:200
+msgid "_Copy Snippet"
+msgstr "_Copiază fragmentul"
+
+#: src/graph-view.vala:97
+#, c-format
+msgid "Min: %.2lf"
+msgstr "Min: %.2lf"
+
+#: src/graph-view.vala:102
+#, c-format
+msgid "Max: %.2lf"
+msgstr "Max: %.2lf"
+
+#: src/graph-view.vala:125
+#, c-format
+msgid "Duration: %.0lf ms"
+msgstr "Durată: %.0lf ms"
+
+#: src/preferences-window.ui:12
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+"Amortizarea determină cât de mult oscilează arcul. Coeficientul de "
+"amortizare este un parametru mai convenabil ajustat pentru a se comporta la "
+"fel, indiferent de masă și rigiditate, și de cele mai multe ori este mai "
+"ușor de lucrat cu acesta.\n"
+"\n"
+"Dacă trebuie să importați valori dintr-un alt cadru de lucru care utilizează "
+"amortizarea, puteți în schimb comuta la amortizare."
+
+#: src/preferences-window.ui:18
+msgid "Prefer damping instead of damping ratio"
+msgstr "Preferă amortizarea în locul coeficientului de amortizare"
+
+#: src/properties-view.ui:21
+msgid "Damping"
+msgstr "Amortizare"
+
+#: src/properties-view.ui:22
+msgid "Information about Damping"
+msgstr "Informații despre amortizare"
+
+#: src/properties-view.ui:23
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+"Cât de mult oscilează arcul. Stabiliți-l la valoarea marcată pentru a aduce "
+"arcul să se odihnească cât mai curând posibil, fără oscilații, valori mai "
+"mici pentru a crea oscilații, valori mai mari pentru a încetini arcul."
+
+#: src/properties-view.ui:39
+msgid "Damping Ratio"
+msgstr "Coeficient de amortizare"
+
+#: src/properties-view.ui:40
+msgid "Information about Damping Ratio"
+msgstr "Informații despre coeficientul de amortizare"
+
+#: src/properties-view.ui:41
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+"Cât de mult oscilează arcul. Stabiliți-l la 1 pentru a aduce arcul să se "
+"odihnească cât mai curând posibil, fără oscilații, valori mai mici pentru a "
+"crea oscilații, valori mai mari pentru a încetini arcul."
+
+#: src/properties-view.ui:58
+msgid "Mass"
+msgstr "Masă"
+
+#: src/properties-view.ui:59
+msgid "Information about Mass"
+msgstr "Informații despre masă"
+
+#: src/properties-view.ui:60
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+"Masa obiectului atașat. Cu cât masa este mai mare, cu atât arcul durează mai "
+"mult să se oprească."
+
+#: src/properties-view.ui:75
+msgid "Stiffness"
+msgstr "Rigiditate"
+
+#: src/properties-view.ui:76
+msgid "Information about Stiffness"
+msgstr "Informații despre rigiditate"
+
+#: src/properties-view.ui:77
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr ""
+"Rigiditatea arcului. Cu cât rigiditatea este mai mare, cu atât arcul se "
+"contractă mai repede."
+
+#: src/properties-view.ui:92
+msgid "Epsilon"
+msgstr "Epsilon"
+
+#: src/properties-view.ui:93
+msgid "Information about Epsilon"
+msgstr "Informații despre Epsilon"
+
+#: src/properties-view.ui:94
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+"Stabilește când să se oprească simularea. Această valoare ar trebui să fie "
+"suficient de mare pentru ca animația să nu dureze prea mult, dar suficient "
+"de mică încât să nu existe un salt vizibil la sfârșit."
+
+#: src/window.ui:21
+msgid "_Reset"
+msgstr "_Restabilește"
+
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Restabilește la implicite"
+
+#: src/window.ui:33
+msgid "Main Menu"
+msgstr "Meniu principal"
+
+#: src/window.ui:78
+msgid "Basic"
+msgstr "De bază"
+
+#: src/window.ui:88
+msgid "Interactive"
+msgstr "Interactivă"
+
+#: src/window.ui:131
+msgid "_Preferences"
+msgstr "_Preferințe"
+
+#: src/window.ui:135
+msgid "_Keyboard Shortcuts"
+msgstr "Scurtături de _tastatură"
+
+#: src/window.ui:139
+msgid "_About Elastic"
+msgstr "_Despre Elastic"
+
+#: src/window.vala:71
+msgid "Copied to clipboard"
+msgstr "Copiat la clipboard"
