@@ -1,37 +1,56 @@
-elastic_sources = [
-  'application.vala',
-  'basic-view.vala',
-  'export-view.vala',
-  'graph-view.vala',
-  'inline-stack-switcher.vala',
-  'interactive-view.vala',
-  'main.vala',
-  'preferences-window.vala',
-  'properties-view.vala',
-  'property-row.vala',
-  'spring-params.vala',
-  'transform-bin.vala',
-  'transforms-view.vala',
-  'window.vala',
-]
+pkgdatadir = datadir / meson.project_name()
+gnome = import('gnome')
 
-elastic_deps = [
-  config_dep,
-  dependency('gtk4', version: '>= 4.11.2'),
-  dependency('libadwaita-1', version: '>= 1.4.alpha'),
-  dependency('gtksourceview-5'),
-  dependency('template-glib-1.0'),
-  cc.find_library('m', required : false)
-]
-
-elastic_sources += gnome.compile_resources('elastic-resources',
+gnome.compile_resources('elastic',
   'elastic.gresource.xml',
-  c_name: 'elastic',
+  gresource_bundle: true,
+  install: true,
+  install_dir: pkgdatadir,
   dependencies: appstream_file
 )
 
-executable('app.drey.Elastic', elastic_sources,
-  dependencies: elastic_deps,
-  include_directories: confinc,
+conf = configuration_data()
+conf.set_quoted('GETTEXT_PACKAGE', meson.project_name())
+conf.set_quoted('LOCALEDIR', localedir)
+conf.set_quoted('PKGDATADIR', pkgdatadir)
+
+configure_file(
+  input: 'config.rs.in',
+  output: 'config.rs',
+  configuration: conf
+)
+
+# Copy the config.rs output to the source directory.
+run_command(
+  'cp',
+  meson.project_build_root() / 'src' / 'config.rs',
+  meson.project_source_root() / 'src' / 'config.rs',
+  check: true
+)
+
+cargo_bin  = find_program('cargo')
+cargo_opt  = [ '--manifest-path', meson.project_source_root() / 'Cargo.toml' ]
+cargo_opt += [ '--target-dir', meson.project_build_root()  / 'src' ]
+cargo_env  = [ 'CARGO_HOME=' + meson.project_build_root()  / 'cargo-home' ]
+
+if get_option('buildtype') == 'release'
+  cargo_opt += [ '--release' ]
+  rust_target = 'release'
+else
+  rust_target = 'debug'
+endif
+
+cargo_build = custom_target(
+  'cargo-build',
+  build_by_default: true,
+  build_always_stale: true,
+  output: meson.project_name(),
+  console: true,
   install: true,
+  install_dir: bindir,
+  command: [
+    'env', cargo_env,
+    cargo_bin, 'build',
+    cargo_opt, '&&', 'cp', 'src' / rust_target / meson.project_name(), '@OUTPUT@',
+  ]
 )

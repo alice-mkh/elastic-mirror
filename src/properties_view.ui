@@ -21,7 +21,7 @@
         <property name="title" translatable="yes">Damping</property>
         <property name="description-tooltip" translatable="yes">Information about Damping</property>
         <property name="description" translatable="yes">How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.</property>
-        <property name="has-secondary-mark">True</property>"
+        <property name="has-secondary-mark">True</property>
         <property name="digits">1</property>
         <property name="lower">0.2</property>
         <property name="upper">30</property>

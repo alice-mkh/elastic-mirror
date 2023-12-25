@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <requires lib="Adw" version="1.0"/>
+  <template class="ElasticInteractiveView" parent="AdwBin">
+    <property name="height-request">320</property>
+    <property name="child">
+      <object class="ElasticTransformBin" id="transform_bin">
+        <property name="child">
+          <object class="GtkImage" id="child">
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+            <property name="icon-name">spring-interactive-symbolic</property>
+            <property name="icon-size">large</property>
+            <style>
+              <class name="handle"/>
+            </style>
+          </object>
+        </property>
+      </object>
+    </property>
+    <child>
+      <object class="GtkGestureDrag" id="drag_gesture">
+        <property name="propagation-phase">capture</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkGestureSwipe" id="swipe_gesture">
+        <property name="propagation-phase">capture</property>
+      </object>
+    </child>
+  </template>
+</interface>

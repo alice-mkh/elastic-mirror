@@ -13,14 +13,14 @@
 
     <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
 
-    <file preprocess="xml-stripblanks">basic-view.ui</file>
+    <file preprocess="xml-stripblanks">basic_view.ui</file>
     <file preprocess="xml-stripblanks">export-view.ui</file>
-    <file preprocess="xml-stripblanks">graph-view.ui</file>
-    <file preprocess="xml-stripblanks">interactive-view.ui</file>
-    <file preprocess="xml-stripblanks">preferences-window.ui</file>
-    <file preprocess="xml-stripblanks">properties-view.ui</file>
-    <file preprocess="xml-stripblanks">property-row.ui</file>
-    <file preprocess="xml-stripblanks">transforms-view.ui</file>
+    <file preprocess="xml-stripblanks">graph_view.ui</file>
+    <file preprocess="xml-stripblanks">interactive_view.ui</file>
+    <file preprocess="xml-stripblanks">preferences_window.ui</file>
+    <file preprocess="xml-stripblanks">properties_view.ui</file>
+    <file preprocess="xml-stripblanks">property_row.ui</file>
+    <file preprocess="xml-stripblanks">transforms_view.ui</file>
     <file preprocess="xml-stripblanks">window.ui</file>
 
     <file>style.css</file>

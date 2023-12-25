@@ -1,3 +1,5 @@
 build
 _build
 .flatpak-builder
+target
+src/config.rs
