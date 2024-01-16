@@ -2,29 +2,30 @@
 # Copyright (C) 2023 Elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Elastic package.
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2023.
+# Alex Jr <alexjrsh@proton.me>, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-05-12 08:59+0000\n"
-"PO-Revision-Date: 2023-05-16 00:00-0300\n"
-"Last-Translator: Leônidas Araújo <leorusvellt@hotmail.com>\n"
+"POT-Creation-Date: 2023-11-07 02:36+0000\n"
+"PO-Revision-Date: 2023-12-05 11:33-0300\n"
+"Last-Translator: Alex Jr <alexjrsh@proton.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n > 1)\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: Elastic\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
-"X-Generator: Gtranslator 42.0\n"
+"X-Generator: Gtranslator 45.3\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: src/window.ui:6
 msgid "Elastic"
 msgstr "Elástico"
 
@@ -53,7 +54,7 @@ msgstr "Último idioma"
 msgid "Last selected language."
 msgstr "Último idioma selecionado."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
+#: data/app.drey.Elastic.metainfo.xml.in:7
 msgid "Alice Mikhaylenko"
 msgstr "Alice Mikhaylenko"
 
@@ -166,19 +167,19 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Redefine para os padrões"
 
-#: src/application.vala:49
+#: src/application.vala:46
 msgid "translator-credits"
 msgstr "Leônidas Araújo <leorusvellt@hotmail.com>"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Velocidade inicial"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
+#: src/basic-view.ui:33
 msgid "Information about Initial Velocity"
 msgstr "Informações sobre a velocidade inicial"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.ui:34
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -188,11 +189,11 @@ msgstr ""
 "duração. Isso é útil ao finalizar gestos com uma animação ou para fazê-la "
 "saltar mais em qualquer direção."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.ui:60
 msgid "Toggle Graph"
 msgstr "Alternar gráfico"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.ui:72
 msgid "Run Animation"
 msgstr "Executar animação"
 
@@ -236,15 +237,15 @@ msgstr ""
 msgid "Prefer damping instead of damping ratio"
 msgstr "Preferir amortecimento em vez de taxa de amortecimento"
 
-#: src/properties-view.ui:24
+#: src/properties-view.ui:21
 msgid "Damping"
 msgstr "Amortecimento"
 
-#: src/properties-view.ui:25
+#: src/properties-view.ui:22
 msgid "Information about Damping"
 msgstr "Informações sobre o amortecimento"
 
-#: src/properties-view.ui:26
+#: src/properties-view.ui:23
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -254,15 +255,15 @@ msgstr ""
 "repouso o mais rápido possível sem oscilação, valores mais baixos para criar "
 "oscilação ou valores mais altos para desacelerar a mola."
 
-#: src/properties-view.ui:43
+#: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Taxa de amortecimento"
 
-#: src/properties-view.ui:44
+#: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
 msgstr "Informações sobre a taxa de amortecimento"
 
-#: src/properties-view.ui:45
+#: src/properties-view.ui:41
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -272,15 +273,15 @@ msgstr ""
 "rápido possível sem oscilação, valores mais baixos para criar oscilação ou "
 "valores mais altos para diminuir a velocidade da mola."
 
-#: src/properties-view.ui:63
+#: src/properties-view.ui:58
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.ui:64
+#: src/properties-view.ui:59
 msgid "Information about Mass"
 msgstr "Informações sobre a massa"
 
-#: src/properties-view.ui:65
+#: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -288,30 +289,30 @@ msgstr ""
 "A massa do objeto anexado. Quanto maior a massa, mais tempo a mola demora "
 "para parar."
 
-#: src/properties-view.ui:81
+#: src/properties-view.ui:75
 msgid "Stiffness"
 msgstr "Rigidez"
 
-#: src/properties-view.ui:82
+#: src/properties-view.ui:76
 msgid "Information about Stiffness"
 msgstr "Informações sobre a rigidez"
 
-#: src/properties-view.ui:83
+#: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
 "A rigidez da mola. Quanto maior a rigidez, mais rápido a mola se contrai."
 
-#: src/properties-view.ui:99
+#: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Épsilon"
 
-#: src/properties-view.ui:100
+#: src/properties-view.ui:93
 msgid "Information about Epsilon"
 msgstr "Informações sobre o épsilon"
 
-#: src/properties-view.ui:101
+#: src/properties-view.ui:94
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -321,31 +322,35 @@ msgstr ""
 "para que a animação não dure muito, mas pequeno o suficiente para que não "
 "haja nenhum salto visível no final."
 
-#: src/window.ui:16
+#: src/window.ui:21
 msgid "_Reset"
 msgstr "_Reiniciar"
 
-#: src/window.ui:28
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "Redefinir para os padrões"
+
+#: src/window.ui:33
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/window.ui:75
+#: src/window.ui:78
 msgid "Basic"
 msgstr "Básico"
 
-#: src/window.ui:85
+#: src/window.ui:88
 msgid "Interactive"
 msgstr "Interativo"
 
-#: src/window.ui:119
+#: src/window.ui:131
 msgid "_Preferences"
 msgstr "_Preferências"
 
-#: src/window.ui:123
+#: src/window.ui:135
 msgid "_Keyboard Shortcuts"
 msgstr "Atalhos de _teclado"
 
-#: src/window.ui:127
+#: src/window.ui:139
 msgid "_About Elastic"
 msgstr "_Sobre o Elástico"
 
