@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
 "POT-Creation-Date: 2024-01-16 04:33+0000\n"
-"PO-Revision-Date: 2024-01-22 23:00+0100\n"
+"PO-Revision-Date: 2024-01-26 16:51+0100\n"
 "Last-Translator: \n"
 "Language-Team: Friulian <fur@li.org>\n"
 "Language: fur\n"
@@ -29,23 +29,23 @@ msgstr "Dissegne animazions a suste"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:14
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr ""
+msgstr "suste;animazion;animazions;GNOME;GTK;Adwaita;"
 
 #: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
 msgid "Use Damping"
-msgstr ""
+msgstr "Dopre smuartiment"
 
 #: data/app.drey.Elastic.gschema.xml:15
 msgid "Whether to use damping instead of damping ratio."
-msgstr ""
+msgstr "Indiche se doprâ il smuartiment invezit dal tas di smuartiment."
 
 #: data/app.drey.Elastic.gschema.xml:19
 msgid "Last Language"
-msgstr ""
+msgstr "Ultime lenghe"
 
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
-msgstr ""
+msgstr "Ultime lenghe selezionade."
 
 #: data/app.drey.Elastic.metainfo.xml.in:7
 msgid "Alice Mikhaylenko"
@@ -65,11 +65,11 @@ msgstr "Funzionalitâts:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Preview translation, rotation and scaling transformations."
-msgstr ""
+msgstr "Anteprime di traslazion, rotazion e trasformazions di scjale."
 
 #: data/app.drey.Elastic.metainfo.xml.in:20
 msgid "See the animation curve and duration on a graph."
-msgstr ""
+msgstr "Viôt la curve di animazion e durade suntun grafich."
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Drag a handle to see it return back with the spring physics."
@@ -104,17 +104,17 @@ msgstr "Gjenerâl"
 #: src/gtk/help-overlay.ui:15
 msgctxt "shortcut window"
 msgid "Open Menu"
-msgstr ""
+msgstr "Vierç menù"
 
 #: src/gtk/help-overlay.ui:21
 msgctxt "shortcut window"
 msgid "Show Preferences"
-msgstr ""
+msgstr "Mostre preferencis"
 
 #: src/gtk/help-overlay.ui:27
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Mostre scurtis"
 
 #: src/gtk/help-overlay.ui:33
 msgctxt "shortcut window"
@@ -124,7 +124,7 @@ msgstr "Siere chest barcon"
 #: src/gtk/help-overlay.ui:39
 msgctxt "shortcut window"
 msgid "Quit App"
-msgstr ""
+msgstr "Jes de aplicazion"
 
 #: src/gtk/help-overlay.ui:47
 msgctxt "shortcut window"
@@ -144,12 +144,12 @@ msgstr "Viodude interative"
 #: src/gtk/help-overlay.ui:62
 msgctxt "shortcut window"
 msgid "Run Animation"
-msgstr ""
+msgstr "Eseguìs animazion"
 
 #: src/gtk/help-overlay.ui:68
 msgctxt "shortcut window"
 msgid "Toggle Graph"
-msgstr ""
+msgstr "Comute grafic"
 
 #: src/gtk/help-overlay.ui:74
 msgctxt "shortcut window"
@@ -159,11 +159,11 @@ msgstr "Copie snippet"
 #: src/gtk/help-overlay.ui:80
 msgctxt "shortcut window"
 msgid "Reset to Defaults"
-msgstr ""
+msgstr "Ristabilìs ai predefinîts"
 
 #: src/application.vala:46
 msgid "translator-credits"
-msgstr ""
+msgstr "Fabio Tomat <f.t.public@gmail.com>, 2024"
 
 #: src/basic-view.ui:32
 msgid "Initial Velocity"
@@ -185,11 +185,11 @@ msgstr ""
 
 #: src/basic-view.ui:60
 msgid "Toggle Graph"
-msgstr ""
+msgstr "Comute grafic"
 
 #: src/basic-view.ui:72
 msgid "Run Animation"
-msgstr ""
+msgstr "Eseguìs animazion"
 
 #: src/export-view.ui:200
 msgid "_Copy Snippet"
@@ -198,12 +198,12 @@ msgstr "_Copie snippet"
 #: src/graph-view.vala:97
 #, c-format
 msgid "Min: %.2lf"
-msgstr ""
+msgstr "Min: %.2lf"
 
 #: src/graph-view.vala:102
 #, c-format
 msgid "Max: %.2lf"
-msgstr ""
+msgstr "Max: %.2lf"
 
 #: src/graph-view.vala:125
 #, c-format
@@ -229,7 +229,7 @@ msgstr ""
 
 #: src/preferences-window.ui:18
 msgid "Prefer damping instead of damping ratio"
-msgstr ""
+msgstr "Preferìs il smuartiment invezit che il tas di smuartiment"
 
 #: src/properties-view.ui:21
 msgid "Damping"
@@ -269,7 +269,7 @@ msgstr ""
 
 #: src/properties-view.ui:58
 msgid "Mass"
-msgstr ""
+msgstr "Masse"
 
 #: src/properties-view.ui:59
 msgid "Information about Mass"
@@ -280,10 +280,12 @@ msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
+"La masse dal ogjet tacât. Plui al è alt il valôr de masse, plui timp la "
+"suste e dopre par fermâsi."
 
 #: src/properties-view.ui:75
 msgid "Stiffness"
-msgstr ""
+msgstr "Rigjiditât"
 
 #: src/properties-view.ui:76
 msgid "Information about Stiffness"
@@ -294,6 +296,8 @@ msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
+"La rigjiditât de suste. Plui al è alt il valôr de rigjiditât, plui svelte la "
+"suste si contrai."
 
 #: src/properties-view.ui:92
 msgid "Epsilon"
@@ -315,15 +319,15 @@ msgstr ""
 
 #: src/window.ui:21
 msgid "_Reset"
-msgstr ""
+msgstr "_Ristabilìs"
 
 #: src/window.ui:22
 msgid "Reset to Defaults"
-msgstr ""
+msgstr "Ristabilìs ai predefinîts"
 
 #: src/window.ui:33
 msgid "Main Menu"
-msgstr ""
+msgstr "Menù principâl"
 
 #: src/window.ui:78
 msgid "Basic"
@@ -335,7 +339,7 @@ msgstr "Interatîf"
 
 #: src/window.ui:131
 msgid "_Preferences"
-msgstr ""
+msgstr "_Preferencis"
 
 #: src/window.ui:135
 msgid "_Keyboard Shortcuts"
