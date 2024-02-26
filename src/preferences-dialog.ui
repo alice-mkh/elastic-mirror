@@ -2,9 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
-  <template class="ElasticPreferencesWindow" parent="AdwPreferencesWindow">
-    <property name="search-enabled">False</property>
-    <property name="default-height">-1</property>
+  <template class="ElasticPreferencesDialog" parent="AdwPreferencesDialog">
     <child>
       <object class="AdwPreferencesPage">
         <child>
@@ -16,7 +14,7 @@ If you need to import values from another framework that uses damping, you can s
               <object class="AdwSwitchRow">
                 <property name="title" translatable="yes">Use Damping</property>
                 <property name="subtitle" translatable="yes">Prefer damping instead of damping ratio</property>
-                <property name="active" bind-source="ElasticPreferencesWindow" bind-property="use_damping" bind-flags="bidirectional"/>
+                <property name="active" bind-source="ElasticPreferencesDialog" bind-property="use_damping" bind-flags="bidirectional"/>
               </object>
             </child>
           </object>

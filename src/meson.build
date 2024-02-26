@@ -6,7 +6,7 @@ elastic_sources = [
   'inline-stack-switcher.vala',
   'interactive-view.vala',
   'main.vala',
-  'preferences-window.vala',
+  'preferences-dialog.vala',
   'properties-view.vala',
   'property-row.vala',
   'spring-params.vala',

@@ -51,8 +51,8 @@ public class Elastic.Application : Adw.Application {
     }
 
     private void on_preferences_action () {
-        var win = new PreferencesWindow (this.active_window);
+        var win = new PreferencesDialog ();
 
-        win.present ();
+        win.present (active_window);
     }
 }
