@@ -60,7 +60,7 @@
                               <class name="card"/>
                             </style>
                             <child>
-                              <object class="GtkStackSwitcher">
+                              <object class="ElasticInlineStackSwitcher">
                                 <property name="stack">stack</property>
                                 <property name="halign">center</property>
                                 <property name="margin-top">12</property>
@@ -142,5 +142,6 @@
     </section>
   </menu>
 </interface>
+
 
 

@@ -9,6 +9,8 @@ use glib::{clone, Properties};
 use std::cell::RefCell;
 
 use crate::basic_view::ElasticBasicView;
+//use crate::export_view::ElasticExportView;
+use crate::inline_stack_switcher::ElasticInlineStackSwitcher;
 use crate::interactive_view::ElasticInteractiveView;
 use crate::properties_view::ElasticPropertiesView;
 use crate::spring_params::ElasticSpringParams;
@@ -42,9 +44,9 @@ mod imp {
         type ParentType = adw::ApplicationWindow;
 
         fn class_init(klass: &mut Self::Class) {
-            // ElasticInlineStackSwitcher::ensure_type();
-            ElasticPropertiesView::ensure_type();
             // ElasticExportView::ensure_type();
+            ElasticInlineStackSwitcher::ensure_type();
+            ElasticPropertiesView::ensure_type();
 
             klass.bind_template();
 

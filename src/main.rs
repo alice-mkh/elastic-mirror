@@ -5,6 +5,7 @@ mod basic_view;
 mod config;
 mod graph_view;
 mod i18n;
+mod inline_stack_switcher;
 mod interactive_view;
 mod preferences_window;
 mod properties_view;
