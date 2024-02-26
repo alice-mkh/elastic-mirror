@@ -39,15 +39,14 @@ public class Elastic.Application : Adw.Application {
         string[] designers = { "Tobias Bernard" };
         var appdata = "/app/drey/Elastic/app.drey.Elastic.metainfo.xml";
 
-        var about = new Adw.AboutWindow.from_appdata (appdata, null) {
-            transient_for = this.active_window,
+        var about = new Adw.AboutDialog.from_appdata (appdata, null) {
             developers = developers,
             designers = designers,
             translator_credits = _("translator-credits"),
             copyright = "© 2021, 2023 Alice Mikhaylenko",
         };
 
-        about.present ();
+        about.present (active_window);
     }
 
     private void on_preferences_action () {
