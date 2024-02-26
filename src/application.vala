@@ -10,26 +10,26 @@ public class Elastic.Application : Adw.Application {
 
     construct {
         ActionEntry[] action_entries = {
-            { "about", this.on_about_action },
-            { "preferences", this.on_preferences_action },
-            { "quit", this.quit }
+            { "about", on_about_action },
+            { "preferences", on_preferences_action },
+            { "quit", quit }
         };
-        this.add_action_entries (action_entries, this);
+        add_action_entries (action_entries, this);
 
-        this.set_accels_for_action ("app.quit", {"<primary>q"});
-        this.set_accels_for_action ("app.preferences", {"<primary>comma"});
-        this.set_accels_for_action ("editor.basic-view", {"<alt>1"});
-        this.set_accels_for_action ("editor.interactive-view", {"<alt>2"});
-        this.set_accels_for_action ("editor.run-animation", {"<primary>r"});
-        this.set_accels_for_action ("editor.toggle-graph", {"<primary>g"});
-        this.set_accels_for_action ("editor.copy-snippet", {"<shift><primary>c"});
-        this.set_accels_for_action ("editor.reset", {"<primary>t"});
+        set_accels_for_action ("app.quit", {"<primary>q"});
+        set_accels_for_action ("app.preferences", {"<primary>comma"});
+        set_accels_for_action ("editor.basic-view", {"<alt>1"});
+        set_accels_for_action ("editor.interactive-view", {"<alt>2"});
+        set_accels_for_action ("editor.run-animation", {"<primary>r"});
+        set_accels_for_action ("editor.toggle-graph", {"<primary>g"});
+        set_accels_for_action ("editor.copy-snippet", {"<shift><primary>c"});
+        set_accels_for_action ("editor.reset", {"<primary>t"});
     }
 
     public override void activate () {
         base.activate ();
 
-        var win = this.active_window ?? new Window (this);
+        var win = active_window ?? new Window (this);
 
         win.present ();
     }
