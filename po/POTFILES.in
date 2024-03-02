@@ -6,7 +6,7 @@ src/application.vala
 src/basic-view.ui
 src/export-view.ui
 src/graph-view.vala
-src/preferences-window.ui
+src/preferences-dialog.ui
 src/properties-view.ui
 src/property-row.ui
 src/window.ui
