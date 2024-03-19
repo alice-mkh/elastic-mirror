@@ -1,14 +1,14 @@
 # Georgian translation for Elastic.
 # Copyright (C) 2023 Elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Elastic package.
-# Ekaterine Papava <papava.e@gtu.ge>, 2023.
+# Ekaterine Papava <papava.e@gtu.ge>, 2023-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-16 17:48+0000\n"
-"PO-Revision-Date: 2023-09-05 06:11+0200\n"
+"POT-Creation-Date: 2024-03-09 22:55+0000\n"
+"PO-Revision-Date: 2024-03-19 05:54+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.3.2\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "ზამბარული ანიმაციების დიზაინი"
 
@@ -31,7 +31,7 @@ msgstr "ზამბარული ანიმაციების დიზ�
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;ანიმაციები;ანიმაცია;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "დემპფინგის გამოყენება"
 
@@ -47,11 +47,7 @@ msgstr "ბოლო ენა"
 msgid "Last selected language."
 msgstr "ბოლო არჩეული ენა."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -59,41 +55,41 @@ msgstr ""
 "Elastic საშუალებას გაძლევთ, დააპროექტოთ და გაიტანოთ ზამბარის პრინციპზე "
 "დაფუძნებული ანიმაციები, მათი libadwaita-სთან ერთად გამოსაყენებლად."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "თვისებები:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "გადატანის, ბრუნვისა და მასშტაბირების ტრანსფორმაციის მინიატურა."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "გრაფიკზე ანიმაციის მრუდისა და ხანგრძლივობის ჩვენება."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
 "გადმოათრიეთ სახელური, რათა დაინახოთ, ის, ზამბარის ფიზიკის გავლენით, უკან "
 "როგორ ბრუნდება."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "გაიტანეთ C, JavaScript, Python, Vala ან Rust-ის კოდის სახით."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "საწყისი ეკრანი"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "ანიმაციის გრაფიკი"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "ინტერაქტიული მინიატურა"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "კოდის გატანა"
 
@@ -162,7 +158,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "ნაგულისხმები პარამეტრების დაყენება"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "თემური დოღონაძე"
 
@@ -211,7 +207,7 @@ msgstr "მაქს: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "ხანგრძლივობა: %.0lf მწმ"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -220,8 +216,14 @@ msgid ""
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
+"დამპინგი განსაზღვრავს, რამხელაზე ირხევა ზამბარა. დამპინგის ფარდობა უფრო "
+"რეალური პარამეტრია, რომელიც იგივენაირად იქცევა სიმაგრისა და მასის მიუხედავად "
+"და მასთან მუშაობა, ძირითადად, უფრო ადვილია.\n"
+"\n"
+"თუ გნებავთ შემოიტანოთ მნიშვნელობები სხვა პროგრამიდან, რომელიც დამპინგს "
+"იყენებს, შეგიძლიათ, მასზე გადაერთოთ."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "დემპფინგის გამოყენება დემპფინგის კოეფიციენტის მაგიერ"
 
@@ -239,6 +241,9 @@ msgid ""
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr ""
+"რამხელაზე ქანაობს ზამბარა. დააყენეთ ის დანიშნულ მდებარეობაზე, რომ ზამბარამ "
+"რხევა რაც შეიძლება მალე შეწყვიტოს. დაბალი მნიშვნელობები ქმნიან რხევას, "
+"მაღალი კი შეანელებენ ზამბარას."
 
 #: src/properties-view.ui:39
 msgid "Damping Ratio"
@@ -254,6 +259,9 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
+"რამხელაზე ქანაობს ზამბარა. დააყენეთ ის მნიშვნელობაზე 1, რომ ზამბარამ რხევა "
+"რაც შეიძლება მალე შეწყვიტოს. დაბალი მნიშვნელობები ქმნიან რხევას, მაღალი კი "
+"შეანელებენ ზამბარას."
 
 #: src/properties-view.ui:58
 msgid "Mass"
@@ -340,3 +348,6 @@ msgstr "Elastic-ის შესახებ"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "დაკოპირდა გაცვლის ბაფერში"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
