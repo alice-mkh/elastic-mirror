@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
   <gresource prefix="/app/drey/Elastic">
+    <file preprocess="xml-stripblanks">icons/scalable/actions/info-outline-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-graph-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-run-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-interactive-symbolic.svg</file>

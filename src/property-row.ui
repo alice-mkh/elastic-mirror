@@ -28,7 +28,7 @@
         <child>
           <object class="GtkMenuButton">
             <property name="valign">center</property>
-            <property name="icon-name">dialog-information-symbolic</property>
+            <property name="icon-name">info-outline-symbolic</property>
             <property name="tooltip-text" bind-source="ElasticPropertyRow" bind-property="description-tooltip" bind-flags="sync-create"/>
             <property name="popover">
               <object class="GtkPopover">
