@@ -45,6 +45,22 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.5" date="2024-03-20">
+      <description>
+        <p>Visual refinements to match newer GNOME apps</p>
+        <p>Work around the bug with clipped information labels</p>
+        <p>New translations:</p>
+        <ul>
+          <li>British English</li>
+          <li>Friulian</li>
+          <li>Georgian</li>
+          <li>Greek</li>
+          <li>Hebrew</li>
+          <li>Romanian</li>
+          <li>Swedish</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.4" date="2023-09-21">
       <description>
         <p>Visual refinements to match newer GNOME apps</p>
