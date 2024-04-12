@@ -1,0 +1,346 @@
+# Hindi translation for elastic.
+# Copyright (C) 2024 elastic's COPYRIGHT HOLDER
+# This file is distributed under the same license as the elastic package.
+# Scrambled777 <weblate.scrambled777@simplelogin.com>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: elastic main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2024-03-20 10:43+0000\n"
+"PO-Revision-Date: 2024-03-29 23:40+0530\n"
+"Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Gtranslator 46.0\n"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.ui:6
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
+msgid "Design spring animations"
+msgstr "कमानी सजीवता डिज़ाइन करें"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:14
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;कमानी;सजीवता;अद्वैता;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+msgid "Use Damping"
+msgstr "अवमंदन का प्रयोग करें"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "क्या अवमंदन अनुपात के स्थान पर अवमंदन का उपयोग किया जाए।"
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "अंतिम भाषा"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "अंतिम चयनित भाषा."
+
+#: data/app.drey.Elastic.metainfo.xml.in:15
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr ""
+"Elastic libadwaita के साथ उपयोग करने के लिए कमानी भौतिकी-आधारित सजीवता को "
+"डिजाइन और निर्यात करने की अनुमति देता है।"
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Features:"
+msgstr "विशेषताएँ:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "अनुवाद, घूर्णन और स्केलिंग परिवर्तनों का पूर्वावलोकन करें।"
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "See the animation curve and duration on a graph."
+msgstr "लेखाचित्र पर सजीवता वक्र और अवधि देखें।"
+
+#: data/app.drey.Elastic.metainfo.xml.in:23
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr "इसे कमानी भौतिक के साथ वापस लौटते देखने के लिए हैंडल को खींचें।"
+
+#: data/app.drey.Elastic.metainfo.xml.in:24
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "C, जावास्क्रिप्ट, पायथन, वैला या रस्ट कोड निर्यात करें।"
+
+#: data/app.drey.Elastic.metainfo.xml.in:31
+msgid "Initial screen"
+msgstr "प्राथमिक स्क्रीन"
+
+#: data/app.drey.Elastic.metainfo.xml.in:35
+msgid "Animation graph"
+msgstr "सजीवता लेखाचित्र"
+
+#: data/app.drey.Elastic.metainfo.xml.in:39
+msgid "Interactive preview"
+msgstr "अंतर्क्रियात्मक पूर्वावलोकन"
+
+#: data/app.drey.Elastic.metainfo.xml.in:43
+msgid "Code export"
+msgstr "कोड निर्यात"
+
+#: src/gtk/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "जनरल"
+
+#: src/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "मेनू खोलें"
+
+#: src/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "प्राथमिकताएँ दिखाएँ"
+
+#: src/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "शॉर्टकट दिखाएँ"
+
+#: src/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Close Current Window"
+msgstr "वर्तमान विंडो बंद करें"
+
+#: src/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Quit App"
+msgstr "ऐप छोड़ें"
+
+#: src/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Editor"
+msgstr "संपादक"
+
+#: src/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Basic View"
+msgstr "मूल दृश्य"
+
+#: src/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Interactive View"
+msgstr "अंतर्क्रियात्मक दृश्य"
+
+#: src/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Run Animation"
+msgstr "सजीवता चलाएँ"
+
+#: src/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Toggle Graph"
+msgstr "लेखाचित्र टॉगल करें"
+
+#: src/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Copy Snippet"
+msgstr "टुकड़े कॉपी करें"
+
+#: src/gtk/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Reset to Defaults"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
+
+#: src/application.vala:45
+msgid "translator-credits"
+msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
+
+#: src/basic-view.ui:32
+msgid "Initial Velocity"
+msgstr "प्रारंभिक वेग"
+
+#: src/basic-view.ui:33
+msgid "Information about Initial Velocity"
+msgstr "प्रारंभिक वेग के बारे में जानकारी"
+
+#: src/basic-view.ui:34
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+"प्रारंभिक वेग अवधि बदले बिना सजीवता वक्र की शुरुआत को प्रभावित करता है। इशारों को "
+"सजीवता के साथ समाप्त करते समय, या इसे किसी भी दिशा में अधिक उछालने के लिए यह उपयोगी "
+"है।"
+
+#: src/basic-view.ui:60
+msgid "Toggle Graph"
+msgstr "लेखाचित्र टॉगल करें"
+
+#: src/basic-view.ui:72
+msgid "Run Animation"
+msgstr "सजीवता चलाएँ"
+
+#: src/export-view.ui:200
+msgid "_Copy Snippet"
+msgstr "टुकड़े कॉपी करें (_C)"
+
+#: src/graph-view.vala:97
+#, c-format
+msgid "Min: %.2lf"
+msgstr "न्यून: %.2lf"
+
+#: src/graph-view.vala:102
+#, c-format
+msgid "Max: %.2lf"
+msgstr "अधि: %.2lf"
+
+#: src/graph-view.vala:125
+#, c-format
+msgid "Duration: %.0lf ms"
+msgstr "अवधि: %.0lf ms"
+
+#: src/preferences-dialog.ui:10
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+"अवमंदन यह निर्धारित करती है कि स्प्रिंग कितना दोलन करता है। अवमंदन अनुपात एक अधिक "
+"सुविधाजनक मापदंड है जिसे द्रव्यमान और अकड़न की परवाह किए बिना उसी तरह व्यवहार करने के "
+"लिए समायोजित किया जाता है, और अधिकांश समय इसके साथ काम करना आसान होता है।\n"
+"\n"
+"यदि आपको किसी अन्य ढांचे से मूल्यों को आयात करने की आवश्यकता है जो अवमंदन का उपयोग करता "
+"है, तो आप इसके बजाय अवमंदन पर स्विच कर सकते हैं।"
+
+#: src/preferences-dialog.ui:16
+msgid "Prefer damping instead of damping ratio"
+msgstr "अवमंदन अनुपात के बजाय अवमंदन को प्राथमिकता दें"
+
+#: src/properties-view.ui:21
+msgid "Damping"
+msgstr "अवमंदन"
+
+#: src/properties-view.ui:22
+msgid "Information about Damping"
+msgstr "अवमंदन के बारे में जानकारी"
+
+#: src/properties-view.ui:23
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+"कमानी कितना कंपन करता है. कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
+"के लिए इसे चिह्नित मान पर निर्धारित करें, कंपन पैदा करने के लिए कम मान, कमानी को धीमा "
+"करने के लिए उच्च मान।"
+
+#: src/properties-view.ui:39
+msgid "Damping Ratio"
+msgstr "अवमंदन अनुपात"
+
+#: src/properties-view.ui:40
+msgid "Information about Damping Ratio"
+msgstr "अवमंदन अनुपात के बारे में जानकारी"
+
+#: src/properties-view.ui:41
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+"कमानी कितना कंपन करता है. कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
+"के लिए इसे 1 पर निर्धारित करें, कंपन पैदा करने के लिए कम मान, कमानी को धीमा करने के लिए "
+"उच्च मान।"
+
+#: src/properties-view.ui:58
+msgid "Mass"
+msgstr "द्रव्यमान"
+
+#: src/properties-view.ui:59
+msgid "Information about Mass"
+msgstr "द्रव्यमान के बारे में जानकारी"
+
+#: src/properties-view.ui:60
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+"संलग्न वस्तु का द्रव्यमान. द्रव्यमान जितना अधिक होगा, कमानी को रुकने में उतना ही अधिक "
+"समय लगेगा।"
+
+#: src/properties-view.ui:75
+msgid "Stiffness"
+msgstr "अकड़न"
+
+#: src/properties-view.ui:76
+msgid "Information about Stiffness"
+msgstr "अकड़न के बारे में जानकारी"
+
+#: src/properties-view.ui:77
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr "कमानी की अकड़न। अकड़न जितनी अधिक होगी, कमानी उतनी ही तेजी से सिकुड़ेगा।"
+
+#: src/properties-view.ui:92
+msgid "Epsilon"
+msgstr "एप्सिलॉन"
+
+#: src/properties-view.ui:93
+msgid "Information about Epsilon"
+msgstr "एप्सिलॉन के बारे में जानकारी"
+
+#: src/properties-view.ui:94
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+"निर्धारित करें कि अनुकरण कब बंद करना है। यह मान इतना बड़ा होना चाहिए कि सजीवता बहुत "
+"लंबे समय तक न चले, लेकिन इतना छोटा होना चाहिए कि अंत में कोई दृश्य उछाल न हो।"
+
+#: src/window.ui:21
+msgid "_Reset"
+msgstr "रीसेट (_R)"
+
+#: src/window.ui:22
+msgid "Reset to Defaults"
+msgstr "डिफ़ॉल्ट पर रीसेट"
+
+#: src/window.ui:33
+msgid "Main Menu"
+msgstr "मुख्य मेन्यू"
+
+#: src/window.ui:78
+msgid "Basic"
+msgstr "मूल"
+
+#: src/window.ui:88
+msgid "Interactive"
+msgstr "अंतर्क्रियात्मक"
+
+#: src/window.ui:131
+msgid "_Preferences"
+msgstr "प्राथमिकताएँ (_P)"
+
+#: src/window.ui:135
+msgid "_Keyboard Shortcuts"
+msgstr "कीबोर्ड शॉर्टकट (_K)"
+
+#: src/window.ui:139
+msgid "_About Elastic"
+msgstr "Elastic के बारे में (_A)"
+
+#: src/window.vala:71
+msgid "Copied to clipboard"
+msgstr "क्लिपबोर्ड पर कॉपी किया गया"
