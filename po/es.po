@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-03-09 22:55+0000\n"
-"PO-Revision-Date: 2024-04-14 21:29+0200\n"
+"POT-Creation-Date: 2024-04-15 10:07+0000\n"
+"PO-Revision-Date: 2024-04-19 22:40+0200\n"
 "Last-Translator: Julián Villodre <jvillodrede@gmail.com>\n"
 "Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
 "Language: es\n"
@@ -40,11 +40,11 @@ msgstr "spring;animación;animaciones;GNOME;GTK;Adwaita;"
 
 #: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
-msgstr "Usar Damping"
+msgstr "Usar amortiguación"
 
 #: data/app.drey.Elastic.gschema.xml:15
 msgid "Whether to use damping instead of damping ratio."
-msgstr "Si se debe usar damping en lugar del ratio de damping."
+msgstr "Si se debe usar amortiguación en lugar del ratio de amortiguación."
 
 #: data/app.drey.Elastic.gschema.xml:19
 msgid "Last Language"
@@ -76,7 +76,7 @@ msgstr "Vea la curva de la animación y su duración en un gráfico."
 
 #: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
-msgstr "Arrastre la manija para verla regresar con las físicas de spring."
+msgstr "Arrastre el controlador para verlo regresar con las físicas de spring."
 
 #: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
@@ -223,18 +223,25 @@ msgid ""
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
+"La amortiguación determina cuánto oscila el resorte. El ratio de "
+"amortiguación es un parámetro más conveniente ajustado para comportarse de "
+"la misma manera con independencia de la masa y la rigidez, y la mayoría de "
+"las veces es más fácil trabajar con él.\n"
+"\n"
+"Si necesita importar valores de otro marco que use amortiguación, puede "
+"cambiar a la amortiguación."
 
 #: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
-msgstr ""
+msgstr "Preferir amortiguación en lugar del ratio de amortiguación"
 
 #: src/properties-view.ui:21
 msgid "Damping"
-msgstr "Damping"
+msgstr "Amortiguación"
 
 #: src/properties-view.ui:22
 msgid "Information about Damping"
-msgstr ""
+msgstr "Información sobre la amortiguación"
 
 #: src/properties-view.ui:23
 msgid ""
@@ -242,14 +249,17 @@ msgid ""
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr ""
+"Cuánto oscila el resorte. Establézcalo al valor marcado para que el resorte "
+"repose lo antes posible sin oscilación, valores más bajos para crear "
+"oscilación, valores más altos para ralentizar el resorte."
 
 #: src/properties-view.ui:39
 msgid "Damping Ratio"
-msgstr ""
+msgstr "Ratio de amortiguación"
 
 #: src/properties-view.ui:40
 msgid "Information about Damping Ratio"
-msgstr ""
+msgstr "Información sobre el ratio de amortiguación"
 
 #: src/properties-view.ui:41
 msgid ""
@@ -257,34 +267,41 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
+"Cuánto oscila el resorte. Establézcalo en 1 para que el resorte repose lo "
+"antes posible sin oscilación, valores más bajos para crear oscilación, "
+"valores más altos para ralentizar el resorte."
 
 #: src/properties-view.ui:58
 msgid "Mass"
-msgstr ""
+msgstr "Masa"
 
 #: src/properties-view.ui:59
 msgid "Information about Mass"
-msgstr ""
+msgstr "Información sobre la masa"
 
 #: src/properties-view.ui:60
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
+"La masa del objeto adjunto. Cuanto mayor es la masa, más tarda el resorte en "
+"detenerse."
 
 #: src/properties-view.ui:75
 msgid "Stiffness"
-msgstr ""
+msgstr "Rigidez"
 
 #: src/properties-view.ui:76
 msgid "Information about Stiffness"
-msgstr ""
+msgstr "Información sobre la rigidez"
 
 #: src/properties-view.ui:77
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
+"La rigidez del resorte. Cuanto mayor es la rigidez, más rápido se contrae el "
+"resorte."
 
 #: src/properties-view.ui:92
 msgid "Epsilon"
@@ -292,7 +309,7 @@ msgstr "Epsilon"
 
 #: src/properties-view.ui:93
 msgid "Information about Epsilon"
-msgstr ""
+msgstr "Información sobre Epsilon"
 
 #: src/properties-view.ui:94
 msgid ""
@@ -300,6 +317,9 @@ msgid ""
 "that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
+"Determina cuándo detener la simulación. Este valor debe ser lo "
+"suficientemente grande como para que la animación no dure demasiado, pero lo "
+"suficientemente pequeño como para que no haya un salto visible al final."
 
 #: src/window.ui:21
 msgid "_Reset"
