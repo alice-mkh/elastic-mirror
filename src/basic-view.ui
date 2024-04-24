@@ -30,7 +30,7 @@
             <child>
               <object class="ElasticPropertyRow" id="velocity_row">
                 <property name="title" translatable="yes">Initial Velocity</property>
-                <property name="description-tooltip" translatable="yes">Information about Initial Velocity</property>
+                <property name="description-tooltip" translatable="yes">Information About Initial Velocity</property>
                 <property name="description" translatable="yes">Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.</property>
                 <property name="hexpand">True</property>
                 <property name="digits">1</property>
