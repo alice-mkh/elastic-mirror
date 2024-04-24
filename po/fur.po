@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-01-16 04:33+0000\n"
-"PO-Revision-Date: 2024-01-26 16:51+0100\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-24 18:55+0200\n"
 "Last-Translator: \n"
 "Language-Team: Friulian <fur@li.org>\n"
 "Language: fur\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Dissegne animazions a suste"
 
@@ -31,7 +31,7 @@ msgstr "Dissegne animazions a suste"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "suste;animazion;animazions;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "Dopre smuartiment"
 
@@ -47,11 +47,7 @@ msgstr "Ultime lenghe"
 msgid "Last selected language."
 msgstr "Ultime lenghe selezionade."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -59,40 +55,40 @@ msgstr ""
 "Elastic al permet di dissegnâ e espuartâ animazions basadis su la fisiche "
 "des sustis, par doprâlis cun libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Funzionalitâts:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "Anteprime di traslazion, rotazion e trasformazions di scjale."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Viôt la curve di animazion e durade suntun grafich."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
 "Strissine une mantie par viodile torna inadûr cu la fisiche des sustis."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Espuarte codiç C, JavaScript, Python, Vala o Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "Schermade iniziâl"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "Grafic de animazion"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "Anteprime interative"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "Esportazion codiç"
 
@@ -161,7 +157,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Ristabilìs ai predefinîts"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "Fabio Tomat <f.t.public@gmail.com>, 2024"
 
@@ -170,7 +166,7 @@ msgid "Initial Velocity"
 msgstr "Velocitât iniziâl"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Informazions su la velocitât iniziâl"
 
 #: src/basic-view.ui:34
@@ -210,7 +206,7 @@ msgstr "Max: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Durade: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -227,7 +223,7 @@ msgstr ""
 "Se ti covente impuartâ valôrs di un altri ambient di lavôr che al dopre i "
 "smuartiments, al è pussibil passâ invezit ai smuartiments."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "Preferìs il smuartiment invezit che il tas di smuartiment"
 
@@ -236,7 +232,7 @@ msgid "Damping"
 msgstr "Smuartiment"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Informazions sul smuartiment"
 
 #: src/properties-view.ui:23
@@ -254,7 +250,7 @@ msgid "Damping Ratio"
 msgstr "Tas di smuartiment"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Informazions sul tas di smuartiment"
 
 #: src/properties-view.ui:41
@@ -272,7 +268,7 @@ msgid "Mass"
 msgstr "Masse"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Informazions su la masse"
 
 #: src/properties-view.ui:60
@@ -288,7 +284,7 @@ msgid "Stiffness"
 msgstr "Rigjiditât"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "Informazions su la rigjiditât"
 
 #: src/properties-view.ui:77
@@ -304,7 +300,7 @@ msgid "Epsilon"
 msgstr "Epsilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Informazions sul Epsilon"
 
 #: src/properties-view.ui:94
@@ -352,3 +348,6 @@ msgstr "_Informazions su Elastic"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "Copiât intes notis"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
