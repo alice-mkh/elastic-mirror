@@ -3,28 +3,29 @@
 # This file is distributed under the same license as the Elastic package.
 # Philipp Kiemle <philipp.kiemle@gmail.com>, 2023.
 # Tim Sabsch <tim@sabsch.com>, 2023.
+# Jürgen Benvenuti <gastornis@posteo.org>, 2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-27 15:14+0000\n"
-"PO-Revision-Date: 2023-08-29 16:21+0200\n"
-"Last-Translator: Philipp Kiemle <philipp.kiemle@gmail.com>\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-25 09:49+0200\n"
+"Last-Translator: Jürgen Benvenuti <gastornis@posteo.org>\n"
 "Language-Team: German <gnome-de@gnome.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Sprungfeder-Animationen entwerfen"
 
@@ -33,7 +34,7 @@ msgstr "Sprungfeder-Animationen entwerfen"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;Feder;Sprungfeder;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "Dämpfung verwenden"
 
@@ -51,11 +52,7 @@ msgstr "Letzte Sprache"
 msgid "Last selected language."
 msgstr "Zuletzt ausgewählte Sprache."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -63,43 +60,43 @@ msgstr ""
 "Elastic ermöglicht das Entwerfen und Exportieren von auf Physik basierenden "
 "Sprungfeder-Animationen zur Verwendung mit libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Funktionen:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr ""
 "Translations-, Rotations- und Skalierungstransformationen als Vorschau "
 "erhalten."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Die Kurve und Dauer der Animation in einem Diagramm darstellen."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
 "Einen Griff ziehen, um zu sehen, wie er mit der Physik einer Sprungfeder "
 "zurückkehrt."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Als C-, JavaScript-, Python-, Vala- oder Rust-Code exportieren."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "Ausgangsansicht"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "Animationsdiagramm"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "Interaktive Vorschau"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "Code-Export"
 
@@ -168,31 +165,32 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Auf Vorgaben zurücksetzen"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr ""
 "Philipp Kiemle <philipp.kiemle@gmail.com>\n"
 "Tim Sabsch <tim@sabsch.com>\n"
-"Christian Kirbach <christian.kirbach@gmail.com>"
+"Christian Kirbach <christian.kirbach@gmail.com>\n"
+"Jürgen Benvenuti <gastornis@posteo.org>"
 
 #: src/basic-view.ui:32
 msgid "Initial Velocity"
 msgstr "Anfangsgeschwindigkeit"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Informationen zur Ausgangsgeschwindigkeit"
 
 #: src/basic-view.ui:34
 msgid ""
-"Initial velocity affects the beginning of the animation curve without changing "
-"duration. This is useful when finishing gestures with an animation, or to make "
-"it bounce more in either direction."
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
 msgstr ""
 "Die Anfangsgeschwindigkeit beeinflusst den Beginn der Animationskurve, ohne "
 "deren Dauer zu verändern. Dies ist nützlich, wenn Gesten mit einer Animation "
-"abgeschlossen werden, oder um sie mehr in eine der beiden Richtungen springen "
-"zu lassen."
+"abgeschlossen werden, oder um sie mehr in eine der beiden Richtungen "
+"springen zu lassen."
 
 #: src/basic-view.ui:60
 msgid "Toggle Graph"
@@ -221,24 +219,24 @@ msgstr "Max: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Dauer: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
 "stiffness, and most of the time it’s easier to work with.\n"
 "\n"
-"If you need to import values from another framework that uses damping, you can "
-"switch to damping instead."
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
 msgstr ""
-"Die Dämpfung bestimmt, wie stark die Feder oszilliert. Das Dämpfungsverhältnis "
-"ist ein praktischerer Parameter, der so eingestellt ist, dass er sich "
-"unabhängig von Masse und Steifigkeit gleich verhält, und mit dem man in den "
-"meisten Fällen leichter arbeiten kann.\n"
+"Die Dämpfung bestimmt, wie stark die Feder oszilliert. Das "
+"Dämpfungsverhältnis ist ein praktischerer Parameter, der so eingestellt ist, "
+"dass er sich unabhängig von Masse und Steifigkeit gleich verhält, und mit "
+"dem man in den meisten Fällen leichter arbeiten kann.\n"
 "\n"
 "Wenn Sie Werte aus einem anderen Framework importieren müssen, das Dämpfung "
 "verwendet, können Sie stattdessen zur Dämpfung wechseln."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "Dämpfung statt Dämpfungsverhältnis bevorzugen"
 
@@ -247,25 +245,25 @@ msgid "Damping"
 msgstr "Dämpfung"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Informationen zur Dämpfung"
 
 #: src/properties-view.ui:23
 msgid ""
-"How much the spring oscillates. Set it to the marked value to bring the spring "
-"to rest as soon as possible with no oscillation, lower values to create "
-"oscillation, higher values to slow the spring down."
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
 msgstr ""
 "Wie stark die Feder oszilliert. Stellen Sie den markierten Wert ein, um die "
-"Feder so schnell wie möglich ohne Oszillation zur Ruhe zu bringen. Niedrigere "
-"Werte erzeugen Schwingungen, höhere Werte bremsen die Feder ab."
+"Feder so schnell wie möglich ohne Oszillation zur Ruhe zu bringen. "
+"Niedrigere Werte erzeugen Schwingungen, höhere Werte bremsen die Feder ab."
 
 #: src/properties-view.ui:39
 msgid "Damping Ratio"
 msgstr "Dämpfungsverhältnis"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Informationen zum Dämpfungsverhältnis"
 
 #: src/properties-view.ui:41
@@ -283,13 +281,13 @@ msgid "Mass"
 msgstr "Masse"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Informationen zur Masse"
 
 #: src/properties-view.ui:60
 msgid ""
-"The mass of the attached object. The higher the mass is, the longer the spring "
-"takes to stop."
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
 msgstr ""
 "Die Masse des angehängten Objekts. Je größer die Masse ist, desto länger "
 "braucht die Feder, um anzuhalten."
@@ -299,7 +297,7 @@ msgid "Stiffness"
 msgstr "Steifigkeit"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "Informationen zur Steifigkeit"
 
 #: src/properties-view.ui:77
@@ -307,26 +305,26 @@ msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
-"Die Steifigkeit der Feder. Je höher die Steifigkeit ist, desto schneller zieht "
-"sich die Feder zusammen."
+"Die Steifigkeit der Feder. Je höher die Steifigkeit ist, desto schneller "
+"zieht sich die Feder zusammen."
 
 #: src/properties-view.ui:92
 msgid "Epsilon"
 msgstr "Epsilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Informationen zu Epsilon"
 
 #: src/properties-view.ui:94
 msgid ""
-"Determines when to stop the simulation. This value should be large enough that "
-"the animation doesn’t last too long, but small enough that there’s no visible "
-"jump at the end."
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
 msgstr ""
-"Legt fest, wann die Simulation angehalten werden soll. Dieser Wert sollte groß "
-"genug sein, damit die Animation nicht zu lange dauert, aber klein genug, damit "
-"es am Ende keinen sichtbaren Sprung gibt."
+"Legt fest, wann die Simulation angehalten werden soll. Dieser Wert sollte "
+"groß genug sein, damit die Animation nicht zu lange dauert, aber klein "
+"genug, damit es am Ende keinen sichtbaren Sprung gibt."
 
 #: src/window.ui:21
 msgid "_Reset"
@@ -363,3 +361,6 @@ msgstr "_Info zu Elastic"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "In Zwischenablage kopiert"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
