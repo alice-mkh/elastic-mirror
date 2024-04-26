@@ -1,29 +1,30 @@
 # Hebrew translation for elastic.
 # Copyright (C) 2023 elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
-# Yaron Shahrabani <sh.yaron@gmail.com>, 2023.
+# Yaron Shahrabani <sh.yaron@gmail.com>, 2023-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-11-07 02:36+0000\n"
-"PO-Revision-Date: 2023-12-07 11:22+0200\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-26 10:33+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: Hebrew <he@li.org>\n"
+"Language-Team: Hebrew <heb-bugzap@hamakor.org.il>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.1\n"
+"Plural-Forms: ‪nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
+"n % 10 == 0) ? 2 : 3));\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "אלסטיק"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "עיצוב הנפשות קפיצים"
 
@@ -32,7 +33,7 @@ msgstr "עיצוב הנפשות קפיצים"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "קפיץ;הנפשה;הנפשות;GNOME;גנום;אדוויטה;Adwaita;GTK;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "להשתמש בריסון"
 
@@ -48,11 +49,7 @@ msgstr "שפה אחרונה"
 msgid "Last selected language."
 msgstr "השפה האחרונה שנבחרה."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "אליס מיכאילנקו"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -60,39 +57,39 @@ msgstr ""
 "אלסטיק מאפשר לעצב ולייצר הנפשות שמבוססות על פיזיקה של קפיצים לשימוש "
 "ב־libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "יכולות:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "הצגה מקדימה של תרגום, הטיה והתמרת קנה מידה."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "הצגת עקומת הנפשה ומשך זמן בתרשים."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr "יש לגרור את הידית כדי לראות אותו חוזר עם פיזיקת קפיצים."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "ייצוא קוד ב־C,‏ JavaScript,‏ Python,‏ Vala או Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "מסך ראשוני"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "תרשים הנפשה"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "תצוגה מקדימה אינטראקטיבית"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "ייצוא קוד"
 
@@ -161,7 +158,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "איפוס לברירות מחדל"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "ירון שהרבני <sh.yaron@gmail.com>"
 
@@ -170,7 +167,7 @@ msgid "Initial Velocity"
 msgstr "מהירות התחלתית"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "מידע על מהירות התחלתית"
 
 #: src/basic-view.ui:34
@@ -209,7 +206,7 @@ msgstr "מרבי: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "משך: %.0lf מ״ש"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -223,7 +220,7 @@ msgstr ""
 "\n"
 "אם צריך לייבא ערכים מתשתית אחרת שמשתמשת בריסון, אפשר להחליף לריסון במקום."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "להעדיף ריסון על יחס ריסון"
 
@@ -232,7 +229,7 @@ msgid "Damping"
 msgstr "ריסון"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "מידע על ריסון"
 
 #: src/properties-view.ui:23
@@ -250,7 +247,7 @@ msgid "Damping Ratio"
 msgstr "יחס ריסון"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "מידע על יחס ריסון"
 
 #: src/properties-view.ui:41
@@ -268,7 +265,7 @@ msgid "Mass"
 msgstr "מסה"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "מידע על מסה"
 
 #: src/properties-view.ui:60
@@ -283,7 +280,7 @@ msgid "Stiffness"
 msgstr "קשיחות"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "מידע על קשיחות"
 
 #: src/properties-view.ui:77
@@ -297,7 +294,7 @@ msgid "Epsilon"
 msgstr "אפסילון"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "מידע על אפסילון"
 
 #: src/properties-view.ui:94
@@ -344,3 +341,6 @@ msgstr "_על אלסטיק"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "הועתק ללוח הגזירים"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "אליס מיכאילנקו"
