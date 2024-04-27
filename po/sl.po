@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-16 17:48+0000\n"
-"PO-Revision-Date: 2023-08-29 00:00+0200\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-27 16:24+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -21,12 +21,12 @@ msgstr ""
 "X-Poedit-SourceCharset: utf-8\n"
 "X-Generator: Poedit 2.2.1\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastika"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Oblikujte animacije vzmeti"
 
@@ -35,7 +35,7 @@ msgstr "Oblikujte animacije vzmeti"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "vzmt;animacija;animacije;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "Uporabi dušenje"
 
@@ -51,11 +51,7 @@ msgstr "Zadnji jezik"
 msgid "Last selected language."
 msgstr "Zadnji izbrani jezik."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -63,39 +59,39 @@ msgstr ""
 "Elastika omogoča oblikovanje in izvoz animacij vzmeti na osnovi fizike za "
 "uporabo z libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Zmožnosti:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "Predogled transformacij translacije, vrtenja in spreminjanja merila."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Oglejte si krivuljo animacije in trajanje na grafu."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr "Povlecite ročico, da se vrne nazaj s fizikalnimi pravili vzmeti."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Izvozite kodo C, JavaScript, Python, Vala ali Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "Začetni zaslon"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "Graf animacije"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "Interaktivni predogled"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "Izvoz kode"
 
@@ -164,7 +160,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Obnovi na privzeto"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "Martin Srebotnjak <miles@filmsi.net>"
 
@@ -173,7 +169,7 @@ msgid "Initial Velocity"
 msgstr "Začetna hitrost"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Informacije o začetni hitrosti"
 
 #: src/basic-view.ui:34
@@ -213,7 +209,7 @@ msgstr "Najv.: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Trajanje: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -229,7 +225,7 @@ msgstr ""
 "Če morate uvoziti vrednosti iz drugega ogrodja, ki uporablja dušenje, lahko "
 "namesto tega preklopite na dušenje."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "Prednost ima dušenje, ne faktor dušenja"
 
@@ -238,7 +234,7 @@ msgid "Damping"
 msgstr "Dušenje"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Informacije o dušenju"
 
 #: src/properties-view.ui:23
@@ -256,7 +252,7 @@ msgid "Damping Ratio"
 msgstr "Faktor dušenja"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Informacije o faktorju dušenja"
 
 #: src/properties-view.ui:41
@@ -274,7 +270,7 @@ msgid "Mass"
 msgstr "Masa"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Informacije o masi"
 
 #: src/properties-view.ui:60
@@ -288,7 +284,7 @@ msgid "Stiffness"
 msgstr "Togost"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "Informacije o togosti"
 
 #: src/properties-view.ui:77
@@ -302,7 +298,7 @@ msgid "Epsilon"
 msgstr "Epsilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Informacije o Epsilonu"
 
 #: src/properties-view.ui:94
