@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-15 10:07+0000\n"
-"PO-Revision-Date: 2024-04-19 22:40+0200\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-29 19:25+0200\n"
 "Last-Translator: Julián Villodre <jvillodrede@gmail.com>\n"
 "Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
 "Language: es\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"X-Generator: Gtranslator 46.0\n"
+"X-Generator: Gtranslator 46.1\n"
 "X-DL-Lang: es\n"
 "X-DL-Module: \n"
 "X-DL-Branch: \n"
@@ -174,7 +174,7 @@ msgid "Initial Velocity"
 msgstr "Velocidad inicial"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Información sobre la velocidad inicial"
 
 #: src/basic-view.ui:34
@@ -240,7 +240,7 @@ msgid "Damping"
 msgstr "Amortiguación"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Información sobre la amortiguación"
 
 #: src/properties-view.ui:23
@@ -258,7 +258,7 @@ msgid "Damping Ratio"
 msgstr "Ratio de amortiguación"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Información sobre el ratio de amortiguación"
 
 #: src/properties-view.ui:41
@@ -276,7 +276,7 @@ msgid "Mass"
 msgstr "Masa"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Información sobre la masa"
 
 #: src/properties-view.ui:60
@@ -292,7 +292,7 @@ msgid "Stiffness"
 msgstr "Rigidez"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "Información sobre la rigidez"
 
 #: src/properties-view.ui:77
@@ -308,7 +308,7 @@ msgid "Epsilon"
 msgstr "Epsilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Información sobre Epsilon"
 
 #: src/properties-view.ui:94
