@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-03-20 10:43+0000\n"
-"PO-Revision-Date: 2024-03-29 23:40+0530\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-04-24 20:54+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi\n"
 "Language: hi\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 46.0\n"
+"X-Generator: Gtranslator 46.1\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
@@ -30,7 +30,7 @@ msgstr "कमानी सजीवता डिज़ाइन करें"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:14
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr "spring;animation;animations;GNOME;GTK;Adwaita;कमानी;सजीवता;अद्वैता;"
+msgstr "spring;सजीवता;GNOME;GTK;Adwaita;"
 
 #: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
@@ -46,7 +46,7 @@ msgstr "अंतिम भाषा"
 
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
-msgstr "अंतिम चयनित भाषा."
+msgstr "अंतिम चयनित भाषा।"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -58,7 +58,7 @@ msgstr ""
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
-msgstr "विशेषताएँ:"
+msgstr "विशेषताएं:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
@@ -95,7 +95,7 @@ msgstr "कोड निर्यात"
 #: src/gtk/help-overlay.ui:12
 msgctxt "shortcut window"
 msgid "General"
-msgstr "जनरल"
+msgstr "सामान्य"
 
 #: src/gtk/help-overlay.ui:15
 msgctxt "shortcut window"
@@ -105,12 +105,12 @@ msgstr "मेनू खोलें"
 #: src/gtk/help-overlay.ui:21
 msgctxt "shortcut window"
 msgid "Show Preferences"
-msgstr "प्राथमिकताएँ दिखाएँ"
+msgstr "प्राथमिकताएं दिखाएं"
 
 #: src/gtk/help-overlay.ui:27
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr "शॉर्टकट दिखाएँ"
+msgstr "शॉर्टकट दिखाएं"
 
 #: src/gtk/help-overlay.ui:33
 msgctxt "shortcut window"
@@ -140,7 +140,7 @@ msgstr "अंतर्क्रियात्मक दृश्य"
 #: src/gtk/help-overlay.ui:62
 msgctxt "shortcut window"
 msgid "Run Animation"
-msgstr "सजीवता चलाएँ"
+msgstr "सजीवता चलाएं"
 
 #: src/gtk/help-overlay.ui:68
 msgctxt "shortcut window"
@@ -155,7 +155,7 @@ msgstr "टुकड़े कॉपी करें"
 #: src/gtk/help-overlay.ui:80
 msgctxt "shortcut window"
 msgid "Reset to Defaults"
-msgstr "डिफ़ॉल्ट पर रीसेट करें"
+msgstr "तयशुदा पर रीसेट करें"
 
 #: src/application.vala:45
 msgid "translator-credits"
@@ -166,7 +166,7 @@ msgid "Initial Velocity"
 msgstr "प्रारंभिक वेग"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "प्रारंभिक वेग के बारे में जानकारी"
 
 #: src/basic-view.ui:34
@@ -185,7 +185,7 @@ msgstr "लेखाचित्र टॉगल करें"
 
 #: src/basic-view.ui:72
 msgid "Run Animation"
-msgstr "सजीवता चलाएँ"
+msgstr "सजीवता चलाएं"
 
 #: src/export-view.ui:200
 msgid "_Copy Snippet"
@@ -231,7 +231,7 @@ msgid "Damping"
 msgstr "अवमंदन"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "अवमंदन के बारे में जानकारी"
 
 #: src/properties-view.ui:23
@@ -240,7 +240,7 @@ msgid ""
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr ""
-"कमानी कितना कंपन करता है. कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
+"कमानी कितना कंपन करता है। कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
 "के लिए इसे चिह्नित मान पर निर्धारित करें, कंपन पैदा करने के लिए कम मान, कमानी को धीमा "
 "करने के लिए उच्च मान।"
 
@@ -249,7 +249,7 @@ msgid "Damping Ratio"
 msgstr "अवमंदन अनुपात"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "अवमंदन अनुपात के बारे में जानकारी"
 
 #: src/properties-view.ui:41
@@ -258,7 +258,7 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"कमानी कितना कंपन करता है. कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
+"कमानी कितना कंपन करता है। कमानी को बिना किसी कंपन के यथाशीघ्र आराम की स्थिति में लाने "
 "के लिए इसे 1 पर निर्धारित करें, कंपन पैदा करने के लिए कम मान, कमानी को धीमा करने के लिए "
 "उच्च मान।"
 
@@ -267,7 +267,7 @@ msgid "Mass"
 msgstr "द्रव्यमान"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "द्रव्यमान के बारे में जानकारी"
 
 #: src/properties-view.ui:60
@@ -275,7 +275,7 @@ msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
-"संलग्न वस्तु का द्रव्यमान. द्रव्यमान जितना अधिक होगा, कमानी को रुकने में उतना ही अधिक "
+"संलग्न वस्तु का द्रव्यमान। द्रव्यमान जितना अधिक होगा, कमानी को रुकने में उतना ही अधिक "
 "समय लगेगा।"
 
 #: src/properties-view.ui:75
@@ -283,7 +283,7 @@ msgid "Stiffness"
 msgstr "अकड़न"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "अकड़न के बारे में जानकारी"
 
 #: src/properties-view.ui:77
@@ -297,7 +297,7 @@ msgid "Epsilon"
 msgstr "एप्सिलॉन"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "एप्सिलॉन के बारे में जानकारी"
 
 #: src/properties-view.ui:94
@@ -315,11 +315,11 @@ msgstr "रीसेट (_R)"
 
 #: src/window.ui:22
 msgid "Reset to Defaults"
-msgstr "डिफ़ॉल्ट पर रीसेट"
+msgstr "तयशुदा पर रीसेट"
 
 #: src/window.ui:33
 msgid "Main Menu"
-msgstr "मुख्य मेन्यू"
+msgstr "मुख्य मेनू"
 
 #: src/window.ui:78
 msgid "Basic"
@@ -331,7 +331,7 @@ msgstr "अंतर्क्रियात्मक"
 
 #: src/window.ui:131
 msgid "_Preferences"
-msgstr "प्राथमिकताएँ (_P)"
+msgstr "प्राथमिकताएं (_P)"
 
 #: src/window.ui:135
 msgid "_Keyboard Shortcuts"
