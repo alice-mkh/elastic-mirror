@@ -1,14 +1,14 @@
 # Portuguese translation for Elastic.
 # Copyright (C) 2023 Elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Elastic package.
-# Hugo Carvalho <hugokarvalho@hotmail.com>, 2023.
+# Hugo Carvalho <hugokarvalho@hotmail.com>, 2023, 2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-09 22:40+0000\n"
-"PO-Revision-Date: 2023-08-14 15:56+0100\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-05-18 11:45+0100\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <pt@li.org>\n"
 "Language: pt\n"
@@ -16,14 +16,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.4.4\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elástico"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Projeta animações da mola"
 
@@ -32,7 +32,7 @@ msgstr "Projeta animações da mola"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "mola;animação;animações;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "Usar amortecimento"
 
@@ -48,11 +48,7 @@ msgstr "Última linguagem"
 msgid "Last selected language."
 msgstr "Última linguagem selecionada."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -60,39 +56,39 @@ msgstr ""
 "O Elástico permite projetar e exportar animações baseadas na física da mola "
 "para usar com o libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Funcionalidades:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "Pré-visualização da tradução, rotação e transformações em escala."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Ver a curva de animação e duração num gráfico."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr "Arrastar uma ponta para a ver regressar com a física da mola."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Exportar código C, JavaScript, Python, Vala ou Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "Ecrã inicial"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "Gráfico de animação"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "Pré-visualização interativa"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "Exportação de código"
 
@@ -161,7 +157,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Repor predefinições"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "Hugo Carvalho <hugokarvalho@hotmail.com>"
 
@@ -170,7 +166,7 @@ msgid "Initial Velocity"
 msgstr "Velocidade inicial"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Informação sobre Velocidade inicial"
 
 #: src/basic-view.ui:34
@@ -210,7 +206,7 @@ msgstr "Máx: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Duração: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -227,7 +223,7 @@ msgstr ""
 "Se precisar de importar valores de outra estrutura que utilize "
 "amortecimento, pode mudar para amortecimento em vez disso."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "Preferir o amortecimento em vez da taxa de amortecimento"
 
@@ -236,7 +232,7 @@ msgid "Damping"
 msgstr "Amortecimento"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Informação sobre o Amortecimento"
 
 #: src/properties-view.ui:23
@@ -254,7 +250,7 @@ msgid "Damping Ratio"
 msgstr "Taxa de amortecimento"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Informação sobre a Taxa de amortecimento"
 
 #: src/properties-view.ui:41
@@ -272,7 +268,7 @@ msgid "Mass"
 msgstr "Massa"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Informação sobre a Massa"
 
 #: src/properties-view.ui:60
@@ -288,8 +284,8 @@ msgid "Stiffness"
 msgstr "Rigidez"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
-msgstr "Informações sobre a Rigidez"
+msgid "Information About Stiffness"
+msgstr "Informação sobre a Rigidez"
 
 #: src/properties-view.ui:77
 msgid ""
@@ -304,7 +300,7 @@ msgid "Epsilon"
 msgstr "Épsilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Informação sobre o Épsilon"
 
 #: src/properties-view.ui:94
@@ -352,3 +348,6 @@ msgstr "_Acerca do Elástico"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "Copiado para a área de transferência"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
