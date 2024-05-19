@@ -2,29 +2,29 @@
 # Copyright (C) 2023 elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
 # Luming Zh <lumingzh@qq.com>, 2023.
-# lumingzh <lumingzh@qq.com>, 2023.
+# lumingzh <lumingzh@qq.com>, 2023-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-09-12 05:51+0000\n"
-"PO-Revision-Date: 2023-09-15 10:27+0800\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-05-19 20:15+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
-"Language-Team: Chinese - China <i18n-zh@googlegroups.com>\n"
+"Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0\n"
-"X-Generator: Gtranslator 42.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Gtranslator 46.1\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "设计弹簧动画"
 
@@ -33,7 +33,7 @@ msgstr "设计弹簧动画"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;弹簧;跳跃;动画;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "使用阻尼"
 
@@ -49,49 +49,45 @@ msgstr "上次语言"
 msgid "Last selected language."
 msgstr "上次选择的语言。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
 msgstr "Elastic 允许设计和导出基于物理的弹簧动画以配合 libadwaita 使用。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "特性："
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "预览平移、旋转和缩放变换。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "在图表上查看动画曲线和时长。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr "拖拽手柄来查看基于弹簧物理的回弹。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "导出 C、JavaScript、Python、Vala 或 Rust 代码。"
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "初始屏幕"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "动画图表"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "交互预览"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "代码导出"
 
@@ -160,7 +156,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "重置为默认值"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "lumingzh <lumingzh@qq.com>"
 
@@ -169,7 +165,7 @@ msgid "Initial Velocity"
 msgstr "初始速率"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "关于初始速率的信息"
 
 #: src/basic-view.ui:34
@@ -208,7 +204,7 @@ msgstr "最大：%.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "时长：%.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -222,7 +218,7 @@ msgstr ""
 "\n"
 "如果您需要从另一个使用阻尼的框架导入数值，您可以相应的切换为阻尼。"
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "首选阻尼而不是阻尼比"
 
@@ -231,7 +227,7 @@ msgid "Damping"
 msgstr "阻尼"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "关于阻尼的信息"
 
 #: src/properties-view.ui:23
@@ -248,7 +244,7 @@ msgid "Damping Ratio"
 msgstr "阻尼比"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "关于阻尼比的信息"
 
 #: src/properties-view.ui:41
@@ -265,7 +261,7 @@ msgid "Mass"
 msgstr "质量"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "关于质量的信息"
 
 #: src/properties-view.ui:60
@@ -279,7 +275,7 @@ msgid "Stiffness"
 msgstr "刚性"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "关于刚性的信息"
 
 #: src/properties-view.ui:77
@@ -293,7 +289,7 @@ msgid "Epsilon"
 msgstr "伊普西隆"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "关于伊普西隆的信息"
 
 #: src/properties-view.ui:94
@@ -340,3 +336,6 @@ msgstr "关于 Elastic(_A)"
 #: src/window.vala:71
 msgid "Copied to clipboard"
 msgstr "已复制到剪贴板"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
