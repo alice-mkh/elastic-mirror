@@ -1,14 +1,14 @@
 # Hungarian translation for Elastic.
-# Copyright (C) 2023 Free Software Foundation, Inc.
+# Copyright (C) 2023, 2024 Free Software Foundation, Inc.
 # This file is distributed under the same license as the Elastic package.
 #
-# Balázs Úr <ur.balazs at fsf dot hu>, 2023.
+# Balázs Úr <ur.balazs at fsf dot hu>, 2023, 2024.
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-08-16 17:48+0000\n"
-"PO-Revision-Date: 2023-09-05 19:00+0200\n"
+"POT-Creation-Date: 2024-04-24 11:21+0000\n"
+"PO-Revision-Date: 2024-05-19 11:45+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -16,14 +16,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 23.08.4\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
 msgid "Elastic"
 msgstr "Rugó"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Rugós animációk tervezése"
 
@@ -32,7 +32,7 @@ msgstr "Rugós animációk tervezése"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "rugó;animáció;animációk;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
 msgstr "Csillapítás használata"
 
@@ -48,11 +48,7 @@ msgstr "Utolsó nyelv"
 msgid "Last selected language."
 msgstr "Utoljára kiválasztott nyelv."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -60,39 +56,39 @@ msgstr ""
 "A Rugó lehetővé teszi a rugós fizika alapú animációk tervezését és "
 "exportálását a libadwaita használatával."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Funkciók:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr "Transzformációk fordításának, forgatásának és méretezésének előnézete."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Az animációs görbe és időtartam megtekintése egy grafikonon."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr "Egy fogantyút húzva láthatja, ahogy a rugós fizikával visszatér."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "C, JavaScript, Python, Vala vagy Rust kód exportálása."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
 msgstr "Kezdőképernyő"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
 msgstr "Animációs grafikon"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
 msgstr "Interaktív előnézet"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
 msgstr "Kódexportálás"
 
@@ -161,7 +157,7 @@ msgctxt "shortcut window"
 msgid "Reset to Defaults"
 msgstr "Visszaállítás az alapértékekre"
 
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "Úr Balázs <ur dot balazs at fsf dot hu>, 2023."
 
@@ -170,7 +166,8 @@ msgid "Initial Velocity"
 msgstr "Kezdeti sebesség"
 
 #: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
+#| msgid "Information about Initial Velocity"
+msgid "Information About Initial Velocity"
 msgstr "Információ a kezdeti sebességről"
 
 #: src/basic-view.ui:34
@@ -210,7 +207,7 @@ msgstr "Legnagyobb: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Időtartam: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.ui:10
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -227,7 +224,7 @@ msgstr ""
 "Ha egy másik, csillapítást használó keretrendszerből kell értékeket "
 "importálnia, akkor átválthat a csillapításra helyette."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.ui:16
 msgid "Prefer damping instead of damping ratio"
 msgstr "Csillapítás előnyben részesítése a csillapítási arány helyett"
 
@@ -236,7 +233,8 @@ msgid "Damping"
 msgstr "Csillapítás"
 
 #: src/properties-view.ui:22
-msgid "Information about Damping"
+#| msgid "Information about Damping"
+msgid "Information About Damping"
 msgstr "Információ a csillapításról"
 
 #: src/properties-view.ui:23
@@ -254,7 +252,8 @@ msgid "Damping Ratio"
 msgstr "Csillapítási arány"
 
 #: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
+#| msgid "Information about Damping Ratio"
+msgid "Information About Damping Ratio"
 msgstr "Információ a csillapítási arányról"
 
 #: src/properties-view.ui:41
@@ -272,7 +271,8 @@ msgid "Mass"
 msgstr "Tömeg"
 
 #: src/properties-view.ui:59
-msgid "Information about Mass"
+#| msgid "Information about Mass"
+msgid "Information About Mass"
 msgstr "Információ a tömegről"
 
 #: src/properties-view.ui:60
@@ -288,7 +288,8 @@ msgid "Stiffness"
 msgstr "Merevség"
 
 #: src/properties-view.ui:76
-msgid "Information about Stiffness"
+#| msgid "Information about Stiffness"
+msgid "Information About Stiffness"
 msgstr "Információ a merevségről"
 
 #: src/properties-view.ui:77
@@ -304,7 +305,8 @@ msgid "Epsilon"
 msgstr "Epszilon"
 
 #: src/properties-view.ui:93
-msgid "Information about Epsilon"
+#| msgid "Information about Epsilon"
+msgid "Information About Epsilon"
 msgstr "Információ az epszilonról"
 
 #: src/properties-view.ui:94
