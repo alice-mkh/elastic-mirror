@@ -97,7 +97,7 @@ graph-view {
   border-bottom: 1px solid var(--card-border);
 }
 
-properties-view > property-row {
+properties-view property-row {
   /* The shadow from both widgets overlaps each other */
   box-shadow: 0 0 0 1px alpha(var(--card-border), .5);
   border-radius: 0;

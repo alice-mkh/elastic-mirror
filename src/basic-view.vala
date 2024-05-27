@@ -14,19 +14,7 @@ public class Elastic.BasicView : Adw.Bin {
 
             _compact = value;
 
-            if (compact) {
-                bottom_box.orientation = VERTICAL;
-                bottom_box.margin_end = 0;
-                bottom_separator.visible = true;
-                button_box.margin_top = 12;
-                button_box.margin_bottom = 12;
-            } else {
-                bottom_box.orientation = HORIZONTAL;
-                bottom_box.margin_end = 18;
-                bottom_separator.visible = false;
-                button_box.margin_top = 0;
-                button_box.margin_bottom = 0;
-            }
+            multi_layout_view.layout_name = compact ? "narrow" : "wide";
         }
     }
 
@@ -37,11 +25,7 @@ public class Elastic.BasicView : Adw.Bin {
     [GtkChild]
     private unowned GraphView graph_view;
     [GtkChild]
-    private unowned Gtk.Box bottom_box;
-    [GtkChild]
-    private unowned Gtk.Separator bottom_separator;
-    [GtkChild]
-    private unowned Gtk.Box button_box;
+    private unowned Adw.MultiLayoutView multi_layout_view;
     [GtkChild]
     private unowned PropertyRow velocity_row;
 

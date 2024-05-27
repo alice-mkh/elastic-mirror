@@ -1,7 +1,7 @@
 // This file is part of Elastic. License: GPL-3.0+.
 
 [GtkTemplate (ui = "/app/drey/Elastic/properties-view.ui")]
-public class Elastic.PropertiesView : Gtk.Widget {
+public class Elastic.PropertiesView : Adw.Bin {
     private const double MIN_DAMPING_RATIO = 0.01;
     private const double MAX_DAMPING_RATIO = 1.5;
     private const double DEFAULT_DAMPING_RATIO = 0.5;
@@ -37,28 +37,14 @@ public class Elastic.PropertiesView : Gtk.Widget {
 
             _compact = value;
 
-            var mass_child = layout_manager.get_layout_child (mass_row) as Gtk.GridLayoutChild;
-            var stiffness_child = layout_manager.get_layout_child (stiffness_row) as Gtk.GridLayoutChild;
-            var epsilon_child = layout_manager.get_layout_child (epsilon_row) as Gtk.GridLayoutChild;
-
-            if (compact) {
-                mass_child.column = 0;
-                epsilon_child.column = 0;
-
-                mass_child.row = 1;
-                stiffness_child.row = 2;
-                epsilon_child.row = 3;
-            } else {
-                mass_child.column = 1;
-                epsilon_child.column = 1;
-
-                mass_child.row = 0;
-                stiffness_child.row = 1;
-                epsilon_child.row = 1;
-            }
+            multi_layout_view.layout_name = compact ? "narrow" : "wide";
         }
     }
 
+    [GtkChild]
+    private unowned Adw.MultiLayoutView multi_layout_view;
+    [GtkChild]
+    private unowned Gtk.Stack damping_stack;
     [GtkChild]
     private unowned PropertyRow damping_row;
     [GtkChild]
@@ -103,16 +89,16 @@ public class Elastic.PropertiesView : Gtk.Widget {
         );
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
+
+        notify["use-damping"].connect (() => {
+            damping_stack.visible_child = use_damping ? damping_row : damping_ratio_row;
+        });
+
+        damping_stack.visible_child = use_damping ? damping_row : damping_ratio_row;
     }
 
     static construct {
         set_css_name ("properties-view");
-    }
-
-    protected override void dispose () {
-        dispose_template (typeof (PropertiesView));
-
-        base.dispose ();
     }
 
     private void sync_damping () {
