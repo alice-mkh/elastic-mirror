@@ -8,6 +8,6 @@ inline-stack-switcher {
 
 inline-stack-switcher button:checked {
   box-shadow: inset 0 0 0 1px var(--borders),
-              0 1px 3px 1px alpha(black, .07),
-              0 2px 6px 2px alpha(black, .03);
+              0 1px 3px 1px rgb(0 0 0 / 7%),
+              0 2px 6px 2px rgb(0 0 0 / 3%);
 }
