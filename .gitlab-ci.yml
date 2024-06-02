@@ -20,3 +20,8 @@ lint:
   image: "valalang/lint:latest"
   script:
     - io.elementary.vala-lint src
+
+potfiles:
+    image: fedora:latest
+    script:
+        - .gitlab-ci/check-potfiles.sh
