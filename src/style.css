@@ -15,7 +15,7 @@
 }
 
 inline-stack-switcher {
-  background: alpha(currentColor, .1);
+  background: color-mix(in srgb, currentColor 10%, transparent);
   border-radius: 9px;
   padding: 3px;
 }
@@ -31,7 +31,7 @@ inline-stack-switcher:not(.compact) button {
 }
 
 inline-stack-switcher button:checked {
-  background: alpha(var(--card-bg-color), 2);
+  background: rgb(from var(--card-bg-color) r g b / calc(alpha * 2));
   color: var(--card-fg-color);
   box-shadow: 0 1px 3px 1px rgb(0 0 0 / 7%),
               0 2px 6px 2px rgb(0 0 0 / 3%);
@@ -99,7 +99,7 @@ graph-view {
 
 properties-view property-row {
   /* The shadow from both widgets overlaps each other */
-  box-shadow: 0 0 0 1px alpha(var(--card-border), .5);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--card-border), transparent);
   border-radius: 0;
   padding: 0;
 }
