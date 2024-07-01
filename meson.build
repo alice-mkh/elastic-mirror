@@ -30,6 +30,8 @@ confinc = include_directories('.')
 
 add_project_arguments (
   '-DGETTEXT_PACKAGE="' + meson.project_name () + '"',
+  # FIXME: Remove this once meson is fixed
+  '-w',
   language: 'c'
 )
 
