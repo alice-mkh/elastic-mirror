@@ -163,38 +163,12 @@ public class Elastic.GraphView : Adw.Bin {
         queue_draw ();
     }
 
-    private void set_color_from_fg (
-        Gtk.Widget widget,
-        Cairo.Context cr,
-        float alpha_multiplier
-    ) {
-        Gdk.RGBA rgba = get_color ();
-
-        rgba.alpha *= alpha_multiplier;
-
-        Gdk.cairo_set_source_rgba (cr, rgba);
-    }
-
-    private void set_color_from_string (
-        Gtk.Widget widget,
-        Cairo.Context cr,
-        string color,
-        float alpha_multiplier
-    ) {
-        Gdk.RGBA rgba = { 0, 0, 0, 1 };
-
-        rgba.parse (color);
-        rgba.alpha *= alpha_multiplier;
-
-        Gdk.cairo_set_source_rgba (cr, rgba);
-    }
-
     private inline double inverse_lerp (double a, double b, double t) {
         return (t - a) / (b - a);
     }
 
-    private inline double transform_y (double height, double y) {
-        double bottom_padding = label_box.get_height ();
+    private inline float transform_y (float height, double y) {
+        float bottom_padding = label_box.get_height ();
 
         height -= bottom_padding;
 
@@ -212,64 +186,79 @@ public class Elastic.GraphView : Adw.Bin {
         start = Math.round (start * scale_factor) / scale_factor;
         end = Math.round (end * scale_factor) / scale_factor;
 
-        return Adw.lerp (start, end, y);
+        return (float) Adw.lerp (start, end, y);
     }
 
-    private inline double transform_x (double width, double x) {
-        return (double) x * width / duration;
+    private inline float transform_x (float width, double x) {
+        return (float) x * width / duration;
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
         int width = get_width ();
         int height = get_height ();
-        var cr = snapshot.append_cairo ({{ 0, 0 }, { width, height }});
 
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
-        double y1 = transform_y (height, START_VALUE);
-        double y2 = transform_y (height, END_VALUE);
+        float y1 = transform_y (height, START_VALUE);
+        float y2 = transform_y (height, END_VALUE);
 
         assert (points != null);
 
         if (points.length == 0)
             return;
 
-        cr.set_line_width (1);
-        set_color_from_fg (this, cr, hc ? 0.5f : 0.15f);
+        snapshot.translate ({ 0, 0.5f });
 
-        cr.save ();
-        cr.translate (0, 0.5);
+        var color = get_color ();
 
-        cr.save ();
-        cr.set_dash ({ 4, 2 }, 0);
-        cr.move_to (0, y1);
-        cr.line_to (width, y1);
-        cr.move_to (0, y2);
-        cr.line_to (width, y2);
-        cr.stroke ();
-        cr.restore ();
+        // Dashed top and bottom lines
 
-        set_color_from_fg (this, cr, hc ? 0.65f : 0.25f);
+        var builder = new Gsk.PathBuilder ();
+        builder.move_to (0, y1);
+        builder.rel_line_to (width, 0);
+        builder.move_to (0, y2);
+        builder.rel_line_to (width, 0);
+        var path = builder.to_path ();
+
+        var stroke = new Gsk.Stroke (1);
+        stroke.set_dash ({ 4, 2 });
+
+        float dashed_alpha = hc ? 0.5f : 0.15f;
+        snapshot.append_stroke (
+            path, stroke,
+            { color.red, color.green, color.blue, color.alpha * dashed_alpha }
+        );
+
+        // Placeholder line
+
+        builder = new Gsk.PathBuilder ();
 
         for (int i = last_index; i < points.length; i++) {
-            double x = transform_x (width, points[i].time);
-            double y = transform_y (height, points[i].value);
+            float x = transform_x (width, points[i].time);
+            float y = transform_y (height, points[i].value);
 
             if (i == last_index)
-                cr.move_to (x, y);
+                builder.move_to (x, y);
 
-            cr.line_to (x, y);
+            builder.line_to (x, y);
         }
 
-        cr.stroke ();
-        cr.restore ();
+        path = builder.to_path ();
+
+        float path_alpha = hc ? 0.65f : 0.25f;
+        snapshot.append_stroke (
+            path, new Gsk.Stroke (1),
+            { color.red, color.green, color.blue, color.alpha * path_alpha }
+        );
 
         if (current_time == 0)
             return;
 
-        cr.new_path ();
+        // Yellow part
 
-        double last_x = 0;
+        float last_x = 0;
+        float last_y = 0;
+        builder = new Gsk.PathBuilder ();
 
         for (int i = 0; i < points.length; i++) {
             if (points[i].time > current_time) {
@@ -277,32 +266,42 @@ public class Elastic.GraphView : Adw.Bin {
                 break;
             }
 
-            double x = transform_x (width, points[i].time);
-            double y = transform_y (height, points[i].value);
+            float x = transform_x (width, points[i].time);
+            float y = transform_y (height, points[i].value);
 
             last_x = x;
+            last_y = y;
 
-            cr.line_to (x, y);
+            if (i == 0)
+                builder.move_to (x, y);
+
+            builder.line_to (x, y);
         }
 
-        var path = cr.copy_path ();
+        var filled_path = builder.to_path ();
 
-        if (dark)
-            set_color_from_string (this, cr, YELLOW_5, 0.25f);
-        else
-            set_color_from_string (this, cr, YELLOW_1, 0.5f);
+        builder = new Gsk.PathBuilder ();
+        builder.add_path (filled_path);
+        builder.move_to (last_x, last_y);
+        builder.line_to (last_x, height);
+        builder.line_to (transform_x (width, points[0].time), height);
+        builder.line_to (
+            transform_x (width, points[0].time),
+            transform_y (height, points[0].value)
+        );
 
-        cr.line_to (last_x, height);
-        cr.line_to (transform_x (width, points[0].time), height);
-        cr.line_to (transform_x (width, points[0].time), transform_y (height, points[0].value));
-        cr.close_path ();
-        cr.fill ();
+        Gdk.RGBA fill_color = {};
+        fill_color.parse (dark ? YELLOW_5 : YELLOW_1);
+        fill_color.alpha = dark ? 0.25f : 0.5f;
 
-        cr.append_path (path);
+        path = builder.to_path ();
+        snapshot.append_fill (path, EVEN_ODD, fill_color);
 
-        cr.set_line_width (2);
-        set_color_from_string (this, cr, dark ? YELLOW_1 : YELLOW_5, 1);
-        cr.stroke ();
+        Gdk.RGBA stroke_color = {};
+        stroke_color.parse (dark ? YELLOW_1 : YELLOW_5);
+
+        stroke = new Gsk.Stroke (2);
+        snapshot.append_stroke (filled_path, stroke, stroke_color);
     }
 
     protected override void unmap () {
