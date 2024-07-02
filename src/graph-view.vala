@@ -30,8 +30,6 @@ public class Elastic.GraphView : Adw.Bin {
     }
 
     [GtkChild]
-    private unowned Gtk.DrawingArea darea;
-    [GtkChild]
     private unowned Gtk.Widget label_box;
     [GtkChild]
     private unowned Gtk.Label duration_label;
@@ -56,30 +54,26 @@ public class Elastic.GraphView : Adw.Bin {
     private int last_index;
 
     construct {
-        darea.set_draw_func (draw_cb);
-
         animation = new Adw.SpringAnimation (
             this, START_VALUE, END_VALUE, new Adw.SpringParams.full (1, 1, 1),
             new Adw.CallbackAnimationTarget (value => {
                 current_time = get_frame_clock ().get_frame_time () - start_time;
-                darea.queue_draw ();
+                queue_draw ();
             })
         );
 
         animation.done.connect (() => {
             current_time = int64.MAX;
-            darea.queue_draw ();
+            queue_draw ();
         });
 
         animation.follow_enable_animations_setting = false;
 
-        darea.notify["scale-factor"].connect (() => {
-            darea.queue_draw ();
-        });
+        notify["scale-factor"].connect (queue_draw);
 
         var style_manager = Adw.StyleManager.get_default ();
-        style_manager.notify["dark"].connect (darea.queue_draw);
-        style_manager.notify["high-contrast"].connect (darea.queue_draw);
+        style_manager.notify["dark"].connect (queue_draw);
+        style_manager.notify["high-contrast"].connect (queue_draw);
     }
 
     static construct {
@@ -166,7 +160,7 @@ public class Elastic.GraphView : Adw.Bin {
         set_min (min);
         set_max (max);
 
-        darea.queue_draw ();
+        queue_draw ();
     }
 
     private void set_color_from_fg (
@@ -174,7 +168,7 @@ public class Elastic.GraphView : Adw.Bin {
         Cairo.Context cr,
         float alpha_multiplier
     ) {
-        Gdk.RGBA rgba = darea.get_color ();
+        Gdk.RGBA rgba = get_color ();
 
         rgba.alpha *= alpha_multiplier;
 
@@ -225,12 +219,11 @@ public class Elastic.GraphView : Adw.Bin {
         return (double) x * width / duration;
     }
 
-    private void draw_cb (
-        Gtk.DrawingArea darea,
-        Cairo.Context cr,
-        int width,
-        int height
-    ) {
+    protected override void snapshot (Gtk.Snapshot snapshot) {
+        int width = get_width ();
+        int height = get_height ();
+        var cr = snapshot.append_cairo ({{ 0, 0 }, { width, height }});
+
         bool dark = Adw.StyleManager.get_default ().dark;
         bool hc = Adw.StyleManager.get_default ().high_contrast;
         double y1 = transform_y (height, START_VALUE);
@@ -242,7 +235,7 @@ public class Elastic.GraphView : Adw.Bin {
             return;
 
         cr.set_line_width (1);
-        set_color_from_fg (darea, cr, hc ? 0.5f : 0.15f);
+        set_color_from_fg (this, cr, hc ? 0.5f : 0.15f);
 
         cr.save ();
         cr.translate (0, 0.5);
@@ -256,7 +249,7 @@ public class Elastic.GraphView : Adw.Bin {
         cr.stroke ();
         cr.restore ();
 
-        set_color_from_fg (darea, cr, hc ? 0.65f : 0.25f);
+        set_color_from_fg (this, cr, hc ? 0.65f : 0.25f);
 
         for (int i = last_index; i < points.length; i++) {
             double x = transform_x (width, points[i].time);
@@ -295,9 +288,9 @@ public class Elastic.GraphView : Adw.Bin {
         var path = cr.copy_path ();
 
         if (dark)
-            set_color_from_string (darea, cr, YELLOW_5, 0.25f);
+            set_color_from_string (this, cr, YELLOW_5, 0.25f);
         else
-            set_color_from_string (darea, cr, YELLOW_1, 0.5f);
+            set_color_from_string (this, cr, YELLOW_1, 0.5f);
 
         cr.line_to (last_x, height);
         cr.line_to (transform_x (width, points[0].time), height);
@@ -308,7 +301,7 @@ public class Elastic.GraphView : Adw.Bin {
         cr.append_path (path);
 
         cr.set_line_width (2);
-        set_color_from_string (darea, cr, dark ? YELLOW_1 : YELLOW_5, 1);
+        set_color_from_string (this, cr, dark ? YELLOW_1 : YELLOW_5, 1);
         cr.stroke ();
     }
 
