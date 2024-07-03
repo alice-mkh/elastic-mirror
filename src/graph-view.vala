@@ -280,11 +280,13 @@ public class Elastic.GraphView : Adw.Bin {
 
         var filled_path = builder.to_path ();
 
+        float bottom_offset = dark ? -0.5f : 0.5f;
+
         builder = new Gsk.PathBuilder ();
         builder.add_path (filled_path);
         builder.move_to (last_x, last_y);
-        builder.line_to (last_x, height);
-        builder.line_to (transform_x (width, points[0].time), height);
+        builder.line_to (last_x, height + bottom_offset);
+        builder.line_to (transform_x (width, points[0].time), height + bottom_offset);
         builder.line_to (
             transform_x (width, points[0].time),
             transform_y (height, points[0].value)
