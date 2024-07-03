@@ -74,6 +74,7 @@ public class Elastic.GraphView : Adw.Bin {
         var style_manager = Adw.StyleManager.get_default ();
         style_manager.notify["dark"].connect (queue_draw);
         style_manager.notify["high-contrast"].connect (queue_draw);
+        style_manager.notify["accent-color"].connect (queue_draw);
     }
 
     static construct {
@@ -194,11 +195,14 @@ public class Elastic.GraphView : Adw.Bin {
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
+        var style_manager = Adw.StyleManager.get_default ();
+        bool dark = style_manager.dark;
+        bool hc = style_manager.high_contrast;
+        var accent = style_manager.accent_color;
+
         int width = get_width ();
         int height = get_height ();
 
-        bool dark = Adw.StyleManager.get_default ().dark;
-        bool hc = Adw.StyleManager.get_default ().high_contrast;
         float y1 = transform_y (height, START_VALUE);
         float y2 = transform_y (height, END_VALUE);
 
@@ -292,15 +296,13 @@ public class Elastic.GraphView : Adw.Bin {
             transform_y (height, points[0].value)
         );
 
-        Gdk.RGBA fill_color = {};
-        fill_color.parse (dark ? YELLOW_5 : YELLOW_1);
-        fill_color.alpha = dark ? 0.25f : 0.5f;
+        var fill_color = accent.to_rgba ();
+        fill_color.alpha = 0.2f;
 
         path = builder.to_path ();
         snapshot.append_fill (path, EVEN_ODD, fill_color);
 
-        Gdk.RGBA stroke_color = {};
-        stroke_color.parse (dark ? YELLOW_1 : YELLOW_5);
+        var stroke_color = accent.to_standalone_rgba (dark);
 
         stroke = new Gsk.Stroke (2);
         snapshot.append_stroke (filled_path, stroke, stroke_color);
