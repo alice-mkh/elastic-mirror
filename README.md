@@ -3,7 +3,7 @@
 ![icon](data/icons/app.drey.Elastic.svg)
 <p>Design spring animations.</p>
 
-<a href="https://flathub.org/apps/details/app.drey.Elastic"><img height="51" alt="Download on Flathub" src="https://flathub.org/assets/badges/flathub-badge-en.svg"/> </a>
+<a href="https://flathub.org/apps/details/app.drey.Elastic"><img alt="Download on Flathub" src="https://flathub.org/api/badge?svg&locale=en"/> </a>
 
 ## Screenshots
 
