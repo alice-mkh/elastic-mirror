@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: app.drey.Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-24 11:21+0000\n"
-"PO-Revision-Date: 2024-04-25 19:44+0300\n"
+"POT-Creation-Date: 2024-05-01 12:05+0000\n"
+"PO-Revision-Date: 2024-05-09 10:43+0300\n"
 "Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.4.3\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.ui:6
@@ -32,7 +32,7 @@ msgstr "Spring canlandırmaları tasarla"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:14
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr "spring;canlandırma;animasyon;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;canlandırma;animasyon;"
 
 #: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
 msgid "Use Damping"
