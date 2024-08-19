@@ -19,7 +19,7 @@ public class Elastic.BasicView : Adw.Bin {
     }
 
     [GtkChild]
-    private unowned Gtk.Stack stack;
+    private unowned Adw.ViewStack stack;
     [GtkChild]
     private unowned TransformsView transforms_view;
     [GtkChild]

@@ -5,7 +5,7 @@ public class Elastic.Window : Adw.ApplicationWindow {
     public SpringParams spring { get; set; }
 
     [GtkChild]
-    private unowned Gtk.Stack stack;
+    private unowned Adw.ViewStack stack;
     [GtkChild]
     private unowned BasicView basic_view;
     [GtkChild]
@@ -18,7 +18,6 @@ public class Elastic.Window : Adw.ApplicationWindow {
     }
 
     static construct {
-        typeof (InlineStackSwitcher).ensure ();
         typeof (PropertiesView).ensure ();
         typeof (ExportView).ensure ();
 

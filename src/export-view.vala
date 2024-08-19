@@ -24,7 +24,7 @@ public class Elastic.ExportView : Adw.Bin {
     public bool use_damping { get; set; }
 
     [GtkChild]
-    private unowned Gtk.Stack stack;
+    private unowned Adw.ViewStack stack;
     [GtkChild]
     private unowned GtkSource.Buffer c_buffer;
     [GtkChild]
@@ -61,8 +61,6 @@ public class Elastic.ExportView : Adw.Bin {
     }
 
     static construct {
-        typeof (InlineStackSwitcher).ensure ();
-
         install_action ("editor.copy-snippet", null, widget => {
             ((ExportView) widget).copy_snippet ();
         });

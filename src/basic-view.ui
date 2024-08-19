@@ -3,14 +3,15 @@
   <requires lib="gtk" version="4.0"/>
   <requires lib="Adw" version="1.0"/>
   <template class="ElasticBasicView" parent="AdwBin">
+    <property name="vexpand">False</property>
     <property name="child">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
         <child>
-          <object class="GtkStack" id="stack">
-            <property name="transition-type">crossfade</property>
+          <object class="AdwViewStack" id="stack">
+            <property name="enable-transitions">True</property>
             <property name="vhomogeneous">False</property>
-            <property name="interpolate-size">True</property>
+            <property name="vexpand">True</property>
             <child>
               <object class="ElasticTransformsView" id="transforms_view">
                 <property name="spring" bind-source="ElasticBasicView" bind-property="spring"/>
@@ -142,3 +143,4 @@
     </child>
   </template>
 </interface>
+

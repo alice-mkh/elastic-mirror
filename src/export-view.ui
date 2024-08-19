@@ -10,24 +10,21 @@
       <object class="GtkBox">
         <property name="orientation">vertical</property>
         <child>
-          <object class="ElasticInlineStackSwitcher">
+          <object class="AdwInlineViewSwitcher">
             <property name="stack">stack</property>
             <property name="margin-top">12</property>
             <property name="margin-start">12</property>
             <property name="margin-end">12</property>
             <property name="halign">center</property>
-            <style>
-              <class name="compact"/>
-            </style>
           </object>
         </child>
         <child>
-          <object class="GtkStack" id="stack">
-            <property name="transition-type">crossfade</property>
-            <property name="interpolate-size">True</property>
+          <object class="AdwViewStack" id="stack">
+            <property name="enable-transitions">True</property>
             <property name="vhomogeneous">False</property>
+            <property name="overflow">hidden</property>
             <child>
-              <object class="GtkStackPage">
+              <object class="AdwViewStackPage">
                 <property name="title">C</property>
                 <property name="name">cc</property>
                 <property name="child">
@@ -42,6 +39,7 @@
                     <property name="pixels-inside-wrap">2</property>
                     <property name="editable">False</property>
                     <property name="wrap-mode">word-char</property>
+                    <property name="valign">start</property>
                     <property name="buffer">
                       <object class="GtkSourceBuffer" id="c_buffer">
                         <property name="enable-undo">False</property>
@@ -58,7 +56,7 @@
               </object>
             </child>
             <child>
-              <object class="GtkStackPage">
+              <object class="AdwViewStackPage">
                 <property name="title">JS</property>
                 <property name="name">javascript</property>
                 <property name="child">
@@ -73,6 +71,7 @@
                     <property name="pixels-inside-wrap">2</property>
                     <property name="editable">False</property>
                     <property name="wrap-mode">word-char</property>
+                    <property name="valign">start</property>
                     <property name="buffer">
                       <object class="GtkSourceBuffer" id="js_buffer">
                         <property name="enable-undo">False</property>
@@ -89,7 +88,7 @@
               </object>
             </child>
             <child>
-              <object class="GtkStackPage">
+              <object class="AdwViewStackPage">
                 <property name="title">Python</property>
                 <property name="name">python</property>
                 <property name="child">
@@ -104,6 +103,7 @@
                     <property name="pixels-inside-wrap">2</property>
                     <property name="editable">False</property>
                     <property name="wrap-mode">word-char</property>
+                    <property name="valign">start</property>
                     <property name="buffer">
                       <object class="GtkSourceBuffer" id="python_buffer">
                         <property name="enable-undo">False</property>
@@ -120,7 +120,7 @@
               </object>
             </child>
             <child>
-              <object class="GtkStackPage">
+              <object class="AdwViewStackPage">
                 <property name="title">Rust</property>
                 <property name="name">rust</property>
                 <property name="child">
@@ -135,6 +135,7 @@
                     <property name="pixels-inside-wrap">2</property>
                     <property name="editable">False</property>
                     <property name="wrap-mode">word-char</property>
+                    <property name="valign">start</property>
                     <property name="buffer">
                       <object class="GtkSourceBuffer" id="rust_buffer">
                         <property name="enable-undo">False</property>
@@ -151,7 +152,7 @@
               </object>
             </child>
             <child>
-              <object class="GtkStackPage">
+              <object class="AdwViewStackPage">
                 <property name="title">Vala</property>
                 <property name="name">vala</property>
                 <property name="child">
@@ -166,6 +167,7 @@
                     <property name="pixels-inside-wrap">2</property>
                     <property name="editable">False</property>
                     <property name="wrap-mode">word-char</property>
+                    <property name="valign">start</property>
                     <property name="buffer">
                       <object class="GtkSourceBuffer" id="vala_buffer">
                         <property name="enable-undo">False</property>
