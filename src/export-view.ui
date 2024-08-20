@@ -10,7 +10,7 @@
       <object class="GtkBox">
         <property name="orientation">vertical</property>
         <child>
-          <object class="AdwInlineViewSwitcher">
+          <object class="AdwInlineViewSwitcher" id="switcher">
             <property name="stack">stack</property>
             <property name="margin-top">12</property>
             <property name="margin-start">12</property>
@@ -26,6 +26,7 @@
             <child>
               <object class="AdwViewStackPage">
                 <property name="title">C</property>
+                <property name="icon-name">text-x-csrc-symbolic</property>
                 <property name="name">cc</property>
                 <property name="child">
                   <object class="GtkSourceView">
@@ -57,7 +58,8 @@
             </child>
             <child>
               <object class="AdwViewStackPage">
-                <property name="title">JS</property>
+                <property name="title">JavaScript</property>
+                <property name="icon-name">text-x-javascript-symbolic</property>
                 <property name="name">javascript</property>
                 <property name="child">
                   <object class="GtkSourceView">
@@ -90,6 +92,7 @@
             <child>
               <object class="AdwViewStackPage">
                 <property name="title">Python</property>
+                <property name="icon-name">text-x-python-symbolic</property>
                 <property name="name">python</property>
                 <property name="child">
                   <object class="GtkSourceView">
@@ -122,6 +125,7 @@
             <child>
               <object class="AdwViewStackPage">
                 <property name="title">Rust</property>
+                <property name="icon-name">text-rust-symbolic</property>
                 <property name="name">rust</property>
                 <property name="child">
                   <object class="GtkSourceView">
@@ -154,6 +158,7 @@
             <child>
               <object class="AdwViewStackPage">
                 <property name="title">Vala</property>
+                <property name="icon-name">text-x-vala-symbolic</property>
                 <property name="name">vala</property>
                 <property name="child">
                   <object class="GtkSourceView">

@@ -23,6 +23,27 @@ public class Elastic.ExportView : Adw.Bin {
 
     public bool use_damping { get; set; }
 
+    private bool _compact;
+    public bool compact {
+        get { return _compact; }
+        set {
+            if (compact == value)
+                return;
+
+            _compact = value;
+
+            if (compact) {
+                switcher.display_mode = ICONS;
+                switcher.halign = FILL;
+            } else {
+                switcher.display_mode = LABELS;
+                switcher.halign = CENTER;
+            }
+        }
+    }
+
+    [GtkChild]
+    private unowned Adw.InlineViewSwitcher switcher;
     [GtkChild]
     private unowned Adw.ViewStack stack;
     [GtkChild]

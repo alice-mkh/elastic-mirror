@@ -5,6 +5,11 @@
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-graph-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-run-symbolic.svg</file>
     <file preprocess="xml-stripblanks">icons/scalable/actions/spring-interactive-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/mimetypes/text-rust-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/mimetypes/text-x-csrc-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/mimetypes/text-x-javascript-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/mimetypes/text-x-python-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/mimetypes/text-x-vala-symbolic.svg</file>
 
     <file>templates/c.tmpl</file>
     <file>templates/javascript.tmpl</file>

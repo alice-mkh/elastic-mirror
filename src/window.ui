@@ -103,7 +103,7 @@
                           </object>
                         </child>
                         <child>
-                          <object class="ElasticExportView">
+                          <object class="ElasticExportView" id="export_view">
                             <property name="spring" bind-source="ElasticWindow" bind-property="spring"/>
                           </object>
                         </child>
@@ -122,6 +122,7 @@
         <condition>max-width: 450pt</condition>
         <setter object="basic_view" property="compact">True</setter>
         <setter object="properties" property="compact">True</setter>
+        <setter object="export_view" property="compact">True</setter>
       </object>
     </child>
   </template>
