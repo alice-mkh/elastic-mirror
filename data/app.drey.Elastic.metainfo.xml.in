@@ -45,6 +45,19 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.6" date="2024-09-18">
+      <description>
+        <p>Use system accent color for the animation graph</p>
+        <p>Update writing style in tooltips</p>
+        <p>New translations:</p>
+        <ul>
+          <li>Bulgarian</li>
+          <li>Hindi</li>
+          <li>Icelandic</li>
+          <li>Norwegian Bokmål</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.5" date="2024-03-20">
       <description>
         <p>Visual refinements to match newer GNOME apps</p>
