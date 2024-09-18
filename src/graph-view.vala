@@ -208,8 +208,10 @@ public class Elastic.GraphView : Adw.Bin {
 
         assert (points != null);
 
-        if (points.length == 0)
+        if (points.length == 0) {
+            base.snapshot (snapshot);
             return;
+        }
 
         snapshot.translate ({ 0, 0.5f });
 
@@ -255,8 +257,10 @@ public class Elastic.GraphView : Adw.Bin {
             { color.red, color.green, color.blue, color.alpha * path_alpha }
         );
 
-        if (current_time == 0)
+        if (current_time == 0) {
+            base.snapshot (snapshot);
             return;
+        }
 
         // Yellow part
 
@@ -306,6 +310,8 @@ public class Elastic.GraphView : Adw.Bin {
 
         stroke = new Gsk.Stroke (2);
         snapshot.append_stroke (filled_path, stroke, stroke_color);
+
+        base.snapshot (snapshot);
     }
 
     protected override void unmap () {
