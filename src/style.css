@@ -90,7 +90,15 @@ export-view .copy-button {
   outline-offset: 5px;
 }
 
+export-view .copy-button:hover {
+  background-color: color-mix(in srgb, currentColor 3%, transparent);
+}
+
+export-view .copy-button:active,
+export-view .copy-button.keyboard-activating {
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
+}
+
 export-view .copy-button:focus:focus-visible {
   outline-offset: -1px;
 }
-
