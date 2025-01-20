@@ -69,8 +69,6 @@ public class Elastic.GraphView : Adw.Bin {
 
         animation.follow_enable_animations_setting = false;
 
-        notify["scale-factor"].connect (queue_draw);
-
         var style_manager = Adw.StyleManager.get_default ();
         style_manager.notify["dark"].connect (queue_draw);
         style_manager.notify["high-contrast"].connect (queue_draw);
@@ -182,10 +180,11 @@ public class Elastic.GraphView : Adw.Bin {
         double end = height - (height - TOP_PADDING) * inverse_lerp (
             min, max, END_VALUE
         );
+        double scale = get_native ().get_surface ().scale;
 
         // Round to physical pixels so we get better precision on hidpi
-        start = Math.round (start * scale_factor) / scale_factor;
-        end = Math.round (end * scale_factor) / scale_factor;
+        start = Math.round (start * scale) / scale;
+        end = Math.round (end * scale) / scale;
 
         return (float) Adw.lerp (start, end, y);
     }
@@ -318,5 +317,17 @@ public class Elastic.GraphView : Adw.Bin {
         base.unmap ();
 
         prepare_graph ();
+    }
+
+    protected override void realize () {
+        base.realize ();
+
+        get_native ().get_surface ().notify["scale"].connect (queue_draw);
+    }
+
+    protected override void unrealize () {
+        get_native ().get_surface ().notify["scale"].disconnect (queue_draw);
+
+        base.unrealize ();
     }
 }
