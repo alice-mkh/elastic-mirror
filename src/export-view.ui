@@ -49,7 +49,6 @@
                       </object>
                     </property>
                     <style>
-                      <class name="compact"/>
                       <class name="inline"/>
                     </style>
                   </object>
@@ -82,7 +81,6 @@
                       </object>
                     </property>
                     <style>
-                      <class name="compact"/>
                       <class name="inline"/>
                     </style>
                   </object>
@@ -115,7 +113,6 @@
                       </object>
                     </property>
                     <style>
-                      <class name="compact"/>
                       <class name="inline"/>
                     </style>
                   </object>
@@ -148,7 +145,6 @@
                       </object>
                     </property>
                     <style>
-                      <class name="compact"/>
                       <class name="inline"/>
                     </style>
                   </object>
@@ -181,7 +177,6 @@
                       </object>
                     </property>
                     <style>
-                      <class name="compact"/>
                       <class name="inline"/>
                     </style>
                   </object>

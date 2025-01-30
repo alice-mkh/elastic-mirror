@@ -72,10 +72,6 @@ properties-view property-row {
   padding: 0;
 }
 
-export-view textview.compact {
-  font-size: 10pt;
-}
-
 export-view textview.inline,
 export-view textview.inline text {
   background: none;
