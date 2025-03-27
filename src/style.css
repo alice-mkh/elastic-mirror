@@ -57,7 +57,7 @@ interactive-view .handle {
   min-height: 96px;
   border-radius: 48px;
   background: linear-gradient(to bottom, var(--red-1), var(--red-3));
-  box-shadow: 0 3px 3px rgb(0 0 0 / 20%);
+  filter: drop-shadow(0 3px 3px rgb(0 0 0 / 20%));
   color: white;
 }
 
