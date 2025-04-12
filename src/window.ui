@@ -19,6 +19,7 @@
                         <property name="label" translatable="yes">_Reset</property>
                         <property name="tooltip-text" translatable="yes">Reset to Defaults</property>
                         <property name="use-underline">True</property>
+                        <property name="can-shrink">True</property>
                       </object>
                     </property>
                     <property name="action-name">editor.reset</property>
