@@ -1,0 +1,132 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElasticWindow: Adw.ApplicationWindow {
+  title: _("Elastic");
+  default-width: 800;
+
+  content: Adw.ToastOverlay toast_overlay {
+    child: Adw.ToolbarView {
+      [top]
+      Adw.HeaderBar {
+        [start]
+        Gtk.Button {
+          child: Adw.ButtonContent {
+            icon-name: "document-revert-symbolic";
+            label: _("_Reset");
+            tooltip-text: _("Reset to Defaults");
+            use-underline: true;
+            can-shrink: true;
+          };
+
+          action-name: "editor.reset";
+        }
+
+        [end]
+        Gtk.MenuButton {
+          icon-name: "open-menu-symbolic";
+          menu-model: primary_menu;
+          tooltip-text: _("Main Menu");
+          primary: true;
+        }
+      }
+
+      content: Gtk.ScrolledWindow {
+        hscrollbar-policy: never;
+        propagate-natural-height: true;
+
+        child: Adw.Clamp {
+          maximum-size: 715;
+          tightening-threshold: 715;
+
+          child: Gtk.Box {
+            orientation: vertical;
+            spacing: 24;
+            margin-top: 24;
+            margin-bottom: 78;
+            margin-start: 12;
+            margin-end: 12;
+
+            Gtk.Box {
+              orientation: vertical;
+              overflow: hidden;
+
+              styles [
+                "card",
+              ]
+
+              Adw.InlineViewSwitcher {
+                stack: stack;
+                halign: center;
+                homogeneous: true;
+                width-request: 200;
+                margin-top: 12;
+                margin-start: 12;
+                margin-end: 12;
+              }
+
+              Adw.ViewStack stack {
+                enable-transitions: true;
+                vhomogeneous: false;
+
+                Adw.ViewStackPage {
+                  title: _("Basic");
+
+                  child: $ElasticBasicView basic_view {
+                    spring: bind template.spring;
+                    valign: end;
+                  };
+                }
+
+                Adw.ViewStackPage {
+                  title: _("Interactive");
+
+                  child: $ElasticInteractiveView interactive_view {
+                    spring: bind template.spring;
+                  };
+                }
+              }
+            }
+
+            $ElasticPropertiesView properties {
+              spring: bind template.spring;
+            }
+
+            $ElasticExportView export_view {
+              spring: bind template.spring;
+            }
+          };
+        };
+      };
+    };
+  };
+
+  Adw.Breakpoint {
+    condition ("max-width: 450pt")
+
+    setters {
+      basic_view.compact: true;
+      properties.compact: true;
+      export_view.compact: true;
+    }
+  }
+}
+
+menu primary_menu {
+  section {
+    item {
+      label: _("_Preferences");
+      action: "app.preferences";
+    }
+
+    item {
+      label: _("_Keyboard Shortcuts");
+      action: "win.show-help-overlay";
+    }
+
+    item {
+      label: _("_About Elastic");
+      action: "app.about";
+    }
+  }
+}

@@ -1,0 +1,28 @@
+using Gtk 4.0;
+
+template $ElasticInteractiveView: $ElasticTransformBin {
+  height-request: 320;
+
+  child: Gtk.Image {
+    halign: center;
+    valign: center;
+    icon-name: "spring-interactive-symbolic";
+    icon-size: large;
+
+    styles [
+      "handle",
+    ]
+  };
+
+  Gtk.GestureDrag drag_gesture {
+    propagation-phase: capture;
+    drag-begin => $drag_begin_cb();
+    drag-update => $drag_update_cb();
+    cancel => $drag_cancel_cb();
+  }
+
+  Gtk.GestureSwipe swipe_gesture {
+    propagation-phase: capture;
+    swipe => $animate();
+  }
+}

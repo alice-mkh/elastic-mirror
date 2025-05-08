@@ -1,0 +1,152 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElasticPropertiesView: Adw.Bin {
+  overflow: hidden;
+
+  styles [
+    "card",
+  ]
+
+  child: Adw.MultiLayoutView multi_layout_view {
+    Adw.Layout {
+      name: "wide";
+
+      content: Gtk.Grid {
+        column-homogeneous: true;
+        row-homogeneous: true;
+        column-spacing: 1;
+        row-spacing: 1;
+
+        Adw.LayoutSlot {
+          id: "damping";
+
+          layout {
+            column: 0;
+            row: 0;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "mass";
+
+          layout {
+            column: 1;
+            row: 0;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "stiffness";
+
+          layout {
+            column: 0;
+            row: 1;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "epsilon";
+
+          layout {
+            column: 1;
+            row: 1;
+          }
+        }
+      };
+    }
+
+    Adw.Layout {
+      name: "narrow";
+
+      content: Gtk.Box {
+        orientation: vertical;
+        spacing: 1;
+
+        Adw.LayoutSlot {
+          id: "damping";
+        }
+
+        Adw.LayoutSlot {
+          id: "mass";
+        }
+
+        Adw.LayoutSlot {
+          id: "stiffness";
+        }
+
+        Adw.LayoutSlot {
+          id: "epsilon";
+        }
+      };
+    }
+
+    [damping]
+    Gtk.Stack damping_stack {
+      $ElasticPropertyRow damping_row {
+        title: _("Damping");
+        description-tooltip: _("Information About Damping");
+        description: _("How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.");
+        has-secondary-mark: true;
+        digits: 1;
+        lower: 0.2;
+        upper: 30;
+        step-increment: 0.1;
+        page-increment: 0.5;
+      }
+
+      $ElasticPropertyRow damping_ratio_row {
+        title: _("Damping Ratio");
+        description-tooltip: _("Information About Damping Ratio");
+        description: _("How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.");
+        has-secondary-mark: true;
+        digits: 2;
+        mark: 0.5;
+        secondary-mark: 1;
+        lower: 0.01;
+        upper: 1.5;
+        step-increment: 0.01;
+        page-increment: 0.05;
+      }
+    }
+
+    [mass]
+    $ElasticPropertyRow mass_row {
+      title: _("Mass");
+      description-tooltip: _("Information About Mass");
+      description: _("The mass of the attached object. The higher the mass is, the longer the spring takes to stop.");
+      digits: 1;
+      mark: 1;
+      lower: 0.1;
+      upper: 10;
+      step-increment: 0.1;
+      page-increment: 0.5;
+    }
+
+    [stiffness]
+    $ElasticPropertyRow stiffness_row {
+      title: _("Stiffness");
+      description-tooltip: _("Information About Stiffness");
+      description: _("The stiffness of the spring. The higher the stiffness is, the faster the spring contracts.");
+      digits: 1;
+      mark: 100;
+      lower: 0.1;
+      upper: 1000;
+      step-increment: 10;
+      page-increment: 50;
+    }
+
+    [epsilon]
+    $ElasticPropertyRow epsilon_row {
+      title: _("Epsilon");
+      description-tooltip: _("Information About Epsilon");
+      description: _("Determines when to stop the simulation. This value should be large enough that the animation doesn’t last too long, but small enough that there’s no visible jump at the end.");
+      digits: 5;
+      mark: 0.001;
+      lower: 0.00001;
+      upper: 0.01;
+      step-increment: 0.0001;
+      page-increment: 0.01;
+    }
+  };
+}

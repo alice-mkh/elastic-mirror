@@ -1,0 +1,43 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElasticGraphView: Adw.Bin {
+  height-request: 279;
+
+  child: Gtk.Box label_box {
+    valign: end;
+    spacing: 12;
+    opacity: 0;
+
+    Gtk.Label duration_label {
+      hexpand: true;
+      halign: start;
+      margin-top: 6;
+      margin-bottom: 6;
+      margin-start: 6;
+
+      styles [
+        "numeric",
+      ]
+    }
+
+    Gtk.Label min_label {
+      margin-top: 6;
+      margin-bottom: 6;
+
+      styles [
+        "numeric",
+      ]
+    }
+
+    Gtk.Label max_label {
+      margin-top: 6;
+      margin-bottom: 6;
+      margin-end: 6;
+
+      styles [
+        "numeric",
+      ]
+    }
+  };
+}

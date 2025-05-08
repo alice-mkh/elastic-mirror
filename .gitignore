@@ -1,3 +1,4 @@
 build
 _build
 .flatpak-builder
+subprojects/blueprint-compiler

@@ -1,0 +1,125 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElasticBasicView: Adw.Bin {
+  vexpand: false;
+
+  child: Gtk.Box {
+    orientation: vertical;
+
+    Adw.ViewStack stack {
+      enable-transitions: true;
+      vhomogeneous: false;
+      vexpand: true;
+
+      $ElasticTransformsView transforms_view {
+        spring: bind template.spring;
+        compact: bind template.compact;
+      }
+
+      $ElasticGraphView graph_view {
+        spring: bind template.spring;
+      }
+    }
+
+    Adw.MultiLayoutView multi_layout_view {
+      Adw.Layout {
+        name: "wide";
+
+        content: Gtk.Box {
+          margin-end: 18;
+
+          Adw.LayoutSlot {
+            id: "velocity";
+          }
+
+          Adw.LayoutSlot {
+            id: "buttons";
+          }
+        };
+      }
+
+      Adw.Layout {
+        name: "narrow";
+
+        content: Gtk.Box {
+          orientation: vertical;
+
+          Adw.LayoutSlot {
+            id: "velocity";
+          }
+
+          Gtk.Separator {
+            styles [
+              "card-separator",
+            ]
+          }
+
+          Adw.LayoutSlot {
+            id: "buttons";
+            margin-top: 12;
+            margin-bottom: 12;
+          }
+        };
+      }
+
+      [velocity]
+      $ElasticPropertyRow velocity_row {
+        title: _("Initial Velocity");
+        description-tooltip: _("Information About Initial Velocity");
+        description: _("Initial velocity affects the beginning of the animation curve without changing duration. This is useful when finishing gestures with an animation, or to make it bounce more in either direction.");
+        hexpand: true;
+        digits: 1;
+        mark: 0;
+        lower: -50;
+        upper: 50;
+        step-increment: 1;
+        page-increment: 10;
+      }
+
+      [buttons]
+      Gtk.Box {
+        spacing: 12;
+        halign: center;
+
+        Gtk.ToggleButton {
+          valign: center;
+          icon-name: "spring-graph-symbolic";
+          tooltip-text: _("Toggle Graph");
+          action-name: "editor.toggle-graph";
+
+          styles [
+            "circular-large",
+            "list-button",
+          ]
+        }
+
+        Gtk.Button {
+          icon-name: "spring-run-symbolic";
+          valign: center;
+          tooltip-text: _("Run Animation");
+          action-name: "editor.run-animation";
+
+          styles [
+            "circular-large",
+            "suggested-action",
+          ]
+        }
+      }
+    }
+  };
+
+  Gtk.ShortcutController {
+    scope: global;
+
+    Gtk.Shortcut {
+      trigger: "<primary>g";
+      action: "action(editor.toggle-graph)";
+    }
+
+    Gtk.Shortcut {
+      trigger: "<primary>r";
+      action: "action(editor.run-animation)";
+    }
+  }
+}

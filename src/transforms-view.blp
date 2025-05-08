@@ -1,0 +1,125 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElasticTransformsView: Adw.Bin {
+  can-focus: false;
+
+  child: Adw.MultiLayoutView multi_layout_view {
+    Adw.Layout {
+      name: "wide";
+
+      content: Gtk.Box {
+        homogeneous: true;
+
+        Adw.LayoutSlot {
+          id: "scale";
+        }
+
+        Adw.LayoutSlot {
+          id: "htranslate";
+        }
+
+        Adw.LayoutSlot {
+          id: "rotate";
+        }
+
+        Adw.LayoutSlot {
+          id: "vtranslate";
+        }
+      };
+    }
+
+    Adw.Layout {
+      name: "narrow";
+
+      content: Gtk.Grid {
+        column-homogeneous: true;
+        row-homogeneous: true;
+
+        Adw.LayoutSlot {
+          id: "scale";
+
+          layout {
+            column: 0;
+            row: 0;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "htranslate";
+
+          layout {
+            column: 1;
+            row: 0;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "rotate";
+
+          layout {
+            column: 0;
+            row: 1;
+          }
+        }
+
+        Adw.LayoutSlot {
+          id: "vtranslate";
+
+          layout {
+            column: 1;
+            row: 1;
+          }
+        }
+      };
+    }
+
+    [scale]
+    $ElasticTransformBin scale_bin {
+      child: Adw.Bin {
+        halign: center;
+        valign: center;
+
+        styles [
+          "scale",
+        ]
+      };
+    }
+
+    [htranslate]
+    $ElasticTransformBin htranslate_bin {
+      child: Adw.Bin {
+        halign: center;
+        valign: center;
+
+        styles [
+          "htranslate",
+        ]
+      };
+    }
+
+    [rotate]
+    $ElasticTransformBin rotate_bin {
+      child: Adw.Bin {
+        halign: center;
+        valign: center;
+
+        styles [
+          "rotate",
+        ]
+      };
+    }
+
+    [vtranslate]
+    $ElasticTransformBin vtranslate_bin {
+      child: Adw.Bin {
+        halign: center;
+        valign: center;
+
+        styles [
+          "vtranslate",
+        ]
+      };
+    }
+  };
+}

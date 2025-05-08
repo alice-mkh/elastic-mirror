@@ -1,0 +1,208 @@
+using Gtk 4.0;
+using Adw 1;
+using GtkSource 5;
+
+template $ElasticExportView: Adw.Bin {
+  styles [
+    "card",
+  ]
+
+  child: Gtk.Box {
+    orientation: vertical;
+
+    Adw.InlineViewSwitcher switcher {
+      stack: stack;
+      margin-top: 12;
+      margin-start: 12;
+      margin-end: 12;
+      halign: center;
+    }
+
+    Adw.ViewStack stack {
+      enable-transitions: true;
+      vhomogeneous: false;
+      overflow: hidden;
+
+      Adw.ViewStackPage {
+        title: "C";
+        icon-name: "text-x-csrc-symbolic";
+        name: "cc";
+
+        child: GtkSource.View {
+          monospace: true;
+          top-margin: 12;
+          bottom-margin: 12;
+          left-margin: 12;
+          right-margin: 6;
+          pixels-above-lines: 2;
+          pixels-below-lines: 2;
+          pixels-inside-wrap: 2;
+          editable: false;
+          wrap-mode: word_char;
+          valign: start;
+
+          buffer: GtkSource.Buffer c_buffer {
+            enable-undo: false;
+            highlight-syntax: true;
+            highlight-matching-brackets: false;
+          };
+
+          styles [
+            "inline",
+          ]
+        };
+      }
+
+      Adw.ViewStackPage {
+        title: "JavaScript";
+        icon-name: "text-x-javascript-symbolic";
+        name: "javascript";
+
+        child: GtkSource.View {
+          monospace: true;
+          top-margin: 12;
+          bottom-margin: 12;
+          left-margin: 12;
+          right-margin: 6;
+          pixels-above-lines: 2;
+          pixels-below-lines: 2;
+          pixels-inside-wrap: 2;
+          editable: false;
+          wrap-mode: word_char;
+          valign: start;
+
+          buffer: GtkSource.Buffer js_buffer {
+            enable-undo: false;
+            highlight-syntax: true;
+            highlight-matching-brackets: false;
+          };
+
+          styles [
+            "inline",
+          ]
+        };
+      }
+
+      Adw.ViewStackPage {
+        title: "Python";
+        icon-name: "text-x-python-symbolic";
+        name: "python";
+
+        child: GtkSource.View {
+          monospace: true;
+          top-margin: 12;
+          bottom-margin: 12;
+          left-margin: 12;
+          right-margin: 6;
+          pixels-above-lines: 2;
+          pixels-below-lines: 2;
+          pixels-inside-wrap: 2;
+          editable: false;
+          wrap-mode: word_char;
+          valign: start;
+
+          buffer: GtkSource.Buffer python_buffer {
+            enable-undo: false;
+            highlight-syntax: true;
+            highlight-matching-brackets: false;
+          };
+
+          styles [
+            "inline",
+          ]
+        };
+      }
+
+      Adw.ViewStackPage {
+        title: "Rust";
+        icon-name: "text-rust-symbolic";
+        name: "rust";
+
+        child: GtkSource.View {
+          monospace: true;
+          top-margin: 12;
+          bottom-margin: 12;
+          left-margin: 12;
+          right-margin: 6;
+          pixels-above-lines: 2;
+          pixels-below-lines: 2;
+          pixels-inside-wrap: 2;
+          editable: false;
+          wrap-mode: word_char;
+          valign: start;
+
+          buffer: GtkSource.Buffer rust_buffer {
+            enable-undo: false;
+            highlight-syntax: true;
+            highlight-matching-brackets: false;
+          };
+
+          styles [
+            "inline",
+          ]
+        };
+      }
+
+      Adw.ViewStackPage {
+        title: "Vala";
+        icon-name: "text-x-vala-symbolic";
+        name: "vala";
+
+        child: GtkSource.View {
+          monospace: true;
+          top-margin: 12;
+          bottom-margin: 12;
+          left-margin: 12;
+          right-margin: 6;
+          pixels-above-lines: 2;
+          pixels-below-lines: 2;
+          pixels-inside-wrap: 2;
+          editable: false;
+          wrap-mode: word_char;
+          valign: start;
+
+          buffer: GtkSource.Buffer vala_buffer {
+            enable-undo: false;
+            highlight-syntax: true;
+            highlight-matching-brackets: false;
+          };
+
+          styles [
+            "inline",
+          ]
+        };
+      }
+    }
+
+    Gtk.Separator {
+      styles [
+        "card-separator",
+      ]
+    }
+
+    Gtk.Button {
+      action-name: "editor.copy-snippet";
+
+      child: Adw.ButtonContent {
+        halign: center;
+        icon-name: "edit-copy-symbolic";
+        label: _("_Copy Snippet");
+        use-underline: true;
+      };
+
+      styles [
+        "copy-button",
+        "flat",
+      ]
+    }
+  };
+
+  Gtk.ShortcutController {
+    scope: global;
+
+    Gtk.Shortcut {
+      trigger: "<primary><shift>c";
+      action: "action(editor.copy-snippet)";
+    }
+  }
+}
