@@ -12,7 +12,7 @@ template $ElasticPropertiesView: Adw.Bin {
     Adw.Layout {
       name: "wide";
 
-      content: Gtk.Grid {
+      content: Grid {
         column-homogeneous: true;
         row-homogeneous: true;
         column-spacing: 1;
@@ -59,7 +59,7 @@ template $ElasticPropertiesView: Adw.Bin {
     Adw.Layout {
       name: "narrow";
 
-      content: Gtk.Box {
+      content: Box {
         orientation: vertical;
         spacing: 1;
 
@@ -82,7 +82,7 @@ template $ElasticPropertiesView: Adw.Bin {
     }
 
     [damping]
-    Gtk.Stack damping_stack {
+    Stack damping_stack {
       $ElasticPropertyRow damping_row {
         title: _("Damping");
         description-tooltip: _("Information About Damping");

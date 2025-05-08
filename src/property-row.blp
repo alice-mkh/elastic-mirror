@@ -4,7 +4,7 @@ using Adw 1;
 template $ElasticPropertyRow: Adw.Bin {
   hexpand-set: true;
 
-  child: Gtk.Grid {
+  child: Grid {
     column-spacing: 6;
     margin-top: 12;
     margin-bottom: 12;
@@ -13,7 +13,7 @@ template $ElasticPropertyRow: Adw.Bin {
       "header",
     ]
 
-    Gtk.Label {
+    Label {
       margin-start: 12;
       hexpand: true;
       halign: start;
@@ -26,19 +26,19 @@ template $ElasticPropertyRow: Adw.Bin {
       ]
     }
 
-    Gtk.MenuButton {
+    MenuButton {
       valign: center;
       icon-name: "info-outline-symbolic";
       tooltip-text: bind template.description-tooltip;
 
-      popover: Gtk.Popover {
-        child: Gtk.ScrolledWindow {
+      popover: Popover {
+        child: ScrolledWindow {
           hscrollbar-policy: never;
           vscrollbar-policy: never;
           propagate-natural-width: true;
           propagate-natural-height: true;
 
-          child: Gtk.Label {
+          child: Label {
             wrap: true;
             max-width-chars: 30;
             margin-top: 6;
@@ -61,7 +61,7 @@ template $ElasticPropertyRow: Adw.Bin {
       }
     }
 
-    Gtk.SpinButton {
+    SpinButton {
       valign: center;
       margin-end: 12;
       adjustment: adjustment;
@@ -72,7 +72,7 @@ template $ElasticPropertyRow: Adw.Bin {
       }
     }
 
-    Gtk.Scale scale {
+    Scale scale {
       valign: center;
       margin-top: 3;
       margin-bottom: 3;
@@ -87,7 +87,7 @@ template $ElasticPropertyRow: Adw.Bin {
   };
 }
 
-Gtk.Adjustment adjustment {
+Adjustment adjustment {
   upper: bind template.upper;
   lower: bind template.lower;
   value: bind template.value bidirectional;

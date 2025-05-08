@@ -4,12 +4,12 @@ using Adw 1;
 template $ElasticGraphView: Adw.Bin {
   height-request: 279;
 
-  child: Gtk.Box label_box {
+  child: Box label_box {
     valign: end;
     spacing: 12;
     opacity: 0;
 
-    Gtk.Label duration_label {
+    Label duration_label {
       hexpand: true;
       halign: start;
       margin-top: 6;
@@ -21,7 +21,7 @@ template $ElasticGraphView: Adw.Bin {
       ]
     }
 
-    Gtk.Label min_label {
+    Label min_label {
       margin-top: 6;
       margin-bottom: 6;
 
@@ -30,7 +30,7 @@ template $ElasticGraphView: Adw.Bin {
       ]
     }
 
-    Gtk.Label max_label {
+    Label max_label {
       margin-top: 6;
       margin-bottom: 6;
       margin-end: 6;

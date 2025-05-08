@@ -7,7 +7,7 @@ template $ElasticExportView: Adw.Bin {
     "card",
   ]
 
-  child: Gtk.Box {
+  child: Box {
     orientation: vertical;
 
     Adw.InlineViewSwitcher switcher {
@@ -174,13 +174,13 @@ template $ElasticExportView: Adw.Bin {
       }
     }
 
-    Gtk.Separator {
+    Separator {
       styles [
         "card-separator",
       ]
     }
 
-    Gtk.Button {
+    Button {
       action-name: "editor.copy-snippet";
 
       child: Adw.ButtonContent {
@@ -197,10 +197,10 @@ template $ElasticExportView: Adw.Bin {
     }
   };
 
-  Gtk.ShortcutController {
+  ShortcutController {
     scope: global;
 
-    Gtk.Shortcut {
+    Shortcut {
       trigger: "<primary><shift>c";
       action: "action(editor.copy-snippet)";
     }
