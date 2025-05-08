@@ -45,6 +45,12 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.8" date="2025-05-08">
+      <description>
+        <p>Ellipsize Reset button if it doesn't fit otherwise</p>
+        <p>Fix a visual glitch with shadows in interactive preview</p>
+      </description>
+    </release>
     <release version="0.1.7" date="2025-03-19">
       <description>
         <p>Visual refinements to match newer GNOME apps</p>
