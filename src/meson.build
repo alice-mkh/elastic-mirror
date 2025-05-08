@@ -14,6 +14,21 @@ elastic_sources = [
   'window.vala',
 ]
 
+elastic_blueprints = [
+  # Keeping this file as a UI file for now, so we don't get unfixable deprecation warnings
+  # 'gtk/help-overlay.blp',
+
+  'basic-view.blp',
+  'export-view.blp',
+  'graph-view.blp',
+  'interactive-view.blp',
+  'preferences-dialog.blp',
+  'properties-view.blp',
+  'property-row.blp',
+  'transforms-view.blp',
+  'window.blp',
+]
+
 elastic_deps = [
   config_dep,
   dependency('gtk4', version: '>= 4.17.5'),
@@ -24,19 +39,7 @@ elastic_deps = [
 ]
 
 blueprints = custom_target('blueprints',
-  input: files(
-    # Keeping this file as a UI file for now, so we don't get unfixable deprecation warnings
-    # 'gtk/help-overlay.blp',
-    'preferences-dialog.blp',
-    'properties-view.blp',
-    'interactive-view.blp',
-    'basic-view.blp',
-    'graph-view.blp',
-    'property-row.blp',
-    'transforms-view.blp',
-    'window.blp',
-    'export-view.blp',
-  ),
+  input: elastic_blueprints,
   output: '.',
   command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
 )
