@@ -11,6 +11,8 @@ template $ElasticBasicView: Adw.Bin {
       enable-transitions: true;
       vhomogeneous: false;
       vexpand: true;
+      notify::visible-child => $notify_visible_child_cb();
+      notify::transition-running => $notify_transition_running_cb();
 
       $ElasticTransformsView transforms_view {
         spring: bind template.spring;

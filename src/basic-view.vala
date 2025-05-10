@@ -62,4 +62,27 @@ public class Elastic.BasicView : Adw.Bin {
                 stack.visible_child = transforms_view;
         });
     }
+
+    private void reset_animation () {
+        if (stack.visible_child == transforms_view)
+            graph_view.reset ();
+        else
+            transforms_view.reset ();
+    }
+
+    [GtkCallback]
+    private void notify_visible_child_cb () {
+        if (Adw.get_enable_animations (this))
+            return;
+
+        reset_animation ();
+    }
+
+    [GtkCallback]
+    private void notify_transition_running_cb () {
+        if (!Adw.get_enable_animations (this) || stack.transition_running)
+            return;
+
+        reset_animation ();
+    }
 }

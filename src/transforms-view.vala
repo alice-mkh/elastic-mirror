@@ -10,14 +10,14 @@ public class Elastic.TransformsView : Adw.Bin {
                 return;
 
             if (spring != null)
-                spring.changed.disconnect (reset_animation);
+                spring.changed.disconnect (reset);
 
             _spring = value;
 
             if (spring != null)
-                spring.changed.connect (reset_animation);
+                spring.changed.connect (reset);
 
-            reset_animation ();
+            reset ();
         }
     }
 
@@ -86,15 +86,9 @@ public class Elastic.TransformsView : Adw.Bin {
         rotate_bin.transform = new Gsk.Transform ().rotate (r);
     }
 
-    private void reset_animation () {
+    public void reset () {
         animation.value_from = invert ? 1 : 0;
 
         animation.reset ();
-    }
-
-    protected override void unmap () {
-        base.unmap ();
-
-        reset_animation ();
     }
 }

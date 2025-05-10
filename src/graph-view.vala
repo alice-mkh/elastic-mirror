@@ -18,14 +18,14 @@ public class Elastic.GraphView : Adw.Bin {
                 return;
 
             if (spring != null)
-                spring.changed.disconnect (prepare_graph);
+                spring.changed.disconnect (reset);
 
             _spring = value;
 
             if (spring != null)
-                spring.changed.connect (prepare_graph);
+                spring.changed.connect (reset);
 
-            prepare_graph ();
+            reset ();
         }
     }
 
@@ -95,7 +95,7 @@ public class Elastic.GraphView : Adw.Bin {
         max_label.label = _("Max: %.2lf").printf (max);
     }
 
-    private void prepare_graph () {
+    public void reset () {
         animation.reset ();
 
         points = {};
@@ -311,12 +311,6 @@ public class Elastic.GraphView : Adw.Bin {
         snapshot.append_stroke (filled_path, stroke, stroke_color);
 
         base.snapshot (snapshot);
-    }
-
-    protected override void unmap () {
-        base.unmap ();
-
-        prepare_graph ();
     }
 
     protected override void realize () {
