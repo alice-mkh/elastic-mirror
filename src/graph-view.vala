@@ -7,9 +7,6 @@ public class Elastic.GraphView : Adw.Bin {
     private const double END_VALUE = 1;
     private const int N_POINTS = 1000;
 
-    private const string YELLOW_1 = "#f9f06b";
-    private const string YELLOW_5 = "#e5a50a";
-
     private SpringParams _spring;
     public SpringParams spring {
         get { return _spring; }
