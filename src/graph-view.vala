@@ -194,7 +194,6 @@ public class Elastic.GraphView : Adw.Bin {
         var style_manager = Adw.StyleManager.get_default ();
         bool dark = style_manager.dark;
         bool hc = style_manager.high_contrast;
-        var accent = style_manager.accent_color;
 
         int width = get_width ();
         int height = get_height ();
@@ -296,18 +295,64 @@ public class Elastic.GraphView : Adw.Bin {
             transform_y (height, points[0].value)
         );
 
-        var fill_color = accent.to_rgba ();
-        fill_color.alpha = 0.2f;
-
         path = builder.to_path ();
-        snapshot.append_fill (path, EVEN_ODD, fill_color);
 
-        var stroke_color = accent.to_standalone_rgba (dark);
+        snapshot.push_fill (path, EVEN_ODD);
+        append_background (snapshot, false, 0.2f);
+//        snapshot.append_color (fill_color, rect);
+        snapshot.pop ();
 
         stroke = new Gsk.Stroke (2);
-        snapshot.append_stroke (filled_path, stroke, stroke_color);
+        snapshot.push_stroke (filled_path, stroke);
+        append_background (snapshot, true, 1.0f);
+//        snapshot.append_color (stroke_color, rect);
+        snapshot.pop ();
 
         base.snapshot (snapshot);
+    }
+
+    private inline Gdk.RGBA adjust_color (Gdk.RGBA rgba, bool standalone, bool dark, float alpha) {
+        if (standalone)
+            rgba = Adw.rgba_to_standalone (rgba, dark);
+
+        rgba.alpha *= alpha;
+
+        return rgba;
+    }
+
+    private void append_background (Gtk.Snapshot snapshot, bool standalone, float alpha) {
+        var style_manager = Adw.StyleManager.get_default ();
+        var accent = style_manager.accent_color;
+        bool dark = style_manager.dark;
+        int width = get_width ();
+        int height = get_height ();
+        Graphene.Rect rect = {{ 0, 0 }, { width, height }};
+
+        var colors = Season.get_current ()?.get_colors ();
+
+        if (colors == null) {
+            var color = accent.to_rgba ();
+
+            color = adjust_color (color, standalone, dark, alpha);
+
+            snapshot.append_color (color, rect);
+
+            return;
+        }
+
+        Gsk.ColorStop[] stops = {};
+
+        for (int i = 0; i < colors.length; i++) {
+            Gdk.RGBA color = {};
+            assert (color.parse (colors[i]));
+            color = adjust_color (color, standalone, dark, alpha);
+
+            float offset = (float) i / (float) (colors.length - 1);
+            Gsk.ColorStop stop = { offset, color };
+            stops += stop;
+        }
+
+        snapshot.append_linear_gradient (rect, { 0, 0 }, { width, 0 }, stops);
     }
 
     protected override void realize () {

@@ -6,6 +6,7 @@ elastic_sources = [
   'interactive-view.vala',
   'main.vala',
   'preferences-dialog.vala',
+  'pride.vala',
   'properties-view.vala',
   'property-row.vala',
   'spring-params.vala',
