@@ -299,13 +299,11 @@ public class Elastic.GraphView : Adw.Bin {
 
         snapshot.push_fill (path, EVEN_ODD);
         append_background (snapshot, false, 0.2f);
-//        snapshot.append_color (fill_color, rect);
         snapshot.pop ();
 
         stroke = new Gsk.Stroke (2);
         snapshot.push_stroke (filled_path, stroke);
         append_background (snapshot, true, 1.0f);
-//        snapshot.append_color (stroke_color, rect);
         snapshot.pop ();
 
         base.snapshot (snapshot);
