@@ -45,6 +45,11 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.9" date="2025-05-30">
+      <description>
+        <p>Graph view improvements</p>
+      </description>
+    </release>
     <release version="0.1.8" date="2025-05-08">
       <description>
         <p>Ellipsize Reset button if it doesn't fit otherwise</p>
