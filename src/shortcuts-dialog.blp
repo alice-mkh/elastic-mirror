@@ -1,0 +1,73 @@
+using Gtk 4.0;
+using Adw 1;
+
+Adw.ShortcutsDialog shortcuts_dialog {
+  Adw.ShortcutsSection {
+    title: _("General");
+
+    Adw.ShortcutsItem {
+      title: _("Open Menu");
+      accelerator: "F10";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    Adw.ShortcutsItem {
+      title: _("Show Preferences");
+      action-name: "app.preferences";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Show Shortcuts");
+      action-name: "app.shortcuts";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    Adw.ShortcutsItem {
+      title: _("Close Current Window");
+      accelerator: "<Control>W";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Quit App");
+      action-name: "app.quit";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: _("Editor");
+
+    Adw.ShortcutsItem {
+      title: _("Basic View");
+      action-name: "editor.basic-view";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Interactive View");
+      action-name: "editor.interactive-view";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Run Animation");
+      action-name: "editor.run-animation";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Toggle Graph");
+      action-name: "editor.toggle-graph";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    Adw.ShortcutsItem {
+      title: _("Copy Snippet");
+      action-name: "editor.copy-snippet";
+    }
+
+    Adw.ShortcutsItem {
+      title: _("Reset to Defaults");
+      action-name: "editor.reset";
+    }
+  }
+}

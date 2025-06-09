@@ -17,8 +17,6 @@
     <file>templates/rust.tmpl</file>
     <file>templates/vala.tmpl</file>
 
-    <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
-
     <file preprocess="xml-stripblanks">basic-view.ui</file>
     <file preprocess="xml-stripblanks">export-view.ui</file>
     <file preprocess="xml-stripblanks">graph-view.ui</file>
@@ -26,6 +24,7 @@
     <file preprocess="xml-stripblanks">preferences-dialog.ui</file>
     <file preprocess="xml-stripblanks">properties-view.ui</file>
     <file preprocess="xml-stripblanks">property-row.ui</file>
+    <file preprocess="xml-stripblanks">shortcuts-dialog.ui</file>
     <file preprocess="xml-stripblanks">transforms-view.ui</file>
     <file preprocess="xml-stripblanks">window.ui</file>
 

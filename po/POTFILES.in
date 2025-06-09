@@ -1,7 +1,6 @@
 data/app.drey.Elastic.desktop.in
 data/app.drey.Elastic.gschema.xml
 data/app.drey.Elastic.metainfo.xml.in
-src/gtk/help-overlay.ui
 src/application.vala
 src/basic-view.blp
 src/export-view.blp
@@ -9,5 +8,6 @@ src/graph-view.vala
 src/preferences-dialog.blp
 src/properties-view.blp
 src/property-row.blp
+src/shortcuts-dialog.blp
 src/window.blp
 src/window.vala

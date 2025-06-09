@@ -16,9 +16,6 @@ elastic_sources = [
 ]
 
 elastic_blueprints = [
-  # Keeping this file as a UI file for now, so we don't get unfixable deprecation warnings
-  # 'gtk/help-overlay.blp',
-
   'basic-view.blp',
   'export-view.blp',
   'graph-view.blp',
@@ -26,6 +23,7 @@ elastic_blueprints = [
   'preferences-dialog.blp',
   'properties-view.blp',
   'property-row.blp',
+  'shortcuts-dialog.blp',
   'transforms-view.blp',
   'window.blp',
 ]
