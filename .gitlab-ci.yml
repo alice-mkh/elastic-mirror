@@ -14,12 +14,19 @@ flatpak:
 
 flatpak-aarch64:
   extends: '.flatpak@aarch64'
-  stage: test
 
-lint:
+vala-lint:
   image: "valalang/lint:latest"
   script:
     - io.elementary.vala-lint src
+
+blueprint-format:
+  image: fedora:latest
+  before_script:
+    - dnf install -y blueprint-compiler
+    - shopt -s globstar
+  script:
+    - blueprint-compiler format **/*.blp
 
 potfiles:
   image: fedora:latest
