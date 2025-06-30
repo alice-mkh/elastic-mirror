@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-24 11:21+0000\n"
-"PO-Revision-Date: 2024-04-27 16:24+0200\n"
+"POT-Creation-Date: 2025-06-30 12:13+0000\n"
+"PO-Revision-Date: 2025-06-30 23:39+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -22,7 +22,7 @@ msgstr ""
 "X-Generator: Poedit 2.2.1\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastika"
 
@@ -35,7 +35,7 @@ msgstr "Oblikujte animacije vzmeti"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "vzmt;animacija;animacije;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "Uporabi dušenje"
 
@@ -95,84 +95,19 @@ msgstr "Interaktivni predogled"
 msgid "Code export"
 msgstr "Izvoz kode"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Splošno"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Odpri meni"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Pokaži nastavitve"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Pokaže tipkovne bližnjice‫"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Zapre trenutno okno"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Zapusti program"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Odpre urejevalnik"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Osnovni pogled"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Interaktivni pogled"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Zaženi animacijo"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Preklopi graf"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Kopira delček"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Obnovi na privzeto"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "Martin Srebotnjak <miles@filmsi.net>"
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "Začetna hitrost"
 
-#: src/basic-view.ui:33
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "Informacije o začetni hitrosti"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -182,34 +117,31 @@ msgstr ""
 "trajanja. To je uporabno pri dokončanju potez z animacijo ali za več "
 "odskakovanja v obe smeri."
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Preklopi graf"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Zaženi animacijo"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "_Kopiraj delček"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "Najm.: %.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "Najv.: %.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Trajanje: %.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -225,19 +157,19 @@ msgstr ""
 "Če morate uvoziti vrednosti iz drugega ogrodja, ki uporablja dušenje, lahko "
 "namesto tega preklopite na dušenje."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "Prednost ima dušenje, ne faktor dušenja"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Dušenje"
 
-#: src/properties-view.ui:22
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "Informacije o dušenju"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -247,15 +179,15 @@ msgstr ""
 "počivala brez nihajev, nižje vrednosti za ustvarjanje nihaja, višje "
 "vrednosti za upočasnitev vzmeti."
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "Faktor dušenja"
 
-#: src/properties-view.ui:40
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "Informacije o faktorju dušenja"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -265,43 +197,43 @@ msgstr ""
 "nihanja, nižje vrednosti ustvarjajo nihanje, višje vrednosti upočasnijo "
 "vzmet."
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "Masa"
 
-#: src/properties-view.ui:59
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "Informacije o masi"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr "Masa pritrjenega predmeta. Večja je masa, dlje se vzmet ustavlja."
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "Togost"
 
-#: src/properties-view.ui:76
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "Informacije o togosti"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "Togost vzmeti. Večja kot je togost, hitreje se vzmet krči."
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:93
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "Informacije o Epsilonu"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -311,38 +243,78 @@ msgstr ""
 "animacija ne traja predolgo, ampak dovolj majhna, da na koncu ni vidnega "
 "skoka."
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr "_Ponastavi"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Splošno"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Odpre meni"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Pokaže lastnosti"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Pokaže tipkovne bližnjice"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Zapre trenutno okno"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Zapusti program"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Urejevalnik"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Osnovni pogled"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Interaktivni pogled"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Kopira delček"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "Ponastavi na privzete vrednosti"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_Ponastavi"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "Glavni meni"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
 msgstr "Osnovno"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "Odzivno"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "_Možnosti"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "_Tipkovne bližnjice"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "_O programu Elastika"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Kopirano na odložišče"
