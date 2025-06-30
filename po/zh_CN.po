@@ -2,14 +2,14 @@
 # Copyright (C) 2023 elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
 # Luming Zh <lumingzh@qq.com>, 2023.
-# lumingzh <lumingzh@qq.com>, 2023-2024.
+# lumingzh <lumingzh@qq.com>, 2023-2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-24 11:21+0000\n"
-"PO-Revision-Date: 2024-05-19 20:15+0800\n"
+"POT-Creation-Date: 2025-06-30 12:13+0000\n"
+"PO-Revision-Date: 2025-07-01 07:30+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -17,10 +17,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Gtranslator 46.1\n"
+"X-Generator: Gtranslator 48.0\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -33,7 +33,7 @@ msgstr "设计弹簧动画"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;弹簧;跳跃;动画;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "使用阻尼"
 
@@ -91,84 +91,19 @@ msgstr "交互预览"
 msgid "Code export"
 msgstr "代码导出"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "常规"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "打开菜单"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "显示首选项"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "显示快捷键"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "关闭当前窗口"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "退出应用"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "编辑器"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "基础视图"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "交互视图"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "运行动画"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "切换图表"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "复制代码片段"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "重置为默认值"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "lumingzh <lumingzh@qq.com>"
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "初始速率"
 
-#: src/basic-view.ui:33
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "关于初始速率的信息"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -177,34 +112,31 @@ msgstr ""
 "初始速率影响动画曲线的开始而不改变时长。这在使用动画结束手势时有用，或使其在"
 "任一方向弹跳更多。"
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "切换图表"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "运行动画"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "复制片段(_C)"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "最小：%.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "最大：%.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "时长：%.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -218,19 +150,19 @@ msgstr ""
 "\n"
 "如果您需要从另一个使用阻尼的框架导入数值，您可以相应的切换为阻尼。"
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "首选阻尼而不是阻尼比"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "阻尼"
 
-#: src/properties-view.ui:22
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "关于阻尼的信息"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -239,15 +171,15 @@ msgstr ""
 "弹簧振动的程度。设为标记的数值可不带振动的将弹簧尽可能快速带至静止状态，较低"
 "的数值会创造振动，较高的数值会减慢弹簧。"
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "阻尼比"
 
-#: src/properties-view.ui:40
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "关于阻尼比的信息"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -256,43 +188,43 @@ msgstr ""
 "弹簧振动的程度。设为 1 可不带振动的将弹簧尽可能快速带至静止状态，较低的数值会"
 "创造振动，较高的数值会减慢弹簧。"
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "质量"
 
-#: src/properties-view.ui:59
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "关于质量的信息"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr "附带对象的质量。质量越大，弹簧静止需要的时间越长。"
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "刚性"
 
-#: src/properties-view.ui:76
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "关于刚性的信息"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "弹簧的刚性。刚性越大，弹簧收缩越快。"
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "伊普西隆"
 
-#: src/properties-view.ui:93
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "关于伊普西隆的信息"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -301,41 +233,93 @@ msgstr ""
 "决定停止模拟的时间。该数值应足够大而使动画不至于持续太长，但也应足够小使动画"
 "末尾没有可见的跳过。"
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr "重置(_R)"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "常规"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "打开菜单"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "显示首选项"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "显示快捷键"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "关闭当前窗口"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "退出应用"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "编辑器"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "基础视图"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "交互视图"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "复制代码片段"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "重置为默认值"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "重置(_R)"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "主菜单"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
 msgstr "基础"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "交互"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "首选项(_P)"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "键盘快捷键(_K)"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "关于 Elastic(_A)"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "已复制到剪贴板"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Run Animation"
+#~ msgstr "运行动画"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Toggle Graph"
+#~ msgstr "切换图表"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Reset to Defaults"
+#~ msgstr "重置为默认值"
 
 #~ msgid "Alice Mikhaylenko"
 #~ msgstr "Alice Mikhaylenko"
