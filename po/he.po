@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-24 11:21+0000\n"
-"PO-Revision-Date: 2024-04-26 10:33+0300\n"
+"POT-Creation-Date: 2025-06-30 12:13+0000\n"
+"PO-Revision-Date: 2025-07-08 11:28+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <heb-bugzap@hamakor.org.il>\n"
 "Language: he\n"
@@ -17,10 +17,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: ‪nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "אלסטיק"
 
@@ -33,7 +33,7 @@ msgstr "עיצוב הנפשות קפיצים"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "קפיץ;הנפשה;הנפשות;GNOME;גנום;אדוויטה;Adwaita;GTK;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "להשתמש בריסון"
 
@@ -93,84 +93,19 @@ msgstr "תצוגה מקדימה אינטראקטיבית"
 msgid "Code export"
 msgstr "ייצוא קוד"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "כללי"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "פתיחת תפריט"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "הצגת העדפות"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "הצגת קיצורי מקשים"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "סגירת החלון הנוכחי"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "יציאה מהיישום"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "עורך"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "תצוגה בסיסית"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "תצוגה אינטראקטיבית"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "הרצת הנפשה"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "הצגת/הסתרת תרשים"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "העתקת מקטע"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "איפוס לברירות מחדל"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "ירון שהרבני <sh.yaron@gmail.com>"
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "מהירות התחלתית"
 
-#: src/basic-view.ui:33
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "מידע על מהירות התחלתית"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -179,34 +114,31 @@ msgstr ""
 "מהירות התחלתית משפיעה על תחילת עקומת ההנפשה מבלי לשנות את משך הזמן. חיוני "
 "לסיום מחוות עם הנפשה או כדי להגביר את הקפיצה בשני הכיוונים."
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "הצגת/הסתרת תרשים"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "הרצת הנפשה"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "ה_עתקת מקטע"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "מזערי: %.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "מרבי: %.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "משך: %.0lf מ״ש"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -220,19 +152,19 @@ msgstr ""
 "\n"
 "אם צריך לייבא ערכים מתשתית אחרת שמשתמשת בריסון, אפשר להחליף לריסון במקום."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "להעדיף ריסון על יחס ריסון"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "ריסון"
 
-#: src/properties-view.ui:22
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "מידע על ריסון"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -242,15 +174,15 @@ msgstr ""
 "שיותר מהר ללא היטלטות, ערכים קטנים יותר כדי ליצור היטלטלות, ערכים גדולים "
 "יותר כדי להאט את הקפיץ."
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "יחס ריסון"
 
-#: src/properties-view.ui:40
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "מידע על יחס ריסון"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -260,44 +192,44 @@ msgstr ""
 "היטלטלות, ערכים נמוכים יותר יוצרים היטלטלות, ערכים גבוהים יותר מאטים את "
 "הקפיץ."
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "מסה"
 
-#: src/properties-view.ui:59
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "מידע על מסה"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr ""
 "המסה של העצם המחובר. ככל שהמסה גדולה יותר כך ייקח לקפיץ יותר זמן לעצור."
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "קשיחות"
 
-#: src/properties-view.ui:76
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "מידע על קשיחות"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "קשיחות הקפיץ. ככל שהוא יותר קשיח, ככה הקפיץ מתכווץ מהר יותר."
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "אפסילון"
 
-#: src/properties-view.ui:93
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "מידע על אפסילון"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -306,41 +238,93 @@ msgstr ""
 "קובע מתי לעצור את ההדמיה. הערך הזה צריך להיות גדול מספיק כך שההנפשה לא תהיה "
 "ארוכה מדי, אך קטן מספיק כדי שלא תתרחש קפיצה חזותית בסוף."
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr "_איפוס"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "כללי"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "פתיחת תפריט"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "הצגת העדפות"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "הצגת קיצורי מקשים"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "סגירת החלון הנוכחי"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "יציאה מהיישום"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "עורך"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "תצוגה בסיסית"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "תצוגה אינטראקטיבית"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "העתקת מקטע"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "איפוס לברירות מחדל"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_איפוס"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "תפריט ראשי"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
 msgstr "בסיסי"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "אינטראקטיבי"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "ה_עדפות"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "_קיצורי מקלדת"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "_על אלסטיק"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "הועתק ללוח הגזירים"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Run Animation"
+#~ msgstr "הרצת הנפשה"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Toggle Graph"
+#~ msgstr "הצגת/הסתרת תרשים"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Reset to Defaults"
+#~ msgstr "איפוס לברירות מחדל"
 
 #~ msgid "Alice Mikhaylenko"
 #~ msgstr "אליס מיכאילנקו"
