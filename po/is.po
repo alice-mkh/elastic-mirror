@@ -2,14 +2,14 @@
 # Copyright (C) 2024 elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
 #
-# Ingirafn Steinarsson <ingirafn@this.is>, 2024.
-# Sveinn í Felli <sv1@fellsnet.is>, 2024.
+# Ingirafn Steinarsson <ingirafn@this.is>, 2024, 2025.
+# SPDX-FileCopyrightText: 2024, 2025 Sveinn í Felli <sv1@fellsnet.is>
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-05-05 18:13+0000\n"
-"PO-Revision-Date: 2024-05-10 07:51+0000\n"
+"POT-Creation-Date: 2025-07-10 23:55+0000\n"
+"PO-Revision-Date: 2025-07-22 15:59+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
 "Language: is\n"
@@ -17,10 +17,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.04.3\n"
+"X-Generator: Lokalize 23.08.5\n"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -33,7 +33,7 @@ msgstr "Hanna fjöðrun fyrir hreyfimyndir"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "fjaðrandi;hreyfimynd;hreyfimyndir;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "Nota dempun"
 
@@ -84,7 +84,7 @@ msgstr "Upphafsskjár"
 
 #: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
-msgstr "Hreyfi línurit"
+msgstr "Hreyfilínurit"
 
 #: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
@@ -94,84 +94,19 @@ msgstr "Gangvirk forskoðun"
 msgid "Code export"
 msgstr "Flytja út kóða"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Almennt"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Opna valmynd"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Sýna valmöguleika"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Sýna flýtilykla"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Loka þessum glugga"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Slökkva á forriti"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Ritill"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Einföld sýn"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Gangvirk sýn"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Keyra hreyfimynd"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Víxla af/á hnitamynd"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Afrita brot"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Endurstilla í forvalið"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "Ingirafn, ingirafn at this dot is ,2023"
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
-msgstr "Upphafs hraði"
+msgstr "Upphafshraði"
 
-#: src/basic-view.ui:33
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "Upplýsingar um upphafshraða"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -181,34 +116,31 @@ msgstr ""
 "breytatíma-lengd hennar. Þetta er nytsamlegt þegar hreyfimyndin er snyrt "
 "til, eðatil að láta hana togna meira í aðrahvora áttina."
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Víxla af/á hnitamynd"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Keyra hreyfimynd"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "_Afrita brot"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
-msgstr "Min: %.2lf"
+msgstr "Lágm: %.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
-msgstr "Max: %.2lf"
+msgstr "Hám: %.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Lengd: %.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -223,19 +155,19 @@ msgstr ""
 "Ef þú þarft að flytja inn gildi úr öðru stoðkerfi sem notar dempun, getur "
 "þúskipt yfir í dempun í staðin."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "Nota dempun í staðin fyrir dempunar hlutfall"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Dempun"
 
-#: src/properties-view.ui:22
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "Upplýsingar um dempun"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -245,15 +177,15 @@ msgstr ""
 "meðengri sveiflutíðni, lægri til að búa til sveiflutíðni, hærri til aðminnka "
 "sveiflutíðni."
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "Dempunar hlutfall"
 
-#: src/properties-view.ui:40
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "Upplýsingar um dempunar hlutfall"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -263,29 +195,29 @@ msgstr ""
 "engin fjöðrun er. Lægri gildi til að mynda sveiflu, lægri gildi "
 "aukasveifluna, hærri gildinhægja á sveiflunni."
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "Massi"
 
-#: src/properties-view.ui:59
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "Upplýsingar um massa"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
 msgstr "Massi hlutarins. Því meiri sem massinn er, Því lengur fjaðrarhann."
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "Stífleiki"
 
-#: src/properties-view.ui:76
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "Upplýsingar um stífleika"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -293,16 +225,15 @@ msgstr ""
 "Stífleikinn í fjöðruninni . Því meiri stífni, því hraðar gengurfjöðrunin "
 "niður."
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "Epsílon"
 
-#: src/properties-view.ui:93
-#| msgid "Information about Epsilon"
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "Upplýsingar um Epsílon"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -312,38 +243,91 @@ msgstr ""
 "svohreyfimyndin standi ekki of lengi, en um leið nógu lítil svo það sé "
 "ekkertsjáanlegt hökkt í endann."
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr "_Endurstilla"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Almennt"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Opna valmynd"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Sýna valmöguleika"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Sýna flýtilykla"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Loka þessum glugga"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Slökkva á forriti"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Ritill"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Einföld sýn"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Gangvirk sýn"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Afrita brot"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "Endurstilla í forvalið"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_Endurstilla"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "Aðal valmynd"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
 msgstr "Einfalt"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "Gagnvirkt"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "K_jörstillingar"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "_Flýtilyklar"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "_Um Eleastic"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Afritað á klippispjald"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Run Animation"
+#~ msgstr "Keyra hreyfimynd"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Toggle Graph"
+#~ msgstr "Víxla af/á hnitamynd"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Reset to Defaults"
+#~ msgstr "Endurstilla í forvalið"
+
