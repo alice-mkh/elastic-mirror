@@ -2,6 +2,12 @@
   --card-border: var(--card-shade-color);
 }
 
+@media (prefers-contrast: more) {
+  :root {
+    --card-border: var(--border-color);
+  }
+}
+
 .card-separator {
   background: var(--card-border);
 }
