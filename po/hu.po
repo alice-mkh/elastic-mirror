@@ -1,14 +1,14 @@
 # Hungarian translation for Elastic.
-# Copyright (C) 2023, 2024 Free Software Foundation, Inc.
+# Copyright (C) 2023, 2024, 2025 Free Software Foundation, Inc.
 # This file is distributed under the same license as the Elastic package.
 #
-# Balázs Úr <ur.balazs at fsf dot hu>, 2023, 2024.
+# Balázs Úr <ur.balazs at fsf dot hu>, 2023, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-04-24 11:21+0000\n"
-"PO-Revision-Date: 2024-05-19 11:45+0200\n"
+"POT-Creation-Date: 2025-08-18 15:52+0000\n"
+"PO-Revision-Date: 2025-09-01 13:48+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -16,23 +16,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.08.4\n"
+"X-Generator: Lokalize 24.12.3\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Rugó"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Rugós animációk tervezése"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "rugó;animáció;animációk;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "Csillapítás használata"
 
@@ -92,85 +92,19 @@ msgstr "Interaktív előnézet"
 msgid "Code export"
 msgstr "Kódexportálás"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Általános"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Menü megnyitása"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Beállítások megjelenítése"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Gyorsbillentyűk megjelenítése"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Jelenlegi ablak bezárása"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Kilépés az alkalmazásból"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Szerkesztő"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Egyszerű nézet"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Interaktív nézet"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Animáció futtatása"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Grafikon be- és kikapcsolása"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Kódrészlet másolása"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Visszaállítás az alapértékekre"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "Úr Balázs <ur dot balazs at fsf dot hu>, 2023."
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "Kezdeti sebesség"
 
-#: src/basic-view.ui:33
-#| msgid "Information about Initial Velocity"
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "Információ a kezdeti sebességről"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -180,34 +114,31 @@ msgstr ""
 "megváltoztatása nélkül. Ez akkor hasznos, ha a kézmozdulatok animációval "
 "fejeződnek be, vagy ha az valamelyik irányban jobban pattogtatásra kerül."
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Grafikon be- és kikapcsolása"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Animáció futtatása"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "Kódrészlet _másolása"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "Legkisebb: %.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "Legnagyobb: %.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Időtartam: %.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -224,20 +155,19 @@ msgstr ""
 "Ha egy másik, csillapítást használó keretrendszerből kell értékeket "
 "importálnia, akkor átválthat a csillapításra helyette."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "Csillapítás előnyben részesítése a csillapítási arány helyett"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Csillapítás"
 
-#: src/properties-view.ui:22
-#| msgid "Information about Damping"
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "Információ a csillapításról"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -247,16 +177,15 @@ msgstr ""
 "leghamarabb nyugalomba kerüljön rezgés nélkül, az alacsonyabb értékek "
 "rezgést eredményeznek, a magasabb értékek pedig lelassítják a rugót."
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "Csillapítási arány"
 
-#: src/properties-view.ui:40
-#| msgid "Information about Damping Ratio"
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "Információ a csillapítási arányról"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -266,16 +195,15 @@ msgstr ""
 "nyugalomba kerüljön rezgés nélkül, az alacsonyabb értékek rezgést "
 "eredményeznek, a magasabb értékek pedig lelassítják a rugót."
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "Tömeg"
 
-#: src/properties-view.ui:59
-#| msgid "Information about Mass"
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "Információ a tömegről"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -283,16 +211,15 @@ msgstr ""
 "A csatolt objektum tömege. Minél nagyobb a tömeg, annál hosszabb ideig tart "
 "a rugó megállása."
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "Merevség"
 
-#: src/properties-view.ui:76
-#| msgid "Information about Stiffness"
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "Információ a merevségről"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -300,16 +227,15 @@ msgstr ""
 "A rugó merevsége. Minél nagyobb a merevség, annál gyorsabban húzódik össze a "
 "rugó."
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "Epszilon"
 
-#: src/properties-view.ui:93
-#| msgid "Information about Epsilon"
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "Információ az epszilonról"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -319,38 +245,98 @@ msgstr ""
 "nagynak kell lennie ahhoz, hogy az animáció ne tartson túl sokáig, de elég "
 "kicsinek ahhoz, hogy ne legyen látható ugrás a végén."
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr "_Visszaállítás"
+#: src/shortcuts-dialog.blp:6
+#| msgctxt "shortcut window"
+#| msgid "General"
+msgid "General"
+msgstr "Általános"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+#| msgctxt "shortcut window"
+#| msgid "Open Menu"
+msgid "Open Menu"
+msgstr "Menü megnyitása"
+
+#: src/shortcuts-dialog.blp:16
+#| msgctxt "shortcut window"
+#| msgid "Show Preferences"
+msgid "Show Preferences"
+msgstr "Beállítások megjelenítése"
+
+#: src/shortcuts-dialog.blp:21
+#| msgctxt "shortcut window"
+#| msgid "Show Shortcuts"
+msgid "Show Shortcuts"
+msgstr "Gyorsbillentyűk megjelenítése"
+
+#: src/shortcuts-dialog.blp:28
+#| msgctxt "shortcut window"
+#| msgid "Close Current Window"
+msgid "Close Current Window"
+msgstr "Jelenlegi ablak bezárása"
+
+#: src/shortcuts-dialog.blp:33
+#| msgctxt "shortcut window"
+#| msgid "Quit App"
+msgid "Quit App"
+msgstr "Kilépés az alkalmazásból"
+
+#: src/shortcuts-dialog.blp:39
+#| msgctxt "shortcut window"
+#| msgid "Editor"
+msgid "Editor"
+msgstr "Szerkesztő"
+
+#: src/shortcuts-dialog.blp:42
+#| msgctxt "shortcut window"
+#| msgid "Basic View"
+msgid "Basic View"
+msgstr "Egyszerű nézet"
+
+#: src/shortcuts-dialog.blp:47
+#| msgctxt "shortcut window"
+#| msgid "Interactive View"
+msgid "Interactive View"
+msgstr "Interaktív nézet"
+
+#: src/shortcuts-dialog.blp:64
+#| msgctxt "shortcut window"
+#| msgid "Copy Snippet"
+msgid "Copy Snippet"
+msgstr "Kódrészlet másolása"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "Visszaállítás az alapértékekre"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_Visszaállítás"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "Főmenü"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
 msgstr "Egyszerű"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "Interaktív"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "_Beállítások"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "_Gyorsbillentyűk"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "A Rugó _névjegye"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Vágólapra másolva"
