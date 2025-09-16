@@ -45,6 +45,28 @@
   </screenshots>
 
   <releases>
+    <release version="1.0" date="2025-09-16">
+      <description>
+        <p>New shortcuts dialog</p>
+        <p>Updated translations:</p>
+        <ul>
+          <li>Basque</li>
+          <li>Brazilian Portuguese</li>
+          <li>Chinese (China)</li>
+          <li>Danish</li>
+          <li>Georgian</li>
+          <li>Hebrew</li>
+          <li>Hungarian</li>
+          <li>Icelandic</li>
+          <li>Russian</li>
+          <li>Slovenian</li>
+          <li>Spanish</li>
+          <li>Swedish</li>
+          <li>Turkish</li>
+          <li>Ukrainian</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.9" date="2025-05-30">
       <description>
         <p>Graph view improvements</p>
