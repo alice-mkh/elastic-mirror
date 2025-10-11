@@ -2,14 +2,14 @@
 # Copyright (C) 2023 THE elastic'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
 # Philip Goto <philip.goto@gmail.com>, 2023.
-# Nathan Follens <nfollens@gnome.org>, 2024.
+# Nathan Follens <nfollens@gnome.org>, 2024, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-07-29 20:37+0000\n"
-"PO-Revision-Date: 2024-10-28 23:04+0100\n"
+"POT-Creation-Date: 2025-10-10 16:52+0000\n"
+"PO-Revision-Date: 2025-10-11 23:37+0200\n"
 "Last-Translator: Nathan Follens <nfollens@gnome.org>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
@@ -17,25 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.6\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11 src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Ontwerp veeranimaties"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr ""
-"spring;animation;animations;GNOME;GTK;Adwaita;veer;animatie;animaties;"
-"elastiek;elastisch;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;veer;animatie;animaties;elastiek;elastisch;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "Demping gebruiken"
 
@@ -53,11 +50,10 @@ msgstr "Meest recent geselecteerde taal."
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
-"Elastic allows to design and export spring physics-based animations to use "
-"with libadwaita."
+"Elastic allows to design and export spring physics-based animations to use with libadwaita."
 msgstr ""
-"Elastic maakt het mogelijk om op veerfysica gebaseerde animaties te "
-"ontwerpen en te exporteren voor gebruik met libadwaita."
+"Elastic maakt het mogelijk om op veerfysica gebaseerde animaties te ontwerpen en te exporteren "
+"voor gebruik met libadwaita."
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
@@ -65,9 +61,7 @@ msgstr "Functies:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
-msgstr ""
-"Bekijk een voorvertoning van translatie-, rotatie- en "
-"schalingstransformaties."
+msgstr "Bekijk een voorvertoning van translatie-, rotatie- en schalingstransformaties."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
@@ -97,260 +91,239 @@ msgstr "Interactieve voorvertoning"
 msgid "Code export"
 msgstr "Codeuitvoer"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Algemeen"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Menu openen"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Voorkeuren tonen"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Sneltoetsen tonen"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Huidig venster sluiten"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Afsluiten"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Bewerker"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Basisweergave"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Interactieve weergave"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Animatie starten"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Grafiek omschakelen"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Fragment kopiëren"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Standaardinstellingen herstellen"
-
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr ""
 "Philip Goto <philip.goto@gmail.com>\n"
 "Meer info over GNOME-NL https://nl.gnome.org"
 
-#: src/basic-view.ui:80
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "Initiële snelheid"
 
-#: src/basic-view.ui:81
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "Informatie over initiële snelheid"
 
-#: src/basic-view.ui:82
+#: src/basic-view.blp:72
 msgid ""
-"Initial velocity affects the beginning of the animation curve without "
-"changing duration. This is useful when finishing gestures with an animation, "
-"or to make it bounce more in either direction."
+"Initial velocity affects the beginning of the animation curve without changing duration. This "
+"is useful when finishing gestures with an animation, or to make it bounce more in either "
+"direction."
 msgstr ""
-"Initiële snelheid beïnvloedt het begin van de animatiekromme zonder de duur "
-"te veranderen. Dit is nuttig bij het afmaken van gebaren met een animatie, "
-"of om het meer te laten stuiteren in beide richtingen."
+"Initiële snelheid beïnvloedt het begin van de animatiekromme zonder de duur te veranderen. Dit "
+"is nuttig bij het afmaken van gebaren met een animatie, of om het meer te laten stuiteren in "
+"beide richtingen."
 
-#: src/basic-view.ui:100
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Grafiek omschakelen"
 
-#: src/basic-view.ui:112
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Animatie starten"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "Fragment _kopiëren"
 
-#: src/graph-view.vala:91
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "Min: %.2lf"
 
-#: src/graph-view.vala:96
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "Max: %.2lf"
 
-#: src/graph-view.vala:119
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Duur: %.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:7
 msgid ""
-"Damping determines how much the spring oscillates. Damping ratio is a more "
-"convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it’s easier to work with.\n"
+"Damping determines how much the spring oscillates. Damping ratio is a more convenient parameter "
+"adjusted to behave the same way regardless of mass and stiffness, and most of the time it’s "
+"easier to work with.\n"
 "\n"
-"If you need to import values from another framework that uses damping, you "
-"can switch to damping instead."
+"If you need to import values from another framework that uses damping, you can switch to "
+"damping instead."
 msgstr ""
-"Demping bepaalt hoeveel de veer oscilleert. Dempingsverhouding is een "
-"handigere parameter die is aangepast om zich op dezelfde manier te gedragen "
-"ongeacht massa en stijfheid, en is meestal gemakkelijker om mee te werken.\n"
+"Demping bepaalt hoeveel de veer oscilleert. Dempingsverhouding is een handigere parameter die "
+"is aangepast om zich op dezelfde manier te gedragen ongeacht massa en stijfheid, en is meestal "
+"gemakkelijker om mee te werken.\n"
 "\n"
-"Als u waarden moet importeren uit een ander framework dat demping gebruikt, "
-"kunt u overschakelen op demping."
+"Als u waarden moet importeren uit een ander framework dat demping gebruikt, kunt u "
+"overschakelen op demping."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "Voorkeur geven aan demping in plaats van dempingsverhouding"
 
-#: src/properties-view.ui:96
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Demping"
 
-#: src/properties-view.ui:97
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "Informatie over demping"
 
-#: src/properties-view.ui:98
+#: src/properties-view.blp:89
 msgid ""
-"How much the spring oscillates. Set it to the marked value to bring the "
-"spring to rest as soon as possible with no oscillation, lower values to "
-"create oscillation, higher values to slow the spring down."
+"How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon "
+"as possible with no oscillation, lower values to create oscillation, higher values to slow the "
+"spring down."
 msgstr ""
-"Hoeveel de veer oscilleert. Stel deze in op de gemarkeerde waarde om de veer "
-"zo snel mogelijk tot stilstand te brengen zonder trilling. Gebruik lagere "
-"waarden om trilling te creëren, of hogere waarden om de veer af te remmen."
+"Hoeveel de veer oscilleert. Stel deze in op de gemarkeerde waarde om de veer zo snel mogelijk "
+"tot stilstand te brengen zonder trilling. Gebruik lagere waarden om trilling te creëren, of "
+"hogere waarden om de veer af te remmen."
 
-#: src/properties-view.ui:109
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "Dempingsverhouding"
 
-#: src/properties-view.ui:110
+#: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
 msgstr "Informatie over dempingsverhouding"
 
-#: src/properties-view.ui:111
+#: src/properties-view.blp:101
 msgid ""
-"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
-"soon as possible with no oscillation, lower values to create oscillation, "
-"higher values to slow the spring down."
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible "
+"with no oscillation, lower values to create oscillation, higher values to slow the spring down."
 msgstr ""
-"Hoeveel de veer oscilleert. Stel deze in op 1 om de veer zo snel mogelijk "
-"tot stilstand te brengen zonder trilling. Gebruik lagere waarden om trilling "
-"te creëren, of hogere waarden om de veer af te remmen."
+"Hoeveel de veer oscilleert. Stel deze in op 1 om de veer zo snel mogelijk tot stilstand te "
+"brengen zonder trilling. Gebruik lagere waarden om trilling te creëren, of hogere waarden om de "
+"veer af te remmen."
 
-#: src/properties-view.ui:126
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.ui:127
+#: src/properties-view.blp:116
 msgid "Information About Mass"
 msgstr "Informatie over massa"
 
-#: src/properties-view.ui:128
+#: src/properties-view.blp:117
 msgid ""
-"The mass of the attached object. The higher the mass is, the longer the "
-"spring takes to stop."
+"The mass of the attached object. The higher the mass is, the longer the spring takes to stop."
 msgstr ""
-"De massa van het gekoppelde voorwerp. Hoe hoger de massa, hoe langer het "
-"duurt voordat de veer stopt."
+"De massa van het gekoppelde voorwerp. Hoe hoger de massa, hoe langer het duurt voordat de veer "
+"stopt."
 
-#: src/properties-view.ui:139
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "Stijfheid"
 
-#: src/properties-view.ui:140
+#: src/properties-view.blp:129
 msgid "Information About Stiffness"
 msgstr "Informatie over stijfheid"
 
-#: src/properties-view.ui:141
-msgid ""
-"The stiffness of the spring. The higher the stiffness is, the faster the "
-"spring contracts."
-msgstr ""
-"De stijfheid van de veer. Hoe hoger de stijfheid, hoe sneller de veer "
-"samentrekt."
+#: src/properties-view.blp:130
+msgid "The stiffness of the spring. The higher the stiffness is, the faster the spring contracts."
+msgstr "De stijfheid van de veer. Hoe hoger de stijfheid, hoe sneller de veer samentrekt."
 
-#: src/properties-view.ui:152
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:153
+#: src/properties-view.blp:142
 msgid "Information About Epsilon"
 msgstr "Informatie over Epsilon"
 
-#: src/properties-view.ui:154
+#: src/properties-view.blp:143
 msgid ""
-"Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn’t last too long, but small enough that there’s no "
-"visible jump at the end."
+"Determines when to stop the simulation. This value should be large enough that the animation "
+"doesn’t last too long, but small enough that there’s no visible jump at the end."
 msgstr ""
-"Bepaalt wanneer de simulatie moet stoppen. Deze waarde moet groot genoeg "
-"zijn zodat de animatie niet te lang duurt, maar klein genoeg zodat er geen "
-"zichtbare sprong aan het einde is."
+"Bepaalt wanneer de simulatie moet stoppen. Deze waarde moet groot genoeg zijn zodat de animatie "
+"niet te lang duurt, maar klein genoeg zodat er geen zichtbare sprong aan het einde is."
 
-#: src/window.ui:19
-msgid "_Reset"
-msgstr "_Resetten"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Algemeen"
 
-#: src/window.ui:20
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Menu openen"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Voorkeuren tonen"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Sneltoetsen tonen"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Huidig venster sluiten"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Toepassing afsluiten"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Bewerker"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Eenvoudige weergave"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Interactieve weergave"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Fragment kopiëren"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
 msgstr "Standaardinstellingen herstellen"
 
-#: src/window.ui:31
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_Resetten"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
-#: src/window.ui:76
+#: src/window.blp:73
 msgid "Basic"
-msgstr "Basis"
+msgstr "Eenvoudig"
 
-#: src/window.ui:86
+#: src/window.blp:82
 msgid "Interactive"
 msgstr "Interactief"
 
-#: src/window.ui:129
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "_Voorkeuren"
 
-#: src/window.ui:133
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "Snel_toetsen"
 
-#: src/window.ui:137
+#: src/window.blp:128
 msgid "_About Elastic"
 msgstr "_Over Elastic"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Gekopieerd naar klembord"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Run Animation"
+#~ msgstr "Animatie starten"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Toggle Graph"
+#~ msgstr "Grafiek omschakelen"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Reset to Defaults"
+#~ msgstr "Standaardinstellingen herstellen"
 
 #~| msgid "Alexander Mikhaylenko"
 #~ msgid "Alice Mikhaylenko"
