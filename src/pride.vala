@@ -53,7 +53,7 @@ public enum Elastic.Season {
         // The week following 14th February (Sunday - Saturday)
 
         var february_14 = new DateTime.local (year, 2, 14, 0, 0, 0);
-        int weekday = (february_14.get_day_of_week () + 1) % 7; // start from sunday
+        int weekday = february_14.get_day_of_week () % 7; // start from sunday
         int start = 14 + 7 - weekday;
         int end = start + 6;
 
@@ -61,11 +61,11 @@ public enum Elastic.Season {
     }
 
     private inline bool is_ace_week (int year, int month, int day) {
-        // Last week of October, starting on Sunday
+        // Last full week of October, starting on Sunday
 
         var last_day_october = new DateTime.local (year, 10, 31, 0, 0, 0);
-        int weekday = (last_day_october.get_day_of_week () + 1) % 7; // start from sunday
-        int start = (weekday == 6) ? (31 - 7) : (31 - weekday);
+        int weekday = last_day_october.get_day_of_week () % 7; // start from sunday
+        int start = (weekday == 6) ? (31 - 7) : (31 - weekday - 7);
         int end = start + 6;
 
         return month == 10 && day >= start && day <= end;
@@ -76,7 +76,7 @@ public enum Elastic.Season {
         // We will just start on Sunday and end on Monday, so 8 days
 
         var july_14 = new DateTime.local (year, 7, 14, 0, 0, 0);
-        int weekday = (july_14.get_day_of_week () + 1) % 7; // start from sunday
+        int weekday = july_14.get_day_of_week () % 7; // start from sunday
         int start = 14 - weekday;
         int end = start + 7;
 
