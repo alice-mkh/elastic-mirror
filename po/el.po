@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-12-14 15:18+0000\n"
+"POT-Creation-Date: 2025-10-25 12:25+0000\n"
 "PO-Revision-Date: 2024-01-01 14:53+0200\n"
 "Last-Translator: Efstathios Iosifidis <eiosifidis@gnome.org>\n"
 "Language-Team: Greek <gnome-el-list@gnome.org>\n"
@@ -18,148 +18,79 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/window.ui:6
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
 msgid "Elastic"
-msgstr ""
+msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
-msgstr ""
+msgstr "Σχεδιασμός ελατηριωτών κινούμενων σχεδίων"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr ""
+msgstr "ελατήριο;κίνηση;κινούμενα σχέδια;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
-msgstr ""
+msgstr "Χρήση απόσβεσης"
 
 #: data/app.drey.Elastic.gschema.xml:15
 msgid "Whether to use damping instead of damping ratio."
-msgstr ""
+msgstr "Αν θα χρησιμοποιείται η απόσβεση αντί του λόγου απόσβεσης."
 
 #: data/app.drey.Elastic.gschema.xml:19
 msgid "Last Language"
-msgstr ""
+msgstr "Τελευταία γλώσσα"
 
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
-msgstr ""
+msgstr "Η τελευταία επιλεγμένη γλώσσα."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7
-msgid "Alice Mikhaylenko"
-msgstr "Alice Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
-msgstr ""
+msgstr "Το Elastic επιτρέπει τον σχεδιασμό και την εξαγωγή κινούμενων σχεδίων που βασίζονται στη φυσική ελατηρίου για χρήση με τη libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Χαρακτηριστικά:"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
-msgid "Preview translation, rotation and scaling transformations."
-msgstr ""
-
-#: data/app.drey.Elastic.metainfo.xml.in:20
-msgid "See the animation curve and duration on a graph."
-msgstr ""
-
 #: data/app.drey.Elastic.metainfo.xml.in:21
-msgid "Drag a handle to see it return back with the spring physics."
-msgstr ""
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "Προεπισκόπηση μετασχηματισμών μετάθεσης, περιστροφής και κλιμάκωσης."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "See the animation curve and duration on a graph."
+msgstr "Δείτε την καμπύλη και τη διάρκεια της κίνησης σε ένα γράφημα."
+
+#: data/app.drey.Elastic.metainfo.xml.in:23
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr "Σύρετε μια λαβή για να τη δείτε να επιστρέφει με τη φυσική ελατηρίου."
+
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
-msgstr ""
+msgstr "Εξαγωγή κώδικα C, JavaScript, Python, Vala ή Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:31
 msgid "Initial screen"
-msgstr ""
+msgstr "Αρχική οθόνη"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:35
 msgid "Animation graph"
-msgstr ""
+msgstr "Γράφημα κίνησης"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:39
 msgid "Interactive preview"
-msgstr ""
+msgstr "Διαδραστική προεπισκόπηση"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:43
 msgid "Code export"
-msgstr ""
+msgstr "Εξαγωγή κώδικα"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Γενικά"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Άνοιγμα μενού"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Εμφάνιση προτιμήσεων"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Εμφάνιση συντομεύσεων"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Κλείσιμο τρέχοντος παραθύρου"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Επεξεργαστής"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr ""
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr ""
-
-#: src/application.vala:46
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr ""
 "Ελληνική μεταφραστική ομάδα GNOME\n"
@@ -168,49 +99,46 @@ msgstr ""
 "Για περισσότερες πληροφορίες, επισκεφθείτε τη σελίδα\n"
 "http://gnome.gr/"
 
-#: src/basic-view.ui:32
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
-msgstr ""
+msgstr "Αρχική ταχύτητα"
 
-#: src/basic-view.ui:33
-msgid "Information about Initial Velocity"
-msgstr ""
+#: src/basic-view.blp:71
+msgid "Information About Initial Velocity"
+msgstr "Πληροφορίες σχετικά με την αρχική ταχύτητα"
 
-#: src/basic-view.ui:34
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
-msgstr ""
+msgstr "Η αρχική ταχύτητα επηρεάζει την αρχή της καμπύλης της κίνησης χωρίς να αλλάζει τη διάρκεια. Αυτό είναι χρήσιμο κατά την ολοκλήρωση χειρονομιών με μια κίνηση, ή για να την κάνετε να αναπηδά περισσότερο προς οποιαδήποτε κατεύθυνση."
 
-#: src/basic-view.ui:60
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
-msgstr ""
+msgstr "Εναλλαγή γραφήματος"
 
-#: src/basic-view.ui:72
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
-msgstr ""
+msgstr "Εκτέλεση κίνησης"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
-msgstr ""
+msgstr "_Αντιγραφή αποσπάσματος"
 
-#: src/graph-view.vala:97
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
-msgstr ""
+msgstr "Ελάχ: %.2lf"
 
-#: src/graph-view.vala:102
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
-msgstr ""
+msgstr "Μέγ: %.2lf"
 
-#: src/graph-view.vala:125
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
-msgstr ""
+msgstr "Διάρκεια: %.0lf ms"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -218,117 +146,172 @@ msgid ""
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
-msgstr ""
+msgstr "Η απόσβεση καθορίζει πόσο ταλαντώνεται το ελατήριο. Ο λόγος απόσβεσης είναι μια πιο βολική παράμετρος προσαρμοσμένη ώστε να συμπεριφέρεται με τον ίδιο τρόπο ανεξάρτητα από τη μάζα και τη δυσκαμψία, και τις περισσότερες φορές είναι ευκολότερο να εργαστεί κανείς με αυτόν.\n\nΑν χρειαστεί να εισαγάγετε τιμές από ένα άλλο πλαίσιο που χρησιμοποιεί απόσβεση, μπορείτε να αλλάξετε σε απόσβεση."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
-msgstr ""
+msgstr "Προτίμηση απόσβεσης αντί για λόγο απόσβεσης"
 
-#: src/properties-view.ui:21
+#: src/properties-view.blp:87
 msgid "Damping"
-msgstr ""
+msgstr "Απόσβεση"
 
-#: src/properties-view.ui:22
-msgid "Information about Damping"
-msgstr ""
+#: src/properties-view.blp:88
+msgid "Information About Damping"
+msgstr "Πληροφορίες σχετικά με την απόσβεση"
 
-#: src/properties-view.ui:23
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
-msgstr ""
+msgstr "Πόσο ταλαντώνεται το ελατήριο. Ορίστε το στη σημειωμένη τιμή για να φέρετε το ελατήριο σε ακινησία το συντομότερο δυνατό χωρίς ταλάντωση, χαμηλότερες τιμές για να δημιουργήσετε ταλάντωση, υψηλότερες τιμές για να επιβραδύνετε το ελατήριο."
 
-#: src/properties-view.ui:39
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
-msgstr ""
+msgstr "Λόγος απόσβεσης"
 
-#: src/properties-view.ui:40
-msgid "Information about Damping Ratio"
-msgstr ""
+#: src/properties-view.blp:100
+msgid "Information About Damping Ratio"
+msgstr "Πληροφορίες σχετικά με τον λόγο απόσβεσης"
 
-#: src/properties-view.ui:41
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
-msgstr ""
+msgstr "Πόσο ταλαντώνεται το ελατήριο. Ορίστε το στο 1 για να φέρετε το ελατήριο σε ακινησία το συντομότερο δυνατό χωρίς ταλάντωση, χαμηλότερες τιμές για να δημιουργήσετε ταλάντωση, υψηλότερες τιμές για να επιβραδύνετε το ελατήριο."
 
-#: src/properties-view.ui:58
+#: src/properties-view.blp:115
 msgid "Mass"
-msgstr ""
+msgstr "Μάζα"
 
-#: src/properties-view.ui:59
-msgid "Information about Mass"
-msgstr ""
+#: src/properties-view.blp:116
+msgid "Information About Mass"
+msgstr "Πληροφορίες σχετικά με τη μάζα"
 
-#: src/properties-view.ui:60
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
-msgstr ""
+msgstr "Η μάζα του συνδεδεμένου αντικειμένου. Όσο μεγαλύτερη είναι η μάζα, τόσο περισσότερο χρόνο χρειάζεται το ελατήριο για να σταματήσει."
 
-#: src/properties-view.ui:75
+#: src/properties-view.blp:128
 msgid "Stiffness"
-msgstr ""
+msgstr "Δυσκαμψία"
 
-#: src/properties-view.ui:76
-msgid "Information about Stiffness"
-msgstr ""
+#: src/properties-view.blp:129
+msgid "Information About Stiffness"
+msgstr "Πληροφορίες σχετικά με τη δυσκαμψία"
 
-#: src/properties-view.ui:77
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
-msgstr ""
+msgstr "Η δυσκαμψία του ελατηρίου. Όσο μεγαλύτερη είναι η δυσκαμψία, τόσο πιο γρήγορα συστέλλεται το ελατήριο."
 
-#: src/properties-view.ui:92
+#: src/properties-view.blp:141
 msgid "Epsilon"
-msgstr ""
+msgstr "Έψιλον"
 
-#: src/properties-view.ui:93
-msgid "Information about Epsilon"
-msgstr ""
+#: src/properties-view.blp:142
+msgid "Information About Epsilon"
+msgstr "Πληροφορίες σχετικά με το έψιλον"
 
-#: src/properties-view.ui:94
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
-msgstr ""
+msgstr "Καθορίζει πότε θα σταματήσει η προσομοίωση. Αυτή η τιμή πρέπει να είναι αρκετά μεγάλη ώστε η κίνηση να μην διαρκεί πολύ, αλλά αρκετά μικρή ώστε να μην υπάρχει ορατό άλμα στο τέλος."
 
-#: src/window.ui:21
-msgid "_Reset"
-msgstr ""
+#: src/shortcuts-dialog.blp:6
+#| msgctxt "shortcut window"
+#| msgid "General"
+msgid "General"
+msgstr "Γενικά"
 
-#: src/window.ui:22
+#: src/shortcuts-dialog.blp:9
+#| msgctxt "shortcut window"
+#| msgid "Open Menu"
+msgid "Open Menu"
+msgstr "Άνοιγμα μενού"
+
+#: src/shortcuts-dialog.blp:16
+#| msgctxt "shortcut window"
+#| msgid "Show Preferences"
+msgid "Show Preferences"
+msgstr "Εμφάνιση προτιμήσεων"
+
+#: src/shortcuts-dialog.blp:21
+#| msgctxt "shortcut window"
+#| msgid "Show Shortcuts"
+msgid "Show Shortcuts"
+msgstr "Εμφάνιση συντομεύσεων"
+
+#: src/shortcuts-dialog.blp:28
+#| msgctxt "shortcut window"
+#| msgid "Close Current Window"
+msgid "Close Current Window"
+msgstr "Κλείσιμο τρέχοντος παραθύρου"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Έξοδος από την εφαρμογή"
+
+#: src/shortcuts-dialog.blp:39
+#| msgctxt "shortcut window"
+#| msgid "Editor"
+msgid "Editor"
+msgstr "Επεξεργαστής"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Βασική προβολή"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Διαδραστική προβολή"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Αντιγραφή αποσπάσματος"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:17
 msgid "Reset to Defaults"
-msgstr ""
+msgstr "Επαναφορά στις προεπιλογές"
 
-#: src/window.ui:33
+#: src/window.blp:16
+msgid "_Reset"
+msgstr "_Επαναφορά"
+
+#: src/window.blp:29
 msgid "Main Menu"
 msgstr "Κυρίως μενού"
 
-#: src/window.ui:78
+#: src/window.blp:73
 msgid "Basic"
-msgstr ""
+msgstr "Βασική"
 
-#: src/window.ui:88
+#: src/window.blp:82
 msgid "Interactive"
-msgstr ""
+msgstr "Διαδραστική"
 
-#: src/window.ui:131
+#: src/window.blp:118
 msgid "_Preferences"
 msgstr "_Προτιμήσεις"
 
-#: src/window.ui:135
+#: src/window.blp:123
 msgid "_Keyboard Shortcuts"
 msgstr "Συντομεύσεις _πληκτρολογίου"
 
-#: src/window.ui:139
+#: src/window.blp:128
 msgid "_About Elastic"
-msgstr ""
+msgstr "_Περί Elastic"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Αντιγράφηκε στο πρόχειρο"
+
+#~ msgid "Alice Mikhaylenko"
+#~ msgstr "Alice Mikhaylenko"
