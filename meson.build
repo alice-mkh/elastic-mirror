@@ -6,6 +6,7 @@ project('elastic', ['c', 'vala'],
 
 i18n = import('i18n')
 gnome = import('gnome')
+fs = import('fs')
 
 cc = meson.get_compiler('c')
 valac = meson.get_compiler('vala')

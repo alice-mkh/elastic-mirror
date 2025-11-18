@@ -37,10 +37,15 @@ elastic_deps = [
   cc.find_library('m', required : false)
 ]
 
+elastic_ui = []
+foreach blp : elastic_blueprints
+  elastic_ui += fs.replace_suffix(fs.name(blp), '.ui')
+endforeach
+
 blueprints = custom_target('blueprints',
   input: elastic_blueprints,
-  output: '.',
-  command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
+  output: elastic_ui,
+  command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTDIR@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
 )
 
 elastic_sources += gnome.compile_resources('elastic-resources',
