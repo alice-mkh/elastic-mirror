@@ -101,6 +101,16 @@ template $ElasticWindow: Adw.ApplicationWindow {
       };
     };
   };
+
+  Adw.Breakpoint {
+    condition ("max-width: 450pt")
+
+    setters {
+      basic_view.compact: true;
+      properties.compact: true;
+      export_view.compact: true;
+    }
+  }
 }
 
 menu primary_menu {
