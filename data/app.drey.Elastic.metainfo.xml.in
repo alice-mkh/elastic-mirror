@@ -197,11 +197,11 @@
   <content_rating type="oars-1.1" />
   <translation type="gettext">elastic</translation>
 
-  <recommends>
+  <supports>
     <control>pointing</control>
     <control>keyboard</control>
     <control>touch</control>
-  </recommends>
+  </supports>
 
   <requires>
     <display_length compare="ge">360</display_length>
