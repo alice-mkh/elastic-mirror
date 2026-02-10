@@ -18,6 +18,7 @@
   padding: 0;
   border-radius: 100px;
   -gtk-icon-size: 24px;
+  -gtk-icon-weight: 267;
 }
 
 transforms-view {
@@ -65,6 +66,8 @@ interactive-view .handle {
   background: linear-gradient(to bottom, var(--red-1), var(--red-3));
   filter: drop-shadow(0 3px 3px rgb(0 0 0 / 20%));
   color: white;
+  -gtk-icon-size: 32px;
+  -gtk-icon-weight: 134;
 }
 
 graph-view {
