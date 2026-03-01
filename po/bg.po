@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-10-19 13:06+0000\n"
+"POT-Creation-Date: 2025-12-27 21:50+0000\n"
 "PO-Revision-Date: 2025-10-25 14:25+0200\n"
 "Last-Translator: twlvnn kraftwerk <kraft_werk@tutanota.com>\n"
 "Language-Team: Bulgarian <dict-notifications@fsa-bg.org>\n"
@@ -72,8 +72,8 @@ msgstr ""
 #: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
-"Влачете манипулатор, за да видите връщането ѝ обратно на базата на физиката на "
-"пружината."
+"Влачете манипулатор, за да видите връщането ѝ обратно на базата на физиката "
+"на пружината."
 
 #: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
@@ -109,9 +109,9 @@ msgstr "Информация за началната скорост"
 
 #: src/basic-view.blp:72
 msgid ""
-"Initial velocity affects the beginning of the animation curve without changing "
-"duration. This is useful when finishing gestures with an animation, or to make "
-"it bounce more in either direction."
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
 msgstr ""
 "Началната скорост влияе върху началото на кривата на анимацията, без да "
 "променя продължителността. Това е полезно, когато завършвате жестове с "
@@ -147,13 +147,13 @@ msgid ""
 "convenient parameter adjusted to behave the same way regardless of mass and "
 "stiffness, and most of the time it’s easier to work with.\n"
 "\n"
-"If you need to import values from another framework that uses damping, you can "
-"switch to damping instead."
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
 msgstr ""
 "Затихването определя степента на колебание на пружината. Коефициентът на "
-"затихване е по-удобен параметър, настроен така, че да се държи по един и същи "
-"начин независимо от масата и твърдостта, и в повечето случаи с него се работи "
-"по-лесно.\n"
+"затихване е по-удобен параметър, настроен така, че да се държи по един и "
+"същи начин независимо от масата и твърдостта, и в повечето случаи с него се "
+"работи по-лесно.\n"
 "\n"
 "Ако ви се налага да внасяте стойности от друга среда, която използва "
 "затихване, превключете към него."
@@ -172,12 +172,12 @@ msgstr "Информация за затихването"
 
 #: src/properties-view.blp:89
 msgid ""
-"How much the spring oscillates. Set it to the marked value to bring the spring "
-"to rest as soon as possible with no oscillation, lower values to create "
-"oscillation, higher values to slow the spring down."
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
 msgstr ""
-"Колко силно се колебае пружината. Настройте го на отбелязаната стойност, за да "
-"доведете пружината до покой възможно най-скоро без колебания, по-ниски "
+"Колко силно се колебае пружината. Настройте го на отбелязаната стойност, за "
+"да доведете пружината до покой възможно най-скоро без колебания, по-ниски "
 "стойности позволяват колебания, по-високи стойности забавят пружината."
 
 #: src/properties-view.blp:99
@@ -194,9 +194,9 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"Колко силно се колебае пружината. Задайте стойност 1, за да може пружината да "
-"дойде в покой възможно най-бързо и без колебания, по-ниски стойности създават "
-"колебания, а по-високи стойности забавят пружината."
+"Колко силно се колебае пружината. Задайте стойност 1, за да може пружината "
+"да дойде в покой възможно най-бързо и без колебания, по-ниски стойности "
+"създават колебания, а по-високи стойности забавят пружината."
 
 #: src/properties-view.blp:115
 msgid "Mass"
@@ -208,11 +208,11 @@ msgstr "Информация за масата"
 
 #: src/properties-view.blp:117
 msgid ""
-"The mass of the attached object. The higher the mass is, the longer the spring "
-"takes to stop."
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
 msgstr ""
-"Масата на прикачения обект. Колкото по-голяма е масата, толкова повече време е "
-"необходимо на пружината, за да спре."
+"Масата на прикачения обект. Колкото по-голяма е масата, толкова повече време "
+"е необходимо на пружината, за да спре."
 
 #: src/properties-view.blp:128
 msgid "Stiffness"
@@ -240,9 +240,9 @@ msgstr "Информация за епсилон (ε)"
 
 #: src/properties-view.blp:143
 msgid ""
-"Determines when to stop the simulation. This value should be large enough that "
-"the animation doesn’t last too long, but small enough that there’s no visible "
-"jump at the end."
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
 msgstr ""
 "Определя кога да се спре симулацията. Тази стойност трябва да е достатъчно "
 "голяма, за да не продължава анимацията твърде дълго, но достатъчно малка, за "
@@ -288,35 +288,35 @@ msgstr "Интерактивен изглед"
 msgid "Copy Snippet"
 msgstr "Копиране на изрезката"
 
-#: src/shortcuts-dialog.blp:69 src/window.blp:17
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
 msgstr "Към стандартните настройки"
 
-#: src/window.blp:16
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "_Зануляване"
 
-#: src/window.blp:29
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Основно меню"
 
-#: src/window.blp:73
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Основни"
 
-#: src/window.blp:82
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Интерактивни"
 
-#: src/window.blp:118
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Настройки"
 
-#: src/window.blp:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Клавишни комбинации"
 
-#: src/window.blp:128
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "_Относно „Еластичен“"
 
