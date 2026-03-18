@@ -26,20 +26,40 @@
   </description>
 
   <screenshots>
-    <screenshot type="default">
+    <!-- main view -->
+    <screenshot type="default" environment="gnome">
       <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/transforms.png</image>
       <caption>Initial screen</caption>
     </screenshot>
-    <screenshot>
+    <screenshot type="default" environment="gnome:dark">
+      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/transforms-dark.png</image>
+      <caption>Initial screen</caption>
+    </screenshot>
+    <!-- animation graph -->
+    <screenshot environment="gnome">
       <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/graph.png</image>
       <caption>Animation graph</caption>
     </screenshot>
-    <screenshot>
+    <screenshot environment="gnome:dark">
+      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/graph-dark.png</image>
+      <caption>Animation graph</caption>
+    </screenshot>
+    <!-- interactive modes -->
+    <screenshot environment="gnome">
       <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/interactive.png</image>
       <caption>Interactive preview</caption>
     </screenshot>
-    <screenshot>
+    <screenshot environment="gnome:dark">
+      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/interactive-dark.png</image>
+      <caption>Interactive preview</caption>
+    </screenshot>
+    <!-- export -->
+    <screenshot environment="gnome">
       <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/export.png</image>
+      <caption>Code export</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/export-dark.png</image>
       <caption>Code export</caption>
     </screenshot>
   </screenshots>
