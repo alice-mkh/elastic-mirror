@@ -65,6 +65,22 @@
   </screenshots>
 
   <releases>
+    <release version="1.0.2" date="2026-03-18">
+      <description>
+        <p>Updated icons</p>
+        <p>Fixed the reset button tooltip</p>
+        <p>Updated translations:</p>
+        <ul>
+          <li>Bulgarian</li>
+          <li>Catalan</li>
+          <li>Cornish</li>
+          <li>Czech</li>
+          <li>Esperanto</li>
+          <li>Greek</li>
+          <li>Kazakh</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.1" date="2025-10-19">
       <description>
         <p>Updated translations:</p>
