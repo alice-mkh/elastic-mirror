@@ -7,31 +7,32 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2023-04-22 07:51+0000\n"
-"PO-Revision-Date: 2023-05-09 18:07+0200\n"
-"Last-Translator: Thomas Iché <peeweek@protonmail.com>\n"
+"POT-Creation-Date: 2026-03-18 13:27+0000\n"
+"PO-Revision-Date: 2026-03-22 21:15+0100\n"
+"Last-Translator: Guillaume Bernard <associations@guillaume-bernard.fr>\n"
 "Language-Team: French <gnomefr@traduc.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:9
-#: src/application.vala:43 src/window.ui:6
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:10
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Concevez des animations rebondissantes"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "élastique;ressort;animations;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-window.ui:17
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
 msgid "Use Damping"
 msgstr "Amortissement direct"
 
@@ -47,11 +48,7 @@ msgstr "Dernière langue"
 msgid "Last selected language."
 msgstr "Dernière langue sélectionnée."
 
-#: data/app.drey.Elastic.metainfo.xml.in:7 src/application.vala:45
-msgid "Alexander Mikhaylenko"
-msgstr "Alexander Mikhaylenko"
-
-#: data/app.drey.Elastic.metainfo.xml.in:13
+#: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
@@ -59,123 +56,62 @@ msgstr ""
 "Elastic permet de concevoir et exporter des animations basées sur de la "
 "physique élastique avec libadwaita."
 
-#: data/app.drey.Elastic.metainfo.xml.in:17
+#: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
 msgstr "Fonctionnalités :"
 
-#: data/app.drey.Elastic.metainfo.xml.in:19
+#: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
 msgstr ""
 "Prévisualiser la translation, rotation et l’échelle des transformations."
 
-#: data/app.drey.Elastic.metainfo.xml.in:20
+#: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
 msgstr "Visualiser les courbes d’animation et leur durée sur un graphe."
 
-#: data/app.drey.Elastic.metainfo.xml.in:21
+#: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
 msgstr ""
 "Tirer puis lâcher une poignée pour prévisualiser son retour avec une "
 "physique élastique."
 
-#: data/app.drey.Elastic.metainfo.xml.in:22
+#: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Exporter en code C, JavaScript, Python, Vala ou Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:29
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Écran initial"
 
-#: data/app.drey.Elastic.metainfo.xml.in:33
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Graphe d’animation"
 
-#: data/app.drey.Elastic.metainfo.xml.in:37
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Prévisualisation interactive"
 
-#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Exporter le code"
 
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Général"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Ouvrir le menu"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Ouvrir les préférences"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Ouvrir les raccourcis clavier"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Fermer la fenêtre actuelle"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Quitter l’application"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Éditeur"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Vue basique"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Vue interactive"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Jouer l’animation"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Basculer le graphe"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Copier l’extrait"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Réinitialiser"
-
-#: src/application.vala:49
+#: src/application.vala:45
 msgid "translator-credits"
 msgstr "Thomas Iché"
 
-#: src/basic-view.ui:38 src/basic-view.ui:83
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "Vitesse initiale"
 
-#: src/basic-view.ui:39 src/basic-view.ui:84
-msgid "Information about Initial Velocity"
+#: src/basic-view.blp:71
+msgid "Information About Initial Velocity"
 msgstr "Informations à propos de la vitesse initiale"
 
-#: src/basic-view.ui:40 src/basic-view.ui:85
+#: src/basic-view.blp:72
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -185,38 +121,35 @@ msgstr ""
 "durée. Elle est utile dans les cas où l’on veut contrôler l’animation "
 "d’arrivée en requérant plus ou moins d’amorti."
 
-#: src/basic-view.ui:55 src/basic-view.ui:114
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Basculer le graphe"
 
-#: src/basic-view.ui:68 src/basic-view.ui:126
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Jouer l’animation"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "_Copier l’extrait de code"
 
-#: src/graph-view.vala:94
-#, c-format
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "Minimum : %.2lf"
 
-#: src/graph-view.vala:99
-#, c-format
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "Maximum : %.2lf"
 
-#: src/graph-view.vala:122
-#, c-format
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Durée : %.0lf"
 
-#: src/preferences-window.ui:12
+#: src/preferences-dialog.blp:7
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it's easier to work with.\n"
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
@@ -225,22 +158,22 @@ msgstr ""
 "le coefficient d’amortissement est plus pratique à ajuster car il est "
 "indépendant de la masse et de la rigidité, pour des résultats similaires.\n"
 "\n"
-"Si vous avez besoin d’importer des valeurs d’un autre logiciel qui utilise de "
-"l’amortissement vous pouvez utiliser de l’amortissement direct à la place."
+"Si vous avez besoin d’importer des valeurs d’un autre logiciel qui utilise "
+"de l’amortissement vous pouvez utiliser de l’amortissement direct à la place."
 
-#: src/preferences-window.ui:18
+#: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
 msgstr "Préférer l’amortissement direct à un coefficient d’amortissement"
 
-#: src/properties-view.ui:24
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Amortissement"
 
-#: src/properties-view.ui:25
-msgid "Information about Damping"
+#: src/properties-view.blp:88
+msgid "Information About Damping"
 msgstr "Informations à propos de l’amortissement"
 
-#: src/properties-view.ui:26
+#: src/properties-view.blp:89
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -251,34 +184,33 @@ msgstr ""
 "augmenteront l’oscillation à l’arrivée, des valeurs plus grandes "
 "augmenteront l’amortissement à l’arrivée."
 
-#: src/properties-view.ui:43
+#: src/properties-view.blp:99
 msgid "Damping Ratio"
 msgstr "Coefficient d’amortissement"
 
-#: src/properties-view.ui:44
-msgid "Information about Damping Ratio"
+#: src/properties-view.blp:100
+msgid "Information About Damping Ratio"
 msgstr "Informations à propos du coefficient d’amortissement"
 
-#: src/properties-view.ui:45
+#: src/properties-view.blp:101
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"L’intensité de l’oscillation élastique : réglez la valeur à 1 pour un "
-"amorti sans oscillation. Des valeurs plus faibles augmenteront l’oscillation "
-"à l’arrivée, des valeurs plus grandes augmenteront l’amortissement à "
-"l’arrivée."
+"L’intensité de l’oscillation élastique : réglez la valeur à 1 pour un amorti "
+"sans oscillation. Des valeurs plus faibles augmenteront l’oscillation à "
+"l’arrivée, des valeurs plus grandes augmenteront l’amortissement à l’arrivée."
 
-#: src/properties-view.ui:63
+#: src/properties-view.blp:115
 msgid "Mass"
 msgstr "Masse"
 
-#: src/properties-view.ui:64
-msgid "Information about Mass"
+#: src/properties-view.blp:116
+msgid "Information About Mass"
 msgstr "Informations à propos de la masse"
 
-#: src/properties-view.ui:65
+#: src/properties-view.blp:117
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -286,15 +218,15 @@ msgstr ""
 "La masse de l’objet attaché. Plus elle est grande, plus l’objet mettra de "
 "temps à stopper son mouvement."
 
-#: src/properties-view.ui:81
+#: src/properties-view.blp:128
 msgid "Stiffness"
 msgstr "Rigidité"
 
-#: src/properties-view.ui:82
-msgid "Information about Stiffness"
+#: src/properties-view.blp:129
+msgid "Information About Stiffness"
 msgstr "Informations à propos de la rigidité"
 
-#: src/properties-view.ui:83
+#: src/properties-view.blp:130
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -302,52 +234,107 @@ msgstr ""
 "La rigidité de l’élastique : plus elle est haute, plus rapidement "
 "l’élastique va se contracter."
 
-#: src/properties-view.ui:99
+#: src/properties-view.blp:141
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:100
-msgid "Information about Epsilon"
+#: src/properties-view.blp:142
+msgid "Information About Epsilon"
 msgstr "Informations à propos de epsilon"
 
-#: src/properties-view.ui:101
+#: src/properties-view.blp:143
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn't last too long, but small enough that there’s no "
+"that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
 msgstr ""
 "Détermine le seuil final où l’animation doit se terminer. Cette valeur doit "
 "être suffisamment grande pour que l’animation ne dure pas trop longtemps, "
 "mais suffisamment petite pour qu’il n’y ait pas de saut visible à la fin."
 
-#: src/window.ui:16
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Général"
+
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Ouvrir le menu"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Ouvrir les préférences"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Ouvrir les raccourcis clavier"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Fermer la fenêtre actuelle"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Quitter l’application"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Éditeur"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Vue basique"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Vue interactive"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Copier l’extrait"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
+msgid "Reset to Defaults"
+msgstr "Réinitialiser"
+
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "_Réinitialiser"
 
-#: src/window.ui:28
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Menu Principal"
 
-#: src/window.ui:75
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Basique"
 
-#: src/window.ui:85
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Interactif"
 
-#: src/window.ui:119
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Préférences"
 
-#: src/window.ui:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Raccourcis clavier"
 
-#: src/window.ui:127
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "À _propos de Elastic"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Copié dans le presse-papier"
+
+#~ msgid "Alexander Mikhaylenko"
+#~ msgstr "Alexander Mikhaylenko"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Run Animation"
+#~ msgstr "Jouer l’animation"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Toggle Graph"
+#~ msgstr "Basculer le graphe"
