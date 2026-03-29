@@ -35,7 +35,7 @@ public class Elastic.Application : Adw.Application {
     }
 
     private void on_about_action () {
-        string[] developers = { "Alice Mikhaylenko" };
+        string[] developers = { "Alice Mikhaylenko https://nyaa.place/" };
         string[] designers = { "Tobias Bernard" };
         var appdata = "/app/drey/Elastic/app.drey.Elastic.metainfo.xml";
 
