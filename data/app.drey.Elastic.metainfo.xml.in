@@ -65,6 +65,16 @@
   </screenshots>
 
   <releases>
+    <release version="1.0.3" date="2026-04-20">
+      <description>
+        <p>Minor fixes</p>
+        <p>Updated translations:</p>
+        <ul>
+          <li>Serbian</li>
+          <li>French</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.2" date="2026-03-18">
       <description>
         <p>Updated icons</p>
