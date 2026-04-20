@@ -43,7 +43,7 @@ public class Elastic.Application : Adw.Application {
             developers = developers,
             designers = designers,
             translator_credits = _("translator-credits"),
-            copyright = "© 2021, 2023 Alice Mikhaylenko",
+            copyright = "© 2021, 2023-2026 Alice Mikhaylenko",
         };
 
         about.present (active_window);
