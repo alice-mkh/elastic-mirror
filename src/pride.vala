@@ -49,6 +49,25 @@ public enum Elastic.Season {
         };
     }
 
+    private inline bool is_lesbian_week (int year, int month, int day) {
+        // The week around 26th April (Monday - Sunday)
+
+        var current = new DateTime.local (year, month, day, 0, 0, 0);
+        int day_of_year = current.get_day_of_year ();
+
+        var april_26 = new DateTime.local (year, 4, 26, 0, 0, 0);
+        int weekday = april_26.get_day_of_week () - 1;
+        int april_26_day_of_year = april_26.get_day_of_year ();
+
+        int start = april_26_day_of_year - weekday;
+        int end = start + 6;
+
+        print ("WTF %d %d %d %d\n", day_of_year, april_26_day_of_year, start, end);
+
+
+        return day_of_year >= start && day_of_year <= end;
+    }
+
     private inline bool is_aro_week (int year, int month, int day) {
         // The week following 14th February (Sunday - Saturday)
 
@@ -94,8 +113,7 @@ public enum Elastic.Season {
                        (month == 11 && day == 8);
             case LESBIAN:
                 return (month == 10 && day == 8) ||
-                       (month == 4 && day >= 26) ||
-                       (month == 5 && day <= 2);
+                       is_lesbian_week (year, month, day);
             case AIDS:
                 return month == 12 && day == 1;
             case AUTISM:
