@@ -62,9 +62,6 @@ public enum Elastic.Season {
         int start = april_26_day_of_year - weekday;
         int end = start + 6;
 
-        print ("WTF %d %d %d %d\n", day_of_year, april_26_day_of_year, start, end);
-
-
         return day_of_year >= start && day_of_year <= end;
     }
 
