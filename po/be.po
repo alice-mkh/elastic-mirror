@@ -1,0 +1,322 @@
+# Belarusian translation for Elastic.
+# Copyright (C) 2025 Elastic's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Elastic package.
+# Yauheni Liavontsyeu <Evgeniy_Leontyev@proton.me>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2026-04-20 18:20+0000\n"
+"PO-Revision-Date: 2026-05-14 17:00+0300\n"
+"Last-Translator: Yauheni Liavontsyeu <Evgeniy_Leontyev@proton.me>\n"
+"Language-Team: Belarusian <i18n-bel-gnome@googlegroups.com>\n"
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
+msgid "Design spring animations"
+msgstr "Стварэнне спружынавыя анімацыі"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:13
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;спружына;анімацыя;спружыны;анімацыі;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+msgid "Use Damping"
+msgstr "Выкарыстоўваць дэмпфаванне"
+
+# каэфіцыента затухання?
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "Ці выкарыстоўваць дэмпфаванне замест каэфіцыента дэмпфавання."
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "Апошняя мова"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "Апошняя выбраная мова."
+
+#: data/app.drey.Elastic.metainfo.xml.in:15
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use with "
+"libadwaita."
+msgstr ""
+"Elastic дазваляе ствараць і экспартаваць, заснаваныя на фізіцы спружыны, анімацыі для "
+"выкарыстання з libadwaita."
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Магчымасці:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "Перадпрагляд ператварэнняў перасоўвання, кручэння і маштабавання."
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "See the animation curve and duration on a graph."
+msgstr "Прагляд анімацыйнай крывой і працягласці на графіку."
+
+#: data/app.drey.Elastic.metainfo.xml.in:23
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr ""
+"Перацягванне ручкі дазваляе ўбачыць, як яна вяртаецца назад з фізічным высілкам спружыны."
+
+#: data/app.drey.Elastic.metainfo.xml.in:24
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "Экспартаванне кода на C, JavaScript, Python, Vala або Rust."
+
+#: data/app.drey.Elastic.metainfo.xml.in:32 data/app.drey.Elastic.metainfo.xml.in:36
+msgid "Initial screen"
+msgstr "Пачатковы экран"
+
+#: data/app.drey.Elastic.metainfo.xml.in:41 data/app.drey.Elastic.metainfo.xml.in:45
+msgid "Animation graph"
+msgstr "Графік анімацыі"
+
+#: data/app.drey.Elastic.metainfo.xml.in:50 data/app.drey.Elastic.metainfo.xml.in:54
+msgid "Interactive preview"
+msgstr "Інтэрактыўны перадпрагляд"
+
+#: data/app.drey.Elastic.metainfo.xml.in:59 data/app.drey.Elastic.metainfo.xml.in:63
+msgid "Code export"
+msgstr "Экспартаванне кода"
+
+#: src/application.vala:45
+msgid "translator-credits"
+msgstr "Яўгеній Лявонцьеў <Evgeniy_Leontyev@proton.me>"
+
+#: src/basic-view.blp:70
+msgid "Initial Velocity"
+msgstr "Пачатковая хуткасць"
+
+#: src/basic-view.blp:71
+msgid "Information About Initial Velocity"
+msgstr "Инфармацыя пра пачатковую хуткасць"
+
+#: src/basic-view.blp:72
+msgid ""
+"Initial velocity affects the beginning of the animation curve without changing duration. "
+"This is useful when finishing gestures with an animation, or to make it bounce more in "
+"either direction."
+msgstr ""
+"Пачатковая хуткасць уплывае на пачатак анімацыі крывой без змены хуткасці. Гэта карысна "
+"пры завяршэнні анімацыі жэстаў ці для таго, каб зрабіць анімацыю больш скаклівай у "
+"кожным кірунку."
+
+#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+msgid "Toggle Graph"
+msgstr "Паказаць або схаваць графік"
+
+#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+msgid "Run Animation"
+msgstr "Запусціць анімацыю"
+
+#: src/export-view.blp:189
+msgid "_Copy Snippet"
+msgstr "_Скапіяваць фрагмент"
+
+#: src/graph-view.vala:87
+msgid "Min: %.2lf"
+msgstr "Мін: %.2lf"
+
+#: src/graph-view.vala:92
+msgid "Max: %.2lf"
+msgstr "Макс: %.2lf"
+
+#: src/graph-view.vala:115
+msgid "Duration: %.0lf ms"
+msgstr "Працягласць: %.0lf мс"
+
+# каэфіцыента затухання?
+#: src/preferences-dialog.blp:7
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more convenient "
+"parameter adjusted to behave the same way regardless of mass and stiffness, and most of "
+"the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you can switch to "
+"damping instead."
+msgstr ""
+"Дэмпфаванне вызначае, наколькі моцна вагаецца спружына. Каэфіцыент дэмпфавання — гэта "
+"больш зручны параметр, наладжаны на аднолькавыя паводзіны незалежна ад масы і "
+"жорсткасці, і ў большасці выпадкаў з ім прасцей працаваць.\n"
+"\n"
+"Калі вам патрэбна імпартаваць значэнні з іншага фрэймворка, які выкарыстоўвае "
+"дэмпфаванне, вы можаце пераключыцца на дэмпфаванне замест каэфіцыента."
+
+# каэфіцыента затухання?
+#: src/preferences-dialog.blp:11
+msgid "Prefer damping instead of damping ratio"
+msgstr "Аддаваць перавагу дэмпфаванню замест каэфіцыента дэмпфавання"
+
+#: src/properties-view.blp:87
+msgid "Damping"
+msgstr "Дэмпфаванне"
+
+#: src/properties-view.blp:88
+msgid "Information About Damping"
+msgstr "Інфармацыя пра дэмпфаванне"
+
+#: src/properties-view.blp:89
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the spring to rest "
+"as soon as possible with no oscillation, lower values to create oscillation, higher "
+"values to slow the spring down."
+msgstr ""
+"Наколькі моцна вагаецца спружына. Задайце адзначанае значэнне, каб прывесці спружыну да "
+"стану спакою як мага хутчэй без ваганняў, меншыя значэнні ствараюць ваганні, вялікія "
+"значэнні запавольваюць спружыну."
+
+# каэфіцыента затухання?
+#: src/properties-view.blp:99
+msgid "Damping Ratio"
+msgstr "Каэфіцыент дэмпфавання"
+
+# каэфіцыента затухання?
+#: src/properties-view.blp:100
+msgid "Information About Damping Ratio"
+msgstr "Інфармацыя пра каэфіцыент дэмпфавання"
+
+#: src/properties-view.blp:101
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as "
+"possible with no oscillation, lower values to create oscillation, higher values to slow "
+"the spring down."
+msgstr ""
+"Наколькі моцна вагаецца спружына. Задайце значэнне 1, каб прывесці спружыну да стану "
+"спакою як мага хутчэй без ваганняў, меншыя значэнні ствараюць ваганні, вялікія значэнні "
+"запавольваюць спружыну."
+
+#: src/properties-view.blp:115
+msgid "Mass"
+msgstr "Маса"
+
+#: src/properties-view.blp:116
+msgid "Information About Mass"
+msgstr "Інфармацыя пра масу"
+
+#: src/properties-view.blp:117
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the spring takes to "
+"stop."
+msgstr ""
+"Маса прымацаванага аб'екта. Пры павелічэнне масы павялічваецца час да спынення спружыны."
+
+#: src/properties-view.blp:128
+msgid "Stiffness"
+msgstr "Жорсткасць"
+
+#: src/properties-view.blp:129
+msgid "Information About Stiffness"
+msgstr "Інфармацыя пра жорсткасць"
+
+#: src/properties-view.blp:130
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the spring "
+"contracts."
+msgstr "Жорсткасць спружыны. Пры павелічэнне жорсткасці паскараецца сцісканне спружыны."
+
+#: src/properties-view.blp:141
+msgid "Epsilon"
+msgstr "Эпсілан"
+
+#: src/properties-view.blp:142
+msgid "Information About Epsilon"
+msgstr "Інфармацыя пра эпсілан"
+
+#: src/properties-view.blp:143
+msgid ""
+"Determines when to stop the simulation. This value should be large enough that the "
+"animation doesn’t last too long, but small enough that there’s no visible jump at the "
+"end."
+msgstr ""
+"Вызначае момант спынення сімуляцыі. Гэта значэнне павінна быць досыць вялікім, каб "
+"анімацыя не доўжылася задоўга, але досыць маленькае, как не было бачнага скоку ў канцы."
+
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Агульныя"
+
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Адкрыць меню"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Паказаць налады"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Паказаць спалучэнні клавіш"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Закрыць бягучае акно"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Выйсці з праграмы"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Рэдактар"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Базавы рэжым"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Інтэрактыўны рэжым"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Скапіяваць фрагмент"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
+msgid "Reset to Defaults"
+msgstr "Вярнуць прадвызначаныя налады"
+
+#: src/window.blp:18
+msgid "_Reset"
+msgstr "_Скінуць"
+
+#: src/window.blp:30
+msgid "Main Menu"
+msgstr "Галоўнае меню"
+
+#: src/window.blp:74
+msgid "Basic"
+msgstr "Базавы"
+
+#: src/window.blp:83
+msgid "Interactive"
+msgstr "Інтэрактыўны"
+
+#: src/window.blp:119
+msgid "_Preferences"
+msgstr "_Налады"
+
+#: src/window.blp:124
+msgid "_Keyboard Shortcuts"
+msgstr "_Спалучэнні клавіш"
+
+#: src/window.blp:129
+msgid "_About Elastic"
+msgstr "_Аб Elastic"
+
+#: src/window.vala:70
+msgid "Copied to clipboard"
+msgstr "Скапіявана ў буфер абмену"
