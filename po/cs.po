@@ -2,21 +2,22 @@
 # Copyright (C) 2024 elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the elastic package.
 # Dagobert Janota <janotadag@gmail.com>, 2024-2026.
+# Patrik Sivek <sivekpatrik@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-12-27 21:50+0000\n"
-"PO-Revision-Date: 2026-01-16 15:53+0100\n"
-"Last-Translator: Dagobert Janota <janotadag@gmail.com>\n"
-"Language-Team: Czech <Czech>\n"
+"POT-Creation-Date: 2026-04-20 18:20+0000\n"
+"PO-Revision-Date: 2026-05-16 10:21+0200\n"
+"Last-Translator: Patrik Sivek <sivekpatrik@gmail.com>\n"
+"Language-Team: Czech\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Gtranslator 49.0\n"
+"X-Generator: Gtranslator 50.0\n"
 
 #: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
@@ -76,25 +77,31 @@ msgstr "Natažením úchytu uvidíte, jak se vrací zpět s pružinovou fyzikou.
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Exportujte kód C, Javascript, Python, Vala nebo Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Počáteční obrazovka"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Graf animace"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Interaktivní náhled"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Export kódu"
 
 #: src/application.vala:45
 msgid "translator-credits"
-msgstr "Dagobert Janota <janotadag@gmail.com>"
+msgstr ""
+"Dagobert Janota <janotadag@gmail.com>\n"
+"Patrik Sivek <sivekpatrik@gmail.com>"
 
 #: src/basic-view.blp:70
 msgid "Initial Velocity"
@@ -110,7 +117,7 @@ msgid ""
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
 msgstr ""
-"Počáteční rychlost ovlivní začátek animační křivky bez změny trváníTo je "
+"Počáteční rychlost ovlivní začátek animační křivky bez změny trvání. To je "
 "užitečné při dokončování úprav animací nebo pro větší pružnost v obou "
 "směrech."
 
@@ -243,78 +250,48 @@ msgstr ""
 "nenastal viditelný skok na konci."
 
 #: src/shortcuts-dialog.blp:6
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "General"
 msgid "General"
 msgstr "Obecné"
 
 #: src/shortcuts-dialog.blp:9
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Open Menu"
 msgid "Open Menu"
-msgstr "Otevřít Menu"
+msgstr "Otevřít nabídku"
 
 #: src/shortcuts-dialog.blp:16
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Preferences"
 msgid "Show Preferences"
-msgstr "Zobrazit nastavení"
+msgstr "Zobrazit předvolby"
 
 #: src/shortcuts-dialog.blp:21
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Show Shortcuts"
 msgstr "Zobrazit klávesové zkratky"
 
 #: src/shortcuts-dialog.blp:28
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Close Current Window"
 msgid "Close Current Window"
 msgstr "Zavřít toto okno"
 
 #: src/shortcuts-dialog.blp:33
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Quit App"
 msgid "Quit App"
 msgstr "Zavřít aplikaci"
 
 #: src/shortcuts-dialog.blp:39
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Editor"
 msgid "Editor"
 msgstr "Editor"
 
 #: src/shortcuts-dialog.blp:42
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Basic View"
 msgid "Basic View"
 msgstr "Základní zobrazení"
 
 #: src/shortcuts-dialog.blp:47
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Interactive View"
 msgid "Interactive View"
 msgstr "Interaktivní zobrazení"
 
 #: src/shortcuts-dialog.blp:64
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Copy Snippet"
 msgid "Copy Snippet"
 msgstr "Kopírovat uryvek"
 
 #: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
-msgstr "Resetovat do původních"
+msgstr "Resetovat do původních hodnot"
 
 #: src/window.blp:18
 msgid "_Reset"
@@ -322,7 +299,7 @@ msgstr "_Resetovat"
 
 #: src/window.blp:30
 msgid "Main Menu"
-msgstr "Hlavní menu"
+msgstr "Hlavní nabídka"
 
 #: src/window.blp:74
 msgid "Basic"
