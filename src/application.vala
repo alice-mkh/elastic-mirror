@@ -4,7 +4,7 @@ public class Elastic.Application : Adw.Application {
     public Application () {
         Object (
             application_id: "app.drey.Elastic",
-            flags: ApplicationFlags.FLAGS_NONE
+            flags: ApplicationFlags.DEFAULT_FLAGS
         );
     }
 
