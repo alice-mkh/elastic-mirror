@@ -86,7 +86,9 @@ template $ElasticPropertiesView: Adw.Bin {
       $ElasticPropertyRow damping_row {
         title: _("Damping");
         description-tooltip: _("Information About Damping");
-        description: _("How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.");
+        description: _(
+          "How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down."
+        );
         has-secondary-mark: true;
         digits: 1;
         lower: 0.2;
@@ -98,7 +100,9 @@ template $ElasticPropertiesView: Adw.Bin {
       $ElasticPropertyRow damping_ratio_row {
         title: _("Damping Ratio");
         description-tooltip: _("Information About Damping Ratio");
-        description: _("How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down.");
+        description: _(
+          "How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no oscillation, lower values to create oscillation, higher values to slow the spring down."
+        );
         has-secondary-mark: true;
         digits: 2;
         mark: 0.5;
@@ -140,7 +144,9 @@ template $ElasticPropertiesView: Adw.Bin {
     $ElasticPropertyRow epsilon_row {
       title: _("Epsilon");
       description-tooltip: _("Information About Epsilon");
-      description: _("Determines when to stop the simulation. This value should be large enough that the animation doesn’t last too long, but small enough that there’s no visible jump at the end.");
+      description: _(
+        "Determines when to stop the simulation. This value should be large enough that the animation doesn’t last too long, but small enough that there’s no visible jump at the end."
+      );
       digits: 5;
       mark: 0.001;
       lower: 0.00001;
