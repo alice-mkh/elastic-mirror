@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2026-04-20 18:20+0000\n"
-"PO-Revision-Date: 2026-05-14 17:00+0300\n"
-"Last-Translator: Yauheni Liavontsyeu <Evgeniy_Leontyev@proton.me>\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-08-15 18:14+0300\n"
+"Last-Translator: Yuras Shumovich <shumovichy@gmail.com>\n"
 "Language-Team: Belarusian <i18n-bel-gnome@googlegroups.com>\n"
 "Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
@@ -31,7 +31,7 @@ msgstr "Стварэнне спружынавыя анімацыі"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;спружына;анімацыя;спружыны;анімацыі;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Выкарыстоўваць дэмпфаванне"
 
@@ -47,6 +47,11 @@ msgstr "Апошняя мова"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Апошняя выбраная мова."
+
+# Аліса/Эліс Міхайленка? Былы Аляксавндр Міхайленка?
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -105,7 +110,7 @@ msgstr "Пачатковая хуткасць"
 msgid "Information About Initial Velocity"
 msgstr "Инфармацыя пра пачатковую хуткасць"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without changing duration. "
 "This is useful when finishing gestures with an animation, or to make it bounce more in "
@@ -115,11 +120,11 @@ msgstr ""
 "пры завяршэнні анімацыі жэстаў ці для таго, каб зрабіць анімацыю больш скаклівай у "
 "кожным кірунку."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Паказаць або схаваць графік"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Запусціць анімацыю"
 
@@ -140,7 +145,7 @@ msgid "Duration: %.0lf ms"
 msgstr "Працягласць: %.0lf мс"
 
 # каэфіцыента затухання?
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more convenient "
 "parameter adjusted to behave the same way regardless of mass and stiffness, and most of "
@@ -157,7 +162,7 @@ msgstr ""
 "дэмпфаванне, вы можаце пераключыцца на дэмпфаванне замест каэфіцыента."
 
 # каэфіцыента затухання?
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Аддаваць перавагу дэмпфаванню замест каэфіцыента дэмпфавання"
 
@@ -169,7 +174,7 @@ msgstr "Дэмпфаванне"
 msgid "Information About Damping"
 msgstr "Інфармацыя пра дэмпфаванне"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the spring to rest "
 "as soon as possible with no oscillation, lower values to create oscillation, higher "
@@ -180,16 +185,16 @@ msgstr ""
 "значэнні запавольваюць спружыну."
 
 # каэфіцыента затухання?
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Каэфіцыент дэмпфавання"
 
 # каэфіцыента затухання?
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Інфармацыя пра каэфіцыент дэмпфавання"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as "
 "possible with no oscillation, lower values to create oscillation, higher values to slow "
@@ -199,44 +204,44 @@ msgstr ""
 "спакою як мага хутчэй без ваганняў, меншыя значэнні ствараюць ваганні, вялікія значэнні "
 "запавольваюць спружыну."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Маса"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Інфармацыя пра масу"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the spring takes to "
 "stop."
 msgstr ""
 "Маса прымацаванага аб'екта. Пры павелічэнне масы павялічваецца час да спынення спружыны."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Жорсткасць"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Інфармацыя пра жорсткасць"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the spring "
 "contracts."
 msgstr "Жорсткасць спружыны. Пры павелічэнне жорсткасці паскараецца сцісканне спружыны."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Эпсілан"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Інфармацыя пра эпсілан"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough that the "
 "animation doesn’t last too long, but small enough that there’s no visible jump at the "
