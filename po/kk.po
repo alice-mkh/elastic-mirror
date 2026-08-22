@@ -7,17 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-12-27 21:50+0000\n"
-"PO-Revision-Date: 2026-01-25 20:49+0500\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-08-22 08:19+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <Kazakh>\n"
 "Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11 src/window.blp:5
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
@@ -25,13 +26,12 @@ msgstr "Elastic"
 msgid "Design spring animations"
 msgstr "Серіппелі анимацияларды жобалау"
 
-#. Translators: Search terms to find this application. Do NOT translate or
-#. localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "серіппе;анимация;анимациялар;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Өшуді қолдану"
 
@@ -47,11 +47,17 @@ msgstr "Соңғы тіл"
 msgid "Last selected language."
 msgstr "Соңғы таңдалған тіл."
 
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
+
 #: data/app.drey.Elastic.metainfo.xml.in:15
-msgid "Elastic allows to design and export spring physics-based animations to use with libadwaita."
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
 msgstr ""
-"Elastic бағдарламасы libadwaita-мен қолдану үшін серіппелі физикаға негізделген анимацияларды жобалауға және "
-"экспорттауға мүмкіндік береді."
+"Elastic бағдарламасы libadwaita-мен қолдану үшін серіппелі физикаға "
+"негізделген анимацияларды жобалауға және экспорттауға мүмкіндік береді."
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
@@ -73,19 +79,23 @@ msgstr "Серіппелі физикамен кері оралуын көру �
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "C, JavaScript, Python, Vala немесе Rust кодын экспорттау."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Бастапқы экран"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Анимация графигі"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Интерактивті алдын ала қарау"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Кодты экспорттау"
 
@@ -101,19 +111,21 @@ msgstr "Бастапқы жылдамдық"
 msgid "Information About Initial Velocity"
 msgstr "Бастапқы жылдамдық туралы ақпарат"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
-"Initial velocity affects the beginning of the animation curve without changing duration. This is useful when "
-"finishing gestures with an animation, or to make it bounce more in either direction."
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
 msgstr ""
-"Бастапқы жылдамдық анимация ұзақтығын өзгертпестен оның қисығының басына әсер етеді. Бұл қимылдарды "
-"анимациямен аяқтаған кезде немесе оның кез келген бағытта көбірек секіруі үшін пайдалы."
+"Бастапқы жылдамдық анимация ұзақтығын өзгертпестен оның қисығының басына "
+"әсер етеді. Бұл қимылдарды анимациямен аяқтаған кезде немесе оның кез келген "
+"бағытта көбірек секіруі үшін пайдалы."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Графикті ауыстыру"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Анимацияны жіберу"
 
@@ -133,19 +145,23 @@ msgstr "Максимум: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Ұзақтығы: %.0lf мс"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
-"Damping determines how much the spring oscillates. Damping ratio is a more convenient parameter adjusted to "
-"behave the same way regardless of mass and stiffness, and most of the time it’s easier to work with.\n"
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
 "\n"
-"If you need to import values from another framework that uses damping, you can switch to damping instead."
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
 msgstr ""
-"Өшу серіппенің қаншалықты тербелетінін анықтайды. Өшу коэффициенті — масса мен қаттылыққа қарамастан бірдей "
-"әрекет ету үшін реттелген ыңғайлырақ параметр және көп жағдайда онымен жұмыс істеу оңайырақ.\n"
+"Өшу серіппенің қаншалықты тербелетінін анықтайды. Өшу коэффициенті — масса "
+"мен қаттылыққа қарамастан бірдей әрекет ету үшін реттелген ыңғайлырақ "
+"параметр және көп жағдайда онымен жұмыс істеу оңайырақ.\n"
 "\n"
-"Егер сізге өшуді қолданатын басқа фреймворктен мәндерді импорттау қажет болса, оның орнына өшуге ауыса аласыз."
+"Егер сізге өшуді қолданатын басқа фреймворктен мәндерді импорттау қажет "
+"болса, оның орнына өшуге ауыса аласыз."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Өшу коэффициентінің орнына өшуді таңдау"
 
@@ -157,69 +173,83 @@ msgstr "Өшу"
 msgid "Information About Damping"
 msgstr "Өшу туралы ақпарат"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
-"How much the spring oscillates. Set it to the marked value to bring the spring to rest as soon as possible "
-"with no oscillation, lower values to create oscillation, higher values to slow the spring down."
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
 msgstr ""
-"Серіппенің қаншалықты тербелетіні. Серіппені тербеліссіз мүмкіндігінше тезірек тоқтату үшін оны белгіленген "
-"мәнге орнатыңыз, тербеліс жасау үшін төменірек мәндерді, серіппені баяулату үшін жоғарырақ мәндерді орнатыңыз."
+"Серіппенің қаншалықты тербелетіні. Серіппені тербеліссіз мүмкіндігінше "
+"тезірек тоқтату үшін оны белгіленген мәнге орнатыңыз, тербеліс жасау үшін "
+"төменірек мәндерді, серіппені баяулату үшін жоғарырақ мәндерді орнатыңыз."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Өшу коэффициенті"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Өшу коэффициенті туралы ақпарат"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
-"How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as possible with no "
-"oscillation, lower values to create oscillation, higher values to slow the spring down."
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
 msgstr ""
-"Серіппенің қаншалықты тербелетіні. Серіппені тербеліссіз мүмкіндігінше тезірек тоқтату үшін оны 1-ге "
-"орнатыңыз, тербеліс жасау үшін төменірек мәндерді, серіппені баяулату үшін жоғарырақ мәндерді орнатыңыз."
+"Серіппенің қаншалықты тербелетіні. Серіппені тербеліссіз мүмкіндігінше "
+"тезірек тоқтату үшін оны 1-ге орнатыңыз, тербеліс жасау үшін төменірек "
+"мәндерді, серіппені баяулату үшін жоғарырақ мәндерді орнатыңыз."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Масса"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Масса туралы ақпарат"
 
-#: src/properties-view.blp:117
-msgid "The mass of the attached object. The higher the mass is, the longer the spring takes to stop."
-msgstr "Бекітілген объектінің массасы. Масса неғұрлым жоғары болса, серіппе соғұрлым ұзақ тоқтайды."
+#: src/properties-view.blp:121
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+"Бекітілген объектінің массасы. Масса неғұрлым жоғары болса, серіппе соғұрлым "
+"ұзақ тоқтайды."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Қаттылық"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Қаттылық туралы ақпарат"
 
-#: src/properties-view.blp:130
-msgid "The stiffness of the spring. The higher the stiffness is, the faster the spring contracts."
-msgstr "Серіппенің қаттылығы. Қаттылық неғұрлым жоғары болса, серіппе соғұрлым тез жиырылады."
+#: src/properties-view.blp:134
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr ""
+"Серіппенің қаттылығы. Қаттылық неғұрлым жоғары болса, серіппе соғұрлым тез "
+"жиырылады."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Эпсилон"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Эпсилон туралы ақпарат"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
-"Determines when to stop the simulation. This value should be large enough that the animation doesn’t last too "
-"long, but small enough that there’s no visible jump at the end."
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
 msgstr ""
-"Симуляцияны қашан тоқтату керектігін анықтайды. Бұл мән анимация тым ұзаққа созылмайтындай үлкен, бірақ "
-"соңында көзге көрінетін секіріс болмайтындай кіші болуы керек."
+"Симуляцияны қашан тоқтату керектігін анықтайды. Бұл мән анимация тым ұзаққа "
+"созылмайтындай үлкен, бірақ соңында көзге көрінетін секіріс болмайтындай "
+"кіші болуы керек."
 
 #: src/shortcuts-dialog.blp:6
 msgid "General"
