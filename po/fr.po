@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2026-03-18 13:27+0000\n"
-"PO-Revision-Date: 2026-03-22 21:15+0100\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-08-22 09:48+0200\n"
 "Last-Translator: Guillaume Bernard <associations@guillaume-bernard.fr>\n"
 "Language-Team: French <gnomefr@traduc.org>\n"
 "Language: fr\n"
@@ -32,7 +32,7 @@ msgstr "Concevez des animations rebondissantes"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "élastique;ressort;animations;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Amortissement direct"
 
@@ -47,6 +47,10 @@ msgstr "Dernière langue"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Dernière langue sélectionnée."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -111,7 +115,7 @@ msgstr "Vitesse initiale"
 msgid "Information About Initial Velocity"
 msgstr "Informations à propos de la vitesse initiale"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -121,11 +125,11 @@ msgstr ""
 "durée. Elle est utile dans les cas où l’on veut contrôler l’animation "
 "d’arrivée en requérant plus ou moins d’amorti."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Basculer le graphe"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Jouer l’animation"
 
@@ -145,7 +149,7 @@ msgstr "Maximum : %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Durée : %.0lf"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -161,7 +165,7 @@ msgstr ""
 "Si vous avez besoin d’importer des valeurs d’un autre logiciel qui utilise "
 "de l’amortissement vous pouvez utiliser de l’amortissement direct à la place."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Préférer l’amortissement direct à un coefficient d’amortissement"
 
@@ -173,7 +177,7 @@ msgstr "Amortissement"
 msgid "Information About Damping"
 msgstr "Informations à propos de l’amortissement"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -184,15 +188,15 @@ msgstr ""
 "augmenteront l’oscillation à l’arrivée, des valeurs plus grandes "
 "augmenteront l’amortissement à l’arrivée."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Coefficient d’amortissement"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Informations à propos du coefficient d’amortissement"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -202,15 +206,15 @@ msgstr ""
 "sans oscillation. Des valeurs plus faibles augmenteront l’oscillation à "
 "l’arrivée, des valeurs plus grandes augmenteront l’amortissement à l’arrivée."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Masse"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Informations à propos de la masse"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -218,15 +222,15 @@ msgstr ""
 "La masse de l’objet attaché. Plus elle est grande, plus l’objet mettra de "
 "temps à stopper son mouvement."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Rigidité"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Informations à propos de la rigidité"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -234,15 +238,15 @@ msgstr ""
 "La rigidité de l’élastique : plus elle est haute, plus rapidement "
 "l’élastique va se contracter."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Informations à propos de epsilon"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -327,9 +331,6 @@ msgstr "À _propos de Elastic"
 #: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Copié dans le presse-papier"
-
-#~ msgid "Alexander Mikhaylenko"
-#~ msgstr "Alexander Mikhaylenko"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Run Animation"
