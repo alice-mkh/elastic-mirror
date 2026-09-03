@@ -9,16 +9,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: app.drey.Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-09-16 18:01+0000\n"
-"PO-Revision-Date: 2025-08-28 22:12+0300\n"
-"Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-09-03 23:28+0300\n"
+"Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
@@ -34,7 +34,7 @@ msgstr "Spring canlandırmaları tasarla"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;canlandırma;animasyon;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Sönümleme Kullan"
 
@@ -49,6 +49,10 @@ msgstr "Son Dil"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Son seçilen dil."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -78,19 +82,23 @@ msgstr "Yay fiziğiyle geri döndüğünü görmek için bir tutamacı sürükle
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "C, JavaScript, Python, Vala ya da Rust kodunu dışa aktarın."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "İlk ekran"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Canlandırma grafiği"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Etkileşimli ön izleme"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Kod dışa aktar"
 
@@ -108,7 +116,7 @@ msgstr "Başlangıç Hızı"
 msgid "Information About Initial Velocity"
 msgstr "Başlangıç Hızı Bilgisi"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -118,11 +126,11 @@ msgstr ""
 "etkiler. Bu, canlandırmayla hareketleri bitirirken ya da hareketin her iki "
 "yönde de daha çok sekmesini sağlamak için kullanışlıdır."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Grafiği Aç/Kapat"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Canlandırmayı Çalıştır"
 
@@ -142,7 +150,7 @@ msgstr "Azami: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Süre: %.0lf ms"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -158,7 +166,7 @@ msgstr ""
 "Sönümleme kullanan başka bir çerçeveden (framework) değerleri içe aktarmanız "
 "gerekiyorsa, sönümlemeye geçiş yapabilirsiniz."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Sönümleme oranı yerine sönümleme yeğle"
 
@@ -170,7 +178,7 @@ msgstr "Sönümleme"
 msgid "Information About Damping"
 msgstr "Sönümleme Bilgisi"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -180,15 +188,15 @@ msgstr ""
 "belirtilen değere ayarlayın, salınım oluşturmak için daha düşük değerler, "
 "yayı yavaşlatmak için daha yüksek değerler kullanın."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Sönümleme Oranı"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Sönümleme Oranı Bilgisi"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -198,15 +206,15 @@ msgstr ""
 "olarak ayarlayın, salınım oluşturmak için daha düşük değerler, yayı "
 "yavaşlatmak için daha yüksek değerler kullanın."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Kütle"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Kütle Bilgisi"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -214,29 +222,29 @@ msgstr ""
 "Ekli nesnenin kütlesi. Kütle ne denli yüksekse, yayın durması o denli uzun "
 "sürer."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Sertlik"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Sertlik Bilgisi"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "Yayın sertliği. Sertlik ne denli yüksekse, yay o denli hızlı kasılır."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Epsilon Bilgisi"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -286,35 +294,35 @@ msgstr "Etkileşimli Görünüm"
 msgid "Copy Snippet"
 msgstr "Parçayı Kopyala"
 
-#: src/shortcuts-dialog.blp:69 src/window.blp:17
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
 msgstr "Öntanımlı Değerlere Sıfırla"
 
-#: src/window.blp:16
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "_Sıfırla"
 
-#: src/window.blp:29
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Ana Menü"
 
-#: src/window.blp:73
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Temel"
 
-#: src/window.blp:82
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Etkileşimli"
 
-#: src/window.blp:118
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Tercihler"
 
-#: src/window.blp:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Klavye Kısayolları"
 
-#: src/window.blp:128
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "Elastic _Hakkında"
 
