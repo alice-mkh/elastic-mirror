@@ -1,14 +1,14 @@
 # Bulgarian translation of elastic po-file.
-# Copyright (C) 2024 elastic's COPYRIGHT HOLDER
+# Copyright (C) 2024, 2026 twlvnn kraftwerk <kraft_werk@tutanota.com>
 # This file is distributed under the same license as the elastic package.
-# twlvnn <kraft_werk@tutanota.com>, 2024.
+# twlvnn kraftwerk <kraft_werk@tutanota.com>, 2024, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-12-27 21:50+0000\n"
-"PO-Revision-Date: 2025-10-25 14:25+0200\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-09-06 12:44+0200\n"
 "Last-Translator: twlvnn kraftwerk <kraft_werk@tutanota.com>\n"
 "Language-Team: Bulgarian <dict-notifications@fsa-bg.org>\n"
 "Language: bg\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
@@ -32,7 +32,7 @@ msgstr "Създаване на пружинени анимации"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "пружина;анимация;анимации;spring;animation;animations;gnome;gtk;adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Затихване на трептенията"
 
@@ -47,6 +47,10 @@ msgstr "Последен език"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Последно избран език."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -79,19 +83,23 @@ msgstr ""
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Изнасяне на код на C, JavaScript, Python, Vala or Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Първоначален екран"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Графика на анимацията"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Интерактивен преглед"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Изнасяне на код"
 
@@ -107,7 +115,7 @@ msgstr "Начална скорост"
 msgid "Information About Initial Velocity"
 msgstr "Информация за началната скорост"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -117,11 +125,11 @@ msgstr ""
 "променя продължителността. Това е полезно, когато завършвате жестове с "
 "анимация или когато искате да я накарате да отскочи повече в двете посоки."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Превключване на графиката"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Пускане на анимацията"
 
@@ -141,7 +149,7 @@ msgstr "Макс: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Продължителност: %.0lf ms"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -158,7 +166,7 @@ msgstr ""
 "Ако ви се налага да внасяте стойности от друга среда, която използва "
 "затихване, превключете към него."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Предпочитане на затихване пред коефициент на затихване"
 
@@ -170,7 +178,7 @@ msgstr "Затихване"
 msgid "Information About Damping"
 msgstr "Информация за затихването"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -180,15 +188,15 @@ msgstr ""
 "да доведете пружината до покой възможно най-скоро без колебания, по-ниски "
 "стойности позволяват колебания, по-високи стойности забавят пружината."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Коефициент на затихване"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Информация за коефициента на затихване"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -198,15 +206,15 @@ msgstr ""
 "да дойде в покой възможно най-бързо и без колебания, по-ниски стойности "
 "създават колебания, а по-високи стойности забавят пружината."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Маса"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Информация за масата"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -214,15 +222,15 @@ msgstr ""
 "Масата на прикачения обект. Колкото по-голяма е масата, толкова повече време "
 "е необходимо на пружината, за да спре."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Коравина"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Информация за коравината"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -230,15 +238,15 @@ msgstr ""
 "Коравина на пружината. Колкото е по-голяма, толкова по-бързо се свива "
 "пружината."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Епсилон (ε)"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Информация за епсилон (ε)"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -323,15 +331,3 @@ msgstr "_Относно „Еластичен“"
 #: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Копирано в буфера за обмен"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Run Animation"
-#~ msgstr "Пускане на анимацията"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Toggle Graph"
-#~ msgstr "Превключване на графиката"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Reset to Defaults"
-#~ msgstr "Зануляване към стандартните настройки"
