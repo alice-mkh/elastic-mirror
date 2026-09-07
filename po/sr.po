@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2026-03-18 13:27+0000\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
 "PO-Revision-Date: 2026-03-21 10:32+0100\n"
 "Last-Translator: Марко М. Костић <marko.m.kostic@gmail.com>\n"
 "Language-Team: Serbian <Serbian>\n"
@@ -33,7 +33,7 @@ msgstr "Дизајнирајте анимације са опругама"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "spring;animation;animations;GNOME;GTK;Adwaita;опруга;анимација;Гном;ГТК;Адвајта;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Користи пригушење"
 
@@ -49,11 +49,17 @@ msgstr "Последњи језик"
 msgid "Last selected language."
 msgstr "Последњи изабрани језик."
 
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Алис Михајленко"
+
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
-msgstr "Опруга омогућава дизајнирање и извоз анимација заснованих на физици опруга за коришћење уз libadwaita."
+msgstr ""
+"Опруга омогућава дизајнирање и извоз анимација заснованих на физици опруга "
+"за коришћење уз libadwaita."
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
@@ -69,7 +75,8 @@ msgstr "Погледајте криву анимације и трајање н�
 
 #: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
-msgstr "Повуците ручицу да бисте је видели како се враћа назад уз физику опруге."
+msgstr ""
+"Повуците ручицу да бисте је видели како се враћа назад уз физику опруге."
 
 #: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
@@ -109,18 +116,21 @@ msgstr "Почетна брзина"
 msgid "Information About Initial Velocity"
 msgstr "Подаци о почетној брзини"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
-msgstr "Почетна брзина утиче на почетак криве анимације без промене трајања. Ово је корисно када се покрети завршавају анимацијом или да би се постигло више одскока у било ком смеру."
+msgstr ""
+"Почетна брзина утиче на почетак криве анимације без промене трајања. Ово је "
+"корисно када се покрети завршавају анимацијом или да би се постигло више "
+"одскока у било ком смеру."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Окини график"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Покрени анимацију"
 
@@ -140,7 +150,7 @@ msgstr "Макс: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Трајање: %.0lf ms"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -149,11 +159,14 @@ msgid ""
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
-"Пригушење одређује колико опруга осцилује. Однос пригушења је згоднији параметар подешен да се понаша на исти начин без обзира на масу и чврстину, и већину времена је лакши за рад.\n"
+"Пригушење одређује колико опруга осцилује. Однос пригушења је згоднији "
+"параметар подешен да се понаша на исти начин без обзира на масу и чврстину, "
+"и већину времена је лакши за рад.\n"
 "\n"
-"Ако треба да увезете вредности из другог радног оквира који користи пригушење, можете уместо тога прећи на пригушење."
+"Ако треба да увезете вредности из другог радног оквира који користи "
+"пригушење, можете уместо тога прећи на пригушење."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Преферирај пригушење уместо односа пригушења"
 
@@ -165,70 +178,81 @@ msgstr "Пригушење"
 msgid "Information About Damping"
 msgstr "Подаци о пригушењу"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
-msgstr "Колико опруга осцилује. Поставите га на означену вредност да бисте опругу зауставили што је пре могуће без осцилација, ниже вредности за стварање осцилација, више вредности за успоравање опруге."
+msgstr ""
+"Колико опруга осцилује. Поставите га на означену вредност да бисте опругу "
+"зауставили што је пре могуће без осцилација, ниже вредности за стварање "
+"осцилација, више вредности за успоравање опруге."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Однос пригушења"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Подаци о односу пригушења"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
-msgstr "Колико опруга осцилује. Поставите га на 1 да бисте опругу зауставили што је пре могуће без осцилација, ниже вредности за стварање осцилација, више вредности за успоравање опруге."
+msgstr ""
+"Колико опруга осцилује. Поставите га на 1 да бисте опругу зауставили што је "
+"пре могуће без осцилација, ниже вредности за стварање осцилација, више "
+"вредности за успоравање опруге."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Маса"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Подаци о маси"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
-msgstr "Маса закаченог објекта. Што је већа маса, то је опруги потребно више времена да се заустави."
+msgstr ""
+"Маса закаченог објекта. Што је већа маса, то је опруги потребно више времена "
+"да се заустави."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Чврстина"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Подаци о чврстини"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr "Чврстина опруге. Што је већа чврстина, то се опруга брже скупља."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Епсилон"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Подаци о епсилону"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
 "visible jump at the end."
-msgstr "Одређује када треба зауставити симулацију. Ова вредност треба да буде довољно велика да анимација не траје предуго, али довољно мала да на крају нема видљивог скока."
+msgstr ""
+"Одређује када треба зауставити симулацију. Ова вредност треба да буде "
+"довољно велика да анимација не траје предуго, али довољно мала да на крају "
+"нема видљивог скока."
 
 #: src/shortcuts-dialog.blp:6
 msgid "General"
