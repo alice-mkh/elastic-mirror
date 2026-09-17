@@ -65,6 +65,22 @@
   </screenshots>
 
   <releases>
+    <release version="1.0.4" date="2026-09-17">
+      <description>
+        <p>Updated translations:</p>
+        <ul>
+          <li>Belarusian</li>
+          <li>Bulgarian</li>
+          <li>Czech</li>
+          <li>French</li>
+          <li>Hungarian</li>
+          <li>Kazakh</li>
+          <li>Serbian</li>
+          <li>Slovenian</li>
+          <li>Turkish</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.3" date="2026-04-20">
       <description>
         <p>Minor fixes</p>
