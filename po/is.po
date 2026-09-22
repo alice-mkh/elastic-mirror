@@ -54,8 +54,8 @@ msgid ""
 "Elastic allows to design and export spring physics-based animations to use "
 "with libadwaita."
 msgstr ""
-"Elastic býður uppá að hanna og flytja út fjaðrandi hreyfimyndir byggtá "
-"eðlisfræði til að nota með libadwaita aðgerðarsafninu."
+"Elastic býður uppá að hanna og flytja út fjaðrandi hreyfimyndir byggt á "
+"eðlisfræði til að nota með libadwaita-aðgerðarsafninu."
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
@@ -112,9 +112,9 @@ msgid ""
 "changing duration. This is useful when finishing gestures with an animation, "
 "or to make it bounce more in either direction."
 msgstr ""
-"Byrjunar hraði hefur áhrif á fyrri hluta hreyfimyndinarinar án þess að "
+"Byrjunarhraði hefur áhrif á fyrri hluta hreyfimyndinarinar án þess að "
 "breytatíma-lengd hennar. Þetta er nytsamlegt þegar hreyfimyndin er snyrt "
-"til, eðatil að láta hana togna meira í aðrahvora áttina."
+"til, eða til að láta hana togna meira í aðra hvora áttina."
 
 #: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
@@ -149,15 +149,15 @@ msgid ""
 "If you need to import values from another framework that uses damping, you "
 "can switch to damping instead."
 msgstr ""
-"Dempun ákveður sveiflutíðni fjöðrunarinnar. Dempunar hlutfall er "
-"þægilegrifæribreyta að nota á sama á massa og stífleika, og er oftast "
-"þægilegast aðnota.\n"
+"Dempun ákveður sveiflutíðni fjöðrunarinnar. Dempunarhlutfall er "
+"þægilegri færibreyta að nota á sama á massa og stífleika, og er oftast "
+"þægilegast að nota.\n"
 "Ef þú þarft að flytja inn gildi úr öðru stoðkerfi sem notar dempun, getur "
-"þúskipt yfir í dempun í staðin."
+"þú skipt yfir í dempun í staðin."
 
 #: src/preferences-dialog.blp:11
 msgid "Prefer damping instead of damping ratio"
-msgstr "Nota dempun í staðin fyrir dempunar hlutfall"
+msgstr "Nota dempun í staðin fyrir dempunarhlutfall"
 
 #: src/properties-view.blp:87
 msgid "Damping"
@@ -173,13 +173,13 @@ msgid ""
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr ""
-"Sveiflutíðni gormsins. Stillið gildið svo að gormurinn sé hreyfingarlaus "
-"meðengri sveiflutíðni, lægri til að búa til sveiflutíðni, hærri til aðminnka "
+"Sveiflutíðni gormsins. Stilltu gildið svo að gormurinn sé hreyfingarlaus "
+"með engri sveiflutíðni, lægri til að búa til sveiflutíðni, hærri til að minnka "
 "sveiflutíðni."
 
 #: src/properties-view.blp:99
 msgid "Damping Ratio"
-msgstr "Dempunar hlutfall"
+msgstr "Dempunarhlutfall"
 
 #: src/properties-view.blp:100
 msgid "Information About Damping Ratio"
@@ -191,9 +191,9 @@ msgid ""
 "soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
-"Hve mikið fjöðrunin sveiflast. Stilltu á 1 til að hún stöðvist um leiðog "
+"Hve mikið fjöðrunin sveiflast. Stilltu á 1 til að hún stöðvist um leið og "
 "engin fjöðrun er. Lægri gildi til að mynda sveiflu, lægri gildi "
-"aukasveifluna, hærri gildinhægja á sveiflunni."
+"auka sveifluna, hærri gildin hægja á sveiflunni."
 
 #: src/properties-view.blp:115
 msgid "Mass"
@@ -207,7 +207,7 @@ msgstr "Upplýsingar um massa"
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
-msgstr "Massi hlutarins. Því meiri sem massinn er, Því lengur fjaðrarhann."
+msgstr "Massi hlutarins. Því meiri sem massinn er, Því lengur fjaðrar hann."
 
 #: src/properties-view.blp:128
 msgid "Stiffness"
@@ -222,7 +222,7 @@ msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
-"Stífleikinn í fjöðruninni . Því meiri stífni, því hraðar gengurfjöðrunin "
+"Stífleikinn í fjöðruninni . Því meiri stífni, því hraðar gengur fjöðrunin "
 "niður."
 
 #: src/properties-view.blp:141
@@ -240,8 +240,8 @@ msgid ""
 "visible jump at the end."
 msgstr ""
 "Ákveður hvenær skuli stöðva herminn. Þetta gildi ætti að vera nógu hátt "
-"svohreyfimyndin standi ekki of lengi, en um leið nógu lítil svo það sé "
-"ekkertsjáanlegt hökkt í endann."
+"svo hreyfimyndin standi ekki of lengi, en um leið nógu lítil svo það sé "
+"ekkert sjáanlegt hökt í endann."
 
 #: src/shortcuts-dialog.blp:6
 msgid "General"
