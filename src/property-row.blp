@@ -8,13 +8,14 @@ template $ElasticPropertyRow: Adw.Bin {
     column-spacing: 6;
     margin-top: 12;
     margin-bottom: 12;
+    margin-start: 12;
+    margin-end: 12;
 
     styles [
       "header",
     ]
 
     Label {
-      margin-start: 12;
       hexpand: true;
       halign: start;
       ellipsize: end;
@@ -63,7 +64,6 @@ template $ElasticPropertyRow: Adw.Bin {
 
     SpinButton {
       valign: center;
-      margin-end: 12;
       adjustment: adjustment;
       digits: bind template.digits;
 

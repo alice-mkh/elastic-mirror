@@ -31,7 +31,7 @@ elastic_blueprints = [
 elastic_deps = [
   config_dep,
   dependency('gtk4', version: '>= 4.17.5'),
-  dependency('libadwaita-1', version: '>= 1.8.rc'),
+  dependency('libadwaita-1', version: '>= 1.10.alpha'),
   dependency('gtksourceview-5'),
   dependency('template-glib-1.0'),
   cc.find_library('m', required : false)
