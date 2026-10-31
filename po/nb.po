@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2024-09-14 19:49+0000\n"
-"PO-Revision-Date: 2024-09-15 13:44+0200\n"
+"POT-Creation-Date: 2026-09-26 00:46+0000\n"
+"PO-Revision-Date: 2026-10-31 10:19+0100\n"
 "Last-Translator: Brage <bragefuglseth@gnome.org>\n"
 "Language-Team: Norwegian Bokmål <nb@li.org>\n"
 "Language: nb\n"
@@ -18,21 +18,21 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.4\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
-#: src/window.ui:6
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Lag perfekte animasjoner"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "animasjoner;overganger;GNOME;GTK;Adwaita;Libadwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.ui:15
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Bruk demping"
 
@@ -47,6 +47,10 @@ msgstr "Forrige språk"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Det sist valge programmeringsspråket."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -81,100 +85,39 @@ msgstr ""
 "Eksporter koden til animasjonen i programmeringsspråkene C, JavaScript, "
 "Python, Vala eller Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Hovedvindu"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Animasjonsgraf"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Interaktiv modus"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Eksportering av kode"
-
-#: src/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Generelt"
-
-#: src/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Vis hovedmeny"
-
-#: src/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Show Preferences"
-msgstr "Vis innstillinger"
-
-#: src/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Vis tastatursnarveier"
-
-#: src/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Close Current Window"
-msgstr "Lukk"
-
-#: src/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Quit App"
-msgstr "Avslutt"
-
-#: src/gtk/help-overlay.ui:47
-msgctxt "shortcut window"
-msgid "Editor"
-msgstr "Redigering"
-
-#: src/gtk/help-overlay.ui:50
-msgctxt "shortcut window"
-msgid "Basic View"
-msgstr "Enkel modus"
-
-#: src/gtk/help-overlay.ui:56
-msgctxt "shortcut window"
-msgid "Interactive View"
-msgstr "Interaktiv modus"
-
-#: src/gtk/help-overlay.ui:62
-msgctxt "shortcut window"
-msgid "Run Animation"
-msgstr "Spill av animasjon"
-
-#: src/gtk/help-overlay.ui:68
-msgctxt "shortcut window"
-msgid "Toggle Graph"
-msgstr "Vis/skjul graf"
-
-#: src/gtk/help-overlay.ui:74
-msgctxt "shortcut window"
-msgid "Copy Snippet"
-msgstr "Kopier kode"
-
-#: src/gtk/help-overlay.ui:80
-msgctxt "shortcut window"
-msgid "Reset to Defaults"
-msgstr "Tilbakestill til standardverdier"
 
 #: src/application.vala:45
 msgid "translator-credits"
 msgstr "Brage Fuglseth https://bragefuglseth.dev"
 
-#: src/basic-view.ui:80
+#: src/basic-view.blp:70
 msgid "Initial Velocity"
 msgstr "Starthastighet"
 
-#: src/basic-view.ui:81
+#: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
 msgstr "Informasjon om starthastighet"
 
-#: src/basic-view.ui:82
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -184,31 +127,31 @@ msgstr ""
 "totale varigheten. Dette er nyttig for å markere slutten på en bevegelse "
 "eller få animasjonen til å sprette mer i en spesifikk retning."
 
-#: src/basic-view.ui:100
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Graf"
 
-#: src/basic-view.ui:112
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Spill av animasjon"
 
-#: src/export-view.ui:200
+#: src/export-view.blp:189
 msgid "_Copy Snippet"
 msgstr "_Kopier kode"
 
-#: src/graph-view.vala:92
+#: src/graph-view.vala:87
 msgid "Min: %.2lf"
 msgstr "Min: %.2lf"
 
-#: src/graph-view.vala:97
+#: src/graph-view.vala:92
 msgid "Max: %.2lf"
 msgstr "Maks: %.2lf"
 
-#: src/graph-view.vala:120
+#: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
 msgstr "Varighet: %.0lf ms"
 
-#: src/preferences-dialog.ui:10
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -224,34 +167,34 @@ msgstr ""
 "Hvis du jobber med verdier fra et annet rammeverk som bruker demping i "
 "stedet for dempeforhold, kan du bytte til det her."
 
-#: src/preferences-dialog.ui:16
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Bruk demping i stedet for dempeforhold"
 
-#: src/properties-view.ui:96
+#: src/properties-view.blp:87
 msgid "Damping"
 msgstr "Demping"
 
-#: src/properties-view.ui:97
+#: src/properties-view.blp:88
 msgid "Information About Damping"
 msgstr "Informasjon om demping"
 
-#: src/properties-view.ui:98
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
 "create oscillation, higher values to slow the spring down."
 msgstr "Hvor mye animasjonskurven svinger. "
 
-#: src/properties-view.ui:109
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Dempeforhold"
 
-#: src/properties-view.ui:110
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Informasjon om dempeforhold"
 
-#: src/properties-view.ui:111
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -261,15 +204,15 @@ msgstr ""
 "ut så raskt som mulig. Er den lavere, vil det oppstå svingninger, mens en "
 "høyere verdi vil øke tiden det tar for kurven å flate ut."
 
-#: src/properties-view.ui:126
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Masse"
 
-#: src/properties-view.ui:127
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Informasjon om masse"
 
-#: src/properties-view.ui:128
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -277,15 +220,15 @@ msgstr ""
 "Massen til objektet som animeres. Høyere masse vil gjøre at det tar lenger "
 "tid for animasjonen å bli ferdig."
 
-#: src/properties-view.ui:139
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Fasthet"
 
-#: src/properties-view.ui:140
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Informasjon om fasthet"
 
-#: src/properties-view.ui:141
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -293,15 +236,15 @@ msgstr ""
 "Fastheten til animasjonen. Høyere fasthet vil gjøre at det tar kortere tid "
 "for animasjonen å bli ferdig."
 
-#: src/properties-view.ui:152
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.ui:153
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Informasjon om epsilon"
 
-#: src/properties-view.ui:154
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -311,38 +254,78 @@ msgstr ""
 "stoppes. Verdien bør være stor nok til at animasjonen ikke varer for lenge, "
 "men liten nok til at det ikke forekommer et synlig hopp på slutten."
 
-#: src/window.ui:19
-msgid "_Reset"
-msgstr "_Tilbakestill"
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Generelt"
 
-#: src/window.ui:20
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Åpne meny"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Vis innstillinger"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Vis snarveier"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Lukk dette vinduet"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Avslutt programmet"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Redigering"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Enkel modus"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Interaktiv modus"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Kopier kode"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
 msgstr "Tilbakestill til standardverdier"
 
-#: src/window.ui:31
+#: src/window.blp:18
+msgid "_Reset"
+msgstr "_Tilbakestill"
+
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Hovedmeny"
 
-#: src/window.ui:76
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Enkel"
 
-#: src/window.ui:86
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Interaktiv"
 
-#: src/window.ui:129
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Innstillinger"
 
-#: src/window.ui:133
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Tastatursnarveier"
 
-#: src/window.ui:137
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "_Om Elastic"
 
-#: src/window.vala:71
+#: src/window.vala:70
 msgid "Copied to clipboard"
 msgstr "Kopiert til utklippstavlen"
