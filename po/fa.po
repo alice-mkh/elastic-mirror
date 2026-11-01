@@ -8,21 +8,21 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-08-11 09:13+0000\n"
-"PO-Revision-Date: 2025-08-18 07:36+0330\n"
-"Last-Translator: میر سبحان <me@mirsobhan.ir>\n"
+"POT-Creation-Date: 2026-09-26 00:46+0000\n"
+"PO-Revision-Date: 2026-11-01 16:41+0330\n"
+"Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-DL-Lang: fa\n"
 "X-DL-Module: elastic\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 48.0\n"
+"X-Generator: Poedit 3.6\n"
 
 #: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
@@ -31,35 +31,39 @@ msgstr "الاستیک"
 
 #: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
-msgstr "طراحی انیمیشنهای فنری"
+msgstr "طرّاحی پویانمایی‌های فنری"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
-msgstr ""
-"spring;animation;animations;GNOME;GTK;Adwaita;فنر;جتک;ادویتا;گنوم;پویانمایی;"
+msgstr "spring;animation;animations;GNOME;GTK;Adwaita;فنر;جتک;ادویتا;گنوم;پویانمایی;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
-msgstr "استفاده از ضربه‌گیری"
+msgstr "استفاده از میرایی"
 
 #: data/app.drey.Elastic.gschema.xml:15
 msgid "Whether to use damping instead of damping ratio."
-msgstr ""
+msgstr "این که به جای مقیاس میرایی از میرایی استفاده شود یا نه."
 
 #: data/app.drey.Elastic.gschema.xml:19
 msgid "Last Language"
-msgstr "زبان آخر"
+msgstr "آخرین زبان"
 
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
-msgstr "آخرین زبان انتخاب شده."
+msgstr "آخرین زبان گزیده."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "آلیس میخایلنکو"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
-"Elastic allows to design and export spring physics-based animations to use "
-"with libadwaita."
+"Elastic allows to design and export spring physics-based animations to use with "
+"libadwaita."
 msgstr ""
+"الاستیک می‌گذارد پویانمایی‌های مبتنی بر فیزیکی برای استفاده در libadwaita طرّاحی کنید."
 
 #: data/app.drey.Elastic.metainfo.xml.in:19
 msgid "Features:"
@@ -67,60 +71,64 @@ msgstr "ویژگی‌ها:"
 
 #: data/app.drey.Elastic.metainfo.xml.in:21
 msgid "Preview translation, rotation and scaling transformations."
-msgstr "پیش‌نمایش تبدیل، چرخش و مقیاس انتقال"
+msgstr "پیش‌نمایش انتقال‌های مقیاس، چرخش و تبدیل."
 
 #: data/app.drey.Elastic.metainfo.xml.in:22
 msgid "See the animation curve and duration on a graph."
-msgstr "دیدن منحنی پویانمایی و مدت روی گراف"
+msgstr "دیدن منحنی پویانمایی و مدّت روی نمودار."
 
 #: data/app.drey.Elastic.metainfo.xml.in:23
 msgid "Drag a handle to see it return back with the spring physics."
-msgstr ""
+msgstr "کشیدن دستگیره برای دیدن بازگشتش با فیزیک فنری."
 
 #: data/app.drey.Elastic.metainfo.xml.in:24
 msgid "Export C, JavaScript, Python, Vala or Rust code."
-msgstr "برون‌ریزی کد سی، جاوااسکریپت، پایتون، والا یا راست"
+msgstr "برون‌ریزی کد سی، جاوااسکریپت، پایتون، والا یا راست."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32 data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
-msgstr ""
+msgstr "صفحهٔ نخستین"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41 data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
-msgstr "گراف پویانمایی"
+msgstr "نمودار پویانمایی"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50 data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "پیش‌نمایش تعاملی"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59 data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
-msgstr "خروجی کد"
+msgstr "بروزن‌ریزی کد"
 
 #: src/application.vala:45
 msgid "translator-credits"
-msgstr "میسانو"
+msgstr ""
+"میسانو\n"
+"دانیال بهزادی <dani.behzi@ubuntu.com>"
 
 #: src/basic-view.blp:70
 msgid "Initial Velocity"
-msgstr ""
+msgstr "سرعت نخستین"
 
 #: src/basic-view.blp:71
 msgid "Information About Initial Velocity"
-msgstr ""
+msgstr "اطّلاعات دربارهٔ سرعت نخستین"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
-"Initial velocity affects the beginning of the animation curve without "
-"changing duration. This is useful when finishing gestures with an animation, "
-"or to make it bounce more in either direction."
+"Initial velocity affects the beginning of the animation curve without changing "
+"duration. This is useful when finishing gestures with an animation, or to make it "
+"bounce more in either direction."
 msgstr ""
+"سرعت نخستین بر آغاز منحنی پویانمایی بدون تغییر مدت زمان تأثیر می‌گذارد. این کار هنگام "
+"پایان دادن به ژست‌ها با پویانمایی یا جهش بیش‌ترش در هر جهتی مفید است."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "فعال/غیرفعال سازی گراف"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "اجرای پویا‌نمایی"
 
@@ -130,33 +138,33 @@ msgstr "_رونوشت قطعه"
 
 #: src/graph-view.vala:87
 msgid "Min: %.2lf"
-msgstr ""
+msgstr "کمینه: %.2lf"
 
 #: src/graph-view.vala:92
 msgid "Max: %.2lf"
-msgstr ""
+msgstr "بیشینه: %.2lf"
 
 #: src/graph-view.vala:115
 msgid "Duration: %.0lf ms"
-msgstr ""
+msgstr "مدّت: %.0lf م‌ث"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
-"Damping determines how much the spring oscillates. Damping ratio is a more "
-"convenient parameter adjusted to behave the same way regardless of mass and "
-"stiffness, and most of the time it’s easier to work with.\n"
+"Damping determines how much the spring oscillates. Damping ratio is a more convenient "
+"parameter adjusted to behave the same way regardless of mass and stiffness, and most "
+"of the time it’s easier to work with.\n"
 "\n"
-"If you need to import values from another framework that uses damping, you "
-"can switch to damping instead."
+"If you need to import values from another framework that uses damping, you can switch "
+"to damping instead."
 msgstr ""
-"ضربه‌گیری(Damping) تعیین می‌کند که فنر چقدر نوسان کند. نسبت ضربه‌گیری (Damping "
-"ratio) شاخص راحت‌تر است که تنظیم می‌شود تا رفتار یکسانی داشته باشد، بدون توجه "
-"به جرم و سختی، و معمولاً کار کردن با آن آسانتر است.\n"
+"ضربه‌گیری(Damping) تعیین می‌کند که فنر چقدر نوسان کند. نسبت ضربه‌گیری (Damping ratio) "
+"شاخص راحت‌تر است که تنظیم می‌شود تا رفتار یکسانی داشته باشد، بدون توجه به جرم و سختی، و "
+"معمولاً کار کردن با آن آسانتر است.\n"
 "\n"
-"اگر لازم باشد مقادیری از چارچوب دیگری که از ضربه‌گیری استفاده می‌کند وارد "
-"کنید، می‌توانید به جای آن به نسبت ضربه‌گیری تغییر دهید."
+"اگر لازم باشد مقادیری از چارچوب دیگری که از ضربه‌گیری استفاده می‌کند وارد کنید، "
+"می‌توانید به جای آن به نسبت ضربه‌گیری تغییر دهید."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "ترجیح ضربه‌گیری به‌جای نسبت ضربه‌گیری"
 
@@ -168,70 +176,76 @@ msgstr "ضربه‌گیری"
 msgid "Information About Damping"
 msgstr "اطلاعات درباره ضربه‌گیری"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
-"How much the spring oscillates. Set it to the marked value to bring the "
-"spring to rest as soon as possible with no oscillation, lower values to "
-"create oscillation, higher values to slow the spring down."
-msgstr ""
-
-#: src/properties-view.blp:99
-msgid "Damping Ratio"
-msgstr ""
-
-#: src/properties-view.blp:100
-msgid "Information About Damping Ratio"
-msgstr ""
-
-#: src/properties-view.blp:101
-msgid ""
-"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
-"soon as possible with no oscillation, lower values to create oscillation, "
+"How much the spring oscillates. Set it to the marked value to bring the spring to "
+"rest as soon as possible with no oscillation, lower values to create oscillation, "
 "higher values to slow the spring down."
 msgstr ""
+"مقدار نوسان فنر. تنظیمش روی مقدار علامت زده برای استراحت در کم‌ترین زمان ممکن بدون "
+"نوسان. مقدارهای کم‌تر برای ایجاد نوسان. مقدارهای بالاتر برای کاهش سرعت فنر."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:101
+msgid "Damping Ratio"
+msgstr "مقیاس میرایی"
+
+#: src/properties-view.blp:102
+msgid "Information About Damping Ratio"
+msgstr "اطّلاعات دربارهٔ مقیاس میرایی"
+
+#: src/properties-view.blp:104
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as soon as "
+"possible with no oscillation, lower values to create oscillation, higher values to "
+"slow the spring down."
+msgstr ""
+"مقدار نوسان فنر. تنظیمش روی ۱ برای استراحت در کم‌ترین زمان ممکن بدون نوسان. مقدارهای "
+"کم‌تر برای ایجاد نوسان. مقدارهای بالاتر برای کاهش سرعت فنر."
+
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "جرم"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "اطلاعات درباره جرم"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
-"The mass of the attached object. The higher the mass is, the longer the "
-"spring takes to stop."
-msgstr ""
+"The mass of the attached object. The higher the mass is, the longer the spring takes "
+"to stop."
+msgstr "جرم شی پیوسته. هرچه جرم بالاتر باشد توقّف فنر بیش‌تر طول می‌کشد."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
-msgstr ""
+msgstr "سختی"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
-msgstr ""
+msgstr "اطّلاعات دربارهٔ سختی"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
-"The stiffness of the spring. The higher the stiffness is, the faster the "
-"spring contracts."
-msgstr ""
+"The stiffness of the spring. The higher the stiffness is, the faster the spring "
+"contracts."
+msgstr "سختی فنر. هرچه سخت‌تر باشد فنر سریع‌تر منقبض می‌شود."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "اپسیلون"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "اطلاعات درباره اپسیلون"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
-"Determines when to stop the simulation. This value should be large enough "
-"that the animation doesn’t last too long, but small enough that there’s no "
-"visible jump at the end."
+"Determines when to stop the simulation. This value should be large enough that the "
+"animation doesn’t last too long, but small enough that there’s no visible jump at the "
+"end."
 msgstr ""
+"تعیین کردن زمان توقّف شبیه‌سازی. این مقدار باید آن‌قدر بزرگ باشد که پویانمایی خیلی طول "
+"نکشد؛، اما آن‌قدر هم کوچک باشد که پرشی در پایان مشاهده نشود."
 
 #: src/shortcuts-dialog.blp:6
 msgid "General"
@@ -243,19 +257,19 @@ msgstr "گشودن فهرست"
 
 #: src/shortcuts-dialog.blp:16
 msgid "Show Preferences"
-msgstr "نمایش ترجیهات"
+msgstr "نمایش ترجیحات"
 
 #: src/shortcuts-dialog.blp:21
 msgid "Show Shortcuts"
-msgstr "نمایش میانبرها"
+msgstr "نمایش میان‌برها"
 
 #: src/shortcuts-dialog.blp:28
 msgid "Close Current Window"
-msgstr "بستن پنجره کنونی"
+msgstr "بستن پنجرهٔ کنونی"
 
 #: src/shortcuts-dialog.blp:33
 msgid "Quit App"
-msgstr "خروج از برنامه"
+msgstr "خروج از کاره"
 
 #: src/shortcuts-dialog.blp:39
 msgid "Editor"
@@ -273,38 +287,38 @@ msgstr "نمای تعاملی"
 msgid "Copy Snippet"
 msgstr "رونوشت قطعه"
 
-#: src/shortcuts-dialog.blp:69 src/window.blp:17
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
-msgstr "بازنشانی به پیش‌فرض‌ها"
+msgstr "بازنشانی به پیش‌گزیده‌ها"
 
-#: src/window.blp:16
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "_بازنشانی"
 
-#: src/window.blp:29
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "فهرست اصلی"
 
-#: src/window.blp:73
+#: src/window.blp:74
 msgid "Basic"
-msgstr "ابتدایی"
+msgstr "پایه"
 
-#: src/window.blp:82
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "تعاملی"
 
-#: src/window.blp:118
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_ترجیحات"
 
-#: src/window.blp:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
-msgstr "_میانبر صفحه‌کلید"
+msgstr "_میان‌برهای صفحه‌کلید"
 
-#: src/window.blp:128
+#: src/window.blp:129
 msgid "_About Elastic"
-msgstr "_درباره الاستیک"
+msgstr "_دربارهٔ الاستیک"
 
 #: src/window.vala:70
 msgid "Copied to clipboard"
-msgstr "به تخته‌گیره رونوشت شد"
+msgstr "در تخته‌گیره رونوشت شد"
