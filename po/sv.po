@@ -1,15 +1,15 @@
 # Swedish translation for Elastic.
-# Copyright © 2023-2025 Elastic's COPYRIGHT HOLDER
+# Copyright © 2023-2026 Elastic's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Elastic package.
-# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2023, 2024, 2025.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2023, 2024, 2025, 2026.
 # Luna Jernberg <droidbittin@gmail.com>, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-06-30 12:13+0000\n"
-"PO-Revision-Date: 2025-06-30 15:19+0200\n"
+"POT-Creation-Date: 2026-05-18 12:24+0000\n"
+"PO-Revision-Date: 2026-08-10 14:58+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -17,23 +17,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:11
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
 #: src/window.blp:5
 msgid "Elastic"
 msgstr "Elastic"
 
-#: data/app.drey.Elastic.desktop.in:4 data/app.drey.Elastic.metainfo.xml.in:12
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
 msgid "Design spring animations"
 msgstr "Designa fjäderanimeringar"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/app.drey.Elastic.desktop.in:14
+#: data/app.drey.Elastic.desktop.in:13
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "fjäder;animation;animering;animeringar;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Använd dämpning"
 
@@ -48,6 +48,10 @@ msgstr "Senaste språk"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Senast valda språk."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -78,19 +82,23 @@ msgstr "Dra ett handtag för att se det återvända med fjäderfysiken."
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Exportera C-, Javascript-, Python-, Vala- eller Rust-kod."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Startskärm"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Animeringsgraf"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Interaktiv förhandsgranskning"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Kodexport"
 
@@ -110,7 +118,7 @@ msgstr "Initial hastighet"
 msgid "Information About Initial Velocity"
 msgstr "Information om initial hastighet"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -120,11 +128,11 @@ msgstr ""
 "varaktigheten. Detta är användbart när gester avslutas med en animering, "
 "eller för att få den att studsa mer i någon riktning."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Aktivera/inaktivera graf"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Kör animering"
 
@@ -144,7 +152,7 @@ msgstr "Max: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Varaktighet: %.0lf ms"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -160,7 +168,7 @@ msgstr ""
 "Om du behöver importera värden från ett annat ramverk som använder dämpning "
 "så kan du växla till dämpning i stället."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Föredra dämpning framför dämpningsförhållande"
 
@@ -172,7 +180,7 @@ msgstr "Dämpning"
 msgid "Information About Damping"
 msgstr "Information om dämpning"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -182,15 +190,15 @@ msgstr ""
 "få fjädern i vila så snart som möjligt utan någon svängning, lägre värden "
 "för att skapa svängning, högre värden för att sakta ner fjädern."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Dämpningsförhållande"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Information om dämpningsförhållande"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -200,15 +208,15 @@ msgstr ""
 "snart som möjligt utan någon svängning, lägre värden för att skapa "
 "svängning, högre värden för att sakta ner fjädern."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Information om massa"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -216,30 +224,30 @@ msgstr ""
 "Massan för det bifogade objektet. Ju högre massa, desto längre tid tar det "
 "för fjädern att stoppa."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Styvhet"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Information om styvhet"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
 msgstr ""
 "Fjäderns styvhet. Ju större styvhet, desto snabbare drar fjädern ihop sig."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Information om epsilon"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -289,35 +297,35 @@ msgstr "Interaktiv vy"
 msgid "Copy Snippet"
 msgstr "Kopiera kodsnutt"
 
-#: src/shortcuts-dialog.blp:69 src/window.blp:17
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
 msgstr "Återställ till standardvärden"
 
-#: src/window.blp:16
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "Åte_rställ"
 
-#: src/window.blp:29
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
-#: src/window.blp:73
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Enkel"
 
-#: src/window.blp:82
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Interaktiv"
 
-#: src/window.blp:118
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Inställningar"
 
-#: src/window.blp:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Tangentbordsgenvägar"
 
-#: src/window.blp:128
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "_Om Elastic"
 
