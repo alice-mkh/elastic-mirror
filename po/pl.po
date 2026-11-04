@@ -1,0 +1,341 @@
+# Polish translation for elastic.
+# Copyright © 2026 the elastic authors.
+# This file is distributed under the same license as the elastic package.
+# Bartosz Brom <bartosz.brom06@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: elastic main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
+"POT-Creation-Date: 2026-09-26 00:46+0000\n"
+"PO-Revision-Date: 2026-11-04 17:56+0100\n"
+"Last-Translator: Bartosz Brom <bartosz.brom06@gmail.com>\n"
+"Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/World/elastic\n"
+"X-DL-Lang: pl\n"
+"X-DL-Module: elastic\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: None\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: data/app.drey.Elastic.desktop.in:2 data/app.drey.Elastic.metainfo.xml.in:11
+#: src/window.blp:5
+msgid "Elastic"
+msgstr "Elastic"
+
+#: data/app.drey.Elastic.desktop.in:3 data/app.drey.Elastic.metainfo.xml.in:12
+msgid "Design spring animations"
+msgstr "Projektowanie animacji sprężynowych"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/app.drey.Elastic.desktop.in:13
+msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
+msgstr ""
+"sprężyna;sprężyny;animacja;animacje;spring;animation;animations;GNOME;GTK;"
+"Adwaita;"
+
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
+msgid "Use Damping"
+msgstr "Używanie tłumienia"
+
+#: data/app.drey.Elastic.gschema.xml:15
+msgid "Whether to use damping instead of damping ratio."
+msgstr "Czy stosować tłumienie zamiast współczynnika tłumienia."
+
+#: data/app.drey.Elastic.gschema.xml:19
+msgid "Last Language"
+msgstr "Ostatni język"
+
+#: data/app.drey.Elastic.gschema.xml:20
+msgid "Last selected language."
+msgstr "Ostatni wybrany język."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
+
+#: data/app.drey.Elastic.metainfo.xml.in:15
+msgid ""
+"Elastic allows to design and export spring physics-based animations to use "
+"with libadwaita."
+msgstr ""
+"Elastic umożliwia projektowanie i eksportowanie animacji opartych na fizyce "
+"sprężyny, które można wykorzystać w bibliotece libadwaita."
+
+#: data/app.drey.Elastic.metainfo.xml.in:19
+msgid "Features:"
+msgstr "Funkcje:"
+
+#: data/app.drey.Elastic.metainfo.xml.in:21
+msgid "Preview translation, rotation and scaling transformations."
+msgstr "Podgląd transformacji przesunięcia, obrotu i skalowania."
+
+#: data/app.drey.Elastic.metainfo.xml.in:22
+msgid "See the animation curve and duration on a graph."
+msgstr "Podgląd krzywej animacji i jej czasu trwania na wykresie."
+
+#: data/app.drey.Elastic.metainfo.xml.in:23
+msgid "Drag a handle to see it return back with the spring physics."
+msgstr ""
+"Przeciągnięcie uchwytu i obserwowanie, jak wraca na miejsce zgodnie z fizyką "
+"sprężyny."
+
+#: data/app.drey.Elastic.metainfo.xml.in:24
+msgid "Export C, JavaScript, Python, Vala or Rust code."
+msgstr "Eksportowanie kodu w języku C, JavaScript, Python, Vala lub Rust."
+
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
+msgid "Initial screen"
+msgstr "Ekran początkowy"
+
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
+msgid "Animation graph"
+msgstr "Wykres animacji"
+
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
+msgid "Interactive preview"
+msgstr "Podgląd interaktywny"
+
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
+msgid "Code export"
+msgstr "Eksportowanie kodu"
+
+#: src/application.vala:45
+msgid "translator-credits"
+msgstr "Bartosz Brom"
+
+#: src/basic-view.blp:70
+msgid "Initial Velocity"
+msgstr "Prędkość początkowa"
+
+#: src/basic-view.blp:71
+msgid "Information About Initial Velocity"
+msgstr "Informacje o prędkości początkowej"
+
+#: src/basic-view.blp:73
+msgid ""
+"Initial velocity affects the beginning of the animation curve without "
+"changing duration. This is useful when finishing gestures with an animation, "
+"or to make it bounce more in either direction."
+msgstr ""
+"Prędkość początkowa wpływa na początek krzywej animacji, nie zmieniając przy "
+"tym jej czasu trwania. Jest to przydatne w sytuacjach, gdy gest kończy się "
+"animacją lub gdy pożądany jest efekt silniejszego odbicia w dowolnym "
+"kierunku."
+
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
+msgid "Toggle Graph"
+msgstr "Przełączenie wykresu"
+
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
+msgid "Run Animation"
+msgstr "Uruchomienie animacji"
+
+#: src/export-view.blp:189
+msgid "_Copy Snippet"
+msgstr "_Skopiuj fragment"
+
+#: src/graph-view.vala:87
+msgid "Min: %.2lf"
+msgstr "Min.: %.2lf"
+
+#: src/graph-view.vala:92
+msgid "Max: %.2lf"
+msgstr "Maks.: %.2lf"
+
+#: src/graph-view.vala:115
+msgid "Duration: %.0lf ms"
+msgstr "Czas trwania: %.0lf ms"
+
+#: src/preferences-dialog.blp:8
+msgid ""
+"Damping determines how much the spring oscillates. Damping ratio is a more "
+"convenient parameter adjusted to behave the same way regardless of mass and "
+"stiffness, and most of the time it’s easier to work with.\n"
+"\n"
+"If you need to import values from another framework that uses damping, you "
+"can switch to damping instead."
+msgstr ""
+"Tłumienie określa, w jakim stopniu sprężyna drga. Współczynnik tłumienia "
+"jest wygodniejszym parametrem dostosowanym tak, aby zachowywał się w taki "
+"sam sposób bez względu na masę i sztywność, dzięki czemu zazwyczaj łatwiej "
+"się z nim pracuje.\n"
+"\n"
+"Jeśli trzeba zaimportować wartości z innego środowiska, w którym stosuje się "
+"tłumienie, można zamiast tego używać tłumienia."
+
+#: src/preferences-dialog.blp:13
+msgid "Prefer damping instead of damping ratio"
+msgstr "Preferowanie tłumienia zamiast współczynnika tłumienia"
+
+#: src/properties-view.blp:87
+msgid "Damping"
+msgstr "Tłumienie"
+
+#: src/properties-view.blp:88
+msgid "Information About Damping"
+msgstr "Informacje o tłumieniu"
+
+#: src/properties-view.blp:90
+msgid ""
+"How much the spring oscillates. Set it to the marked value to bring the "
+"spring to rest as soon as possible with no oscillation, lower values to "
+"create oscillation, higher values to slow the spring down."
+msgstr ""
+"Jak bardzo sprężyna drga. Ustawienie wartości na zaznaczonym poziomie "
+"spowoduje, że sprężyna zatrzyma się tak szybko, jak to możliwe, bez drgań. "
+"Niższe wartości wywołają drgania, a wyższe spowolnią ruch sprężyny."
+
+#: src/properties-view.blp:101
+msgid "Damping Ratio"
+msgstr "Współczynnik tłumienia"
+
+#: src/properties-view.blp:102
+msgid "Information About Damping Ratio"
+msgstr "Informacje o współczynniku tłumienia"
+
+#: src/properties-view.blp:104
+msgid ""
+"How much the spring oscillates. Set it to 1 to bring the spring to rest as "
+"soon as possible with no oscillation, lower values to create oscillation, "
+"higher values to slow the spring down."
+msgstr ""
+"Jak bardzo sprężyna drga. Ustawienie wartości na 1 spowoduje, że sprężyna "
+"zatrzyma się tak szybko, jak to możliwe, bez drgań. Niższe wartości wywołają "
+"drgania, a wyższe spowolnią ruch sprężyny."
+
+#: src/properties-view.blp:119
+msgid "Mass"
+msgstr "Masa"
+
+#: src/properties-view.blp:120
+msgid "Information About Mass"
+msgstr "Informacje o masie"
+
+#: src/properties-view.blp:121
+msgid ""
+"The mass of the attached object. The higher the mass is, the longer the "
+"spring takes to stop."
+msgstr ""
+"Masa dołączonego obiektu. Im większa masa, tym więcej czasu zajmuje "
+"sprężynie zatrzymanie się."
+
+#: src/properties-view.blp:132
+msgid "Stiffness"
+msgstr "Sztywność"
+
+#: src/properties-view.blp:133
+msgid "Information About Stiffness"
+msgstr "Informacje o sztywności"
+
+#: src/properties-view.blp:134
+msgid ""
+"The stiffness of the spring. The higher the stiffness is, the faster the "
+"spring contracts."
+msgstr ""
+"Sztywność sprężyny. Im większa sztywność, tym szybciej sprężyna się kurczy."
+
+#: src/properties-view.blp:145
+msgid "Epsilon"
+msgstr "Epsilon"
+
+#: src/properties-view.blp:146
+msgid "Information About Epsilon"
+msgstr "Informacje o parametrze Epsilon"
+
+#: src/properties-view.blp:148
+msgid ""
+"Determines when to stop the simulation. This value should be large enough "
+"that the animation doesn’t last too long, but small enough that there’s no "
+"visible jump at the end."
+msgstr ""
+"Określa moment zatrzymania symulacji. Wartość powinna być na tyle duża, aby "
+"animacja nie trwała zbyt długo, ale jednocześnie na tyle mała, aby na końcu "
+"nie było widocznego przeskoku."
+
+#: src/shortcuts-dialog.blp:6
+msgid "General"
+msgstr "Ogólne"
+
+#: src/shortcuts-dialog.blp:9
+msgid "Open Menu"
+msgstr "Otwarcie menu"
+
+#: src/shortcuts-dialog.blp:16
+msgid "Show Preferences"
+msgstr "Wyświetlenie preferencji"
+
+#: src/shortcuts-dialog.blp:21
+msgid "Show Shortcuts"
+msgstr "Wyświetlenie skrótów"
+
+#: src/shortcuts-dialog.blp:28
+msgid "Close Current Window"
+msgstr "Zamknięcie bieżącego okna"
+
+#: src/shortcuts-dialog.blp:33
+msgid "Quit App"
+msgstr "Zakończenie działania aplikacji"
+
+#: src/shortcuts-dialog.blp:39
+msgid "Editor"
+msgstr "Edytor"
+
+#: src/shortcuts-dialog.blp:42
+msgid "Basic View"
+msgstr "Widok podstawowy"
+
+#: src/shortcuts-dialog.blp:47
+msgid "Interactive View"
+msgstr "Widok interaktywny"
+
+#: src/shortcuts-dialog.blp:64
+msgid "Copy Snippet"
+msgstr "Skopiowanie fragmentu"
+
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
+msgid "Reset to Defaults"
+msgstr "Przywrócenie ustawień domyślnych"
+
+#: src/window.blp:18
+msgid "_Reset"
+msgstr "_Przywróć"
+
+#: src/window.blp:30
+msgid "Main Menu"
+msgstr "Menu główne"
+
+#: src/window.blp:74
+msgid "Basic"
+msgstr "Podstawowy"
+
+#: src/window.blp:83
+msgid "Interactive"
+msgstr "Interaktywny"
+
+#: src/window.blp:119
+msgid "_Preferences"
+msgstr "_Preferencje"
+
+#: src/window.blp:124
+msgid "_Keyboard Shortcuts"
+msgstr "Skróty _klawiszowe"
+
+#: src/window.blp:129
+msgid "_About Elastic"
+msgstr "O _aplikacji"
+
+#: src/window.vala:70
+msgid "Copied to clipboard"
+msgstr "Skopiowano do schowka"
