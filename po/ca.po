@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2025-11-10 11:43+0000\n"
-"PO-Revision-Date: 2025-11-15 13:11+0100\n"
+"POT-Creation-Date: 2026-09-17 12:59+0000\n"
+"PO-Revision-Date: 2026-09-18 20:42+0200\n"
 "Last-Translator: \n"
 "Language-Team: Catalan <Catalan>\n"
 "Language: ca\n"
@@ -32,7 +32,7 @@ msgstr "Dissenyeu animacions de molles"
 msgid "spring;animation;animations;GNOME;GTK;Adwaita;"
 msgstr "molla;animació;animacions;GNOME;GTK;Adwaita;"
 
-#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:10
+#: data/app.drey.Elastic.gschema.xml:14 src/preferences-dialog.blp:12
 msgid "Use Damping"
 msgstr "Utilitza l'esmorteïment"
 
@@ -48,6 +48,10 @@ msgstr "Últim llenguatge"
 #: data/app.drey.Elastic.gschema.xml:20
 msgid "Last selected language."
 msgstr "Últim llenguatge seleccionat."
+
+#: data/app.drey.Elastic.metainfo.xml.in:8
+msgid "Alice Mikhaylenko"
+msgstr "Alice Mikhaylenko"
 
 #: data/app.drey.Elastic.metainfo.xml.in:15
 msgid ""
@@ -77,19 +81,23 @@ msgstr "Arrossegar una massa per veure-la tornar amb la física de la molla."
 msgid "Export C, JavaScript, Python, Vala or Rust code."
 msgstr "Exportació del codi en C, JavaScript, Python, Vala o Rust."
 
-#: data/app.drey.Elastic.metainfo.xml.in:31
+#: data/app.drey.Elastic.metainfo.xml.in:32
+#: data/app.drey.Elastic.metainfo.xml.in:36
 msgid "Initial screen"
 msgstr "Pantalla inicial"
 
-#: data/app.drey.Elastic.metainfo.xml.in:35
+#: data/app.drey.Elastic.metainfo.xml.in:41
+#: data/app.drey.Elastic.metainfo.xml.in:45
 msgid "Animation graph"
 msgstr "Gràfic de l'animació"
 
-#: data/app.drey.Elastic.metainfo.xml.in:39
+#: data/app.drey.Elastic.metainfo.xml.in:50
+#: data/app.drey.Elastic.metainfo.xml.in:54
 msgid "Interactive preview"
 msgstr "Previsualització interactiva"
 
-#: data/app.drey.Elastic.metainfo.xml.in:43
+#: data/app.drey.Elastic.metainfo.xml.in:59
+#: data/app.drey.Elastic.metainfo.xml.in:63
 msgid "Code export"
 msgstr "Exportació de codi"
 
@@ -105,7 +113,7 @@ msgstr "Velocitat inicial"
 msgid "Information About Initial Velocity"
 msgstr "Informació sobre la velocitat inicial"
 
-#: src/basic-view.blp:72
+#: src/basic-view.blp:73
 msgid ""
 "Initial velocity affects the beginning of the animation curve without "
 "changing duration. This is useful when finishing gestures with an animation, "
@@ -115,11 +123,11 @@ msgstr ""
 "canviar la durada. Això és útil quan s'acaben els gestos amb una animació, o "
 "per fer que reboti més en qualsevol direcció."
 
-#: src/basic-view.blp:90 src/shortcuts-dialog.blp:57
+#: src/basic-view.blp:92 src/shortcuts-dialog.blp:57
 msgid "Toggle Graph"
 msgstr "Commuta el gràfic"
 
-#: src/basic-view.blp:102 src/shortcuts-dialog.blp:52
+#: src/basic-view.blp:104 src/shortcuts-dialog.blp:52
 msgid "Run Animation"
 msgstr "Executa l'animació"
 
@@ -139,7 +147,7 @@ msgstr "Màx: %.2lf"
 msgid "Duration: %.0lf ms"
 msgstr "Duració: %.0lf ms"
 
-#: src/preferences-dialog.blp:7
+#: src/preferences-dialog.blp:8
 msgid ""
 "Damping determines how much the spring oscillates. Damping ratio is a more "
 "convenient parameter adjusted to behave the same way regardless of mass and "
@@ -156,7 +164,7 @@ msgstr ""
 "Si necessiteu importar valors des d'un altre marc de treball que usi "
 "l'esmorteïment, podeu usar l'esmorteïment."
 
-#: src/preferences-dialog.blp:11
+#: src/preferences-dialog.blp:13
 msgid "Prefer damping instead of damping ratio"
 msgstr "Prefereix l'esmorteïment en lloc de la relació d'esmorteïment"
 
@@ -168,7 +176,7 @@ msgstr "Esmorteïment"
 msgid "Information About Damping"
 msgstr "Informació sobre l'esmorteïment"
 
-#: src/properties-view.blp:89
+#: src/properties-view.blp:90
 msgid ""
 "How much the spring oscillates. Set it to the marked value to bring the "
 "spring to rest as soon as possible with no oscillation, lower values to "
@@ -178,15 +186,15 @@ msgstr ""
 "retorni a la seva posició el més aviat possible sense oscil·lació, valors "
 "més baixos per a crear oscil·lació, valors més alts per a alentir la molla."
 
-#: src/properties-view.blp:99
+#: src/properties-view.blp:101
 msgid "Damping Ratio"
 msgstr "Relació d'esmorteïment"
 
-#: src/properties-view.blp:100
+#: src/properties-view.blp:102
 msgid "Information About Damping Ratio"
 msgstr "Informació sobre la relació d'esmorteïment"
 
-#: src/properties-view.blp:101
+#: src/properties-view.blp:104
 msgid ""
 "How much the spring oscillates. Set it to 1 to bring the spring to rest as "
 "soon as possible with no oscillation, lower values to create oscillation, "
@@ -196,15 +204,15 @@ msgstr ""
 "seva posició el més aviat possible sense oscil·lació, valors més baixos per "
 "a crear oscil·lació, valors més alts per a alentir la molla."
 
-#: src/properties-view.blp:115
+#: src/properties-view.blp:119
 msgid "Mass"
 msgstr "Massa"
 
-#: src/properties-view.blp:116
+#: src/properties-view.blp:120
 msgid "Information About Mass"
 msgstr "Informació sobre la massa"
 
-#: src/properties-view.blp:117
+#: src/properties-view.blp:121
 msgid ""
 "The mass of the attached object. The higher the mass is, the longer the "
 "spring takes to stop."
@@ -212,15 +220,15 @@ msgstr ""
 "La massa de l'objecte adjunt. Com més alta és la massa, més temps triga a "
 "parar la molla."
 
-#: src/properties-view.blp:128
+#: src/properties-view.blp:132
 msgid "Stiffness"
 msgstr "Rigidesa"
 
-#: src/properties-view.blp:129
+#: src/properties-view.blp:133
 msgid "Information About Stiffness"
 msgstr "Informació sobre la rigidesa"
 
-#: src/properties-view.blp:130
+#: src/properties-view.blp:134
 msgid ""
 "The stiffness of the spring. The higher the stiffness is, the faster the "
 "spring contracts."
@@ -228,15 +236,15 @@ msgstr ""
 "La rigidesa de la molla. Com més alta és la rigidesa, més ràpid es contrau "
 "la molla."
 
-#: src/properties-view.blp:141
+#: src/properties-view.blp:145
 msgid "Epsilon"
 msgstr "Epsilon"
 
-#: src/properties-view.blp:142
+#: src/properties-view.blp:146
 msgid "Information About Epsilon"
 msgstr "Informació sobre l'epsilon"
 
-#: src/properties-view.blp:143
+#: src/properties-view.blp:148
 msgid ""
 "Determines when to stop the simulation. This value should be large enough "
 "that the animation doesn’t last too long, but small enough that there’s no "
@@ -286,35 +294,35 @@ msgstr "Vista interactiva"
 msgid "Copy Snippet"
 msgstr "Copia el fragment"
 
-#: src/shortcuts-dialog.blp:69 src/window.blp:17
+#: src/shortcuts-dialog.blp:69 src/window.blp:14
 msgid "Reset to Defaults"
 msgstr "Restableix als valors predeterminats"
 
-#: src/window.blp:16
+#: src/window.blp:18
 msgid "_Reset"
 msgstr "_Restableix"
 
-#: src/window.blp:29
+#: src/window.blp:30
 msgid "Main Menu"
 msgstr "Menú principal"
 
-#: src/window.blp:73
+#: src/window.blp:74
 msgid "Basic"
 msgstr "Bàsic"
 
-#: src/window.blp:82
+#: src/window.blp:83
 msgid "Interactive"
 msgstr "Interactiu"
 
-#: src/window.blp:118
+#: src/window.blp:119
 msgid "_Preferences"
 msgstr "_Paràmetres"
 
-#: src/window.blp:123
+#: src/window.blp:124
 msgid "_Keyboard Shortcuts"
 msgstr "_Dreceres de teclat"
 
-#: src/window.blp:128
+#: src/window.blp:129
 msgid "_About Elastic"
 msgstr "_Quant a l'Elàstic"
 
