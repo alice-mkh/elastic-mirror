@@ -7,9 +7,7 @@
 
 ## Screenshots
 
-<div align="center">
-![screenshot](data/screenshots/transforms.png)
-</div>
+![Screenshot of Elastic](data/screenshots/transforms.png)
 
 ## Contribute to Elastic
 
