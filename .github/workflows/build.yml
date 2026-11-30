@@ -1,0 +1,86 @@
+on:
+  push:
+  #   branches: [main]
+  pull_request:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+name: CI
+jobs:
+  vala-lint:
+    name: "Vala Lint"
+    runs-on: ubuntu-latest
+    steps:
+    - uses: anttikivi/forgejo-status@0286cc7958761d53e461479243d2c3c03ffbd26e
+      if: github.repository_owner == 'alice-mkh'
+      continue-on-error: true
+      with:
+        token: ${{ secrets.CODEBERG_TOKEN }}
+        host: codeberg.org
+        repository: alice-m/elastic
+    - uses: actions/checkout@v6
+    - uses: elementary/actions/vala-lint@master
+  blueprint-format:
+    name: "Blueprint Format"
+    runs-on: ubuntu-latest
+    steps:
+    - uses: anttikivi/forgejo-status@0286cc7958761d53e461479243d2c3c03ffbd26e
+      if: github.repository_owner == 'alice-mkh'
+      continue-on-error: true
+      with:
+        token: ${{ secrets.CODEBERG_TOKEN }}
+        host: codeberg.org
+        repository: alice-m/elastic
+    - uses: actions/checkout@v6
+    - run: sudo apt update -y
+    - run: sudo apt install -y blueprint-compiler
+    - run: shopt -s globstar
+    - run: blueprint-compiler format **/*.blp
+  potfiles:
+    name: "Potfiles"
+    runs-on: ubuntu-latest
+    steps:
+    - uses: anttikivi/forgejo-status@0286cc7958761d53e461479243d2c3c03ffbd26e
+      if: github.repository_owner == 'alice-mkh'
+      continue-on-error: true
+      with:
+        token: ${{ secrets.CODEBERG_TOKEN }}
+        host: codeberg.org
+        repository: alice-m/elastic
+    - uses: actions/checkout@v6
+    - run: build-aux/check-potfiles.sh
+  flatpak-builder:
+    name: "Flatpak Builder"
+    needs: [ vala-lint, blueprint-format, potfiles ]
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
+      options: --privileged
+    strategy:
+      matrix:
+        variant:
+          - arch: x86_64
+            runner: ubuntu-latest
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
+      # Don't fail the whole workflow if one architecture fails
+      fail-fast: false
+    runs-on: ${{ matrix.variant.runner }}
+    steps:
+    - uses: anttikivi/forgejo-status@0286cc7958761d53e461479243d2c3c03ffbd26e
+      if: github.repository_owner == 'alice-mkh'
+      continue-on-error: true
+      with:
+        token: ${{ secrets.CODEBERG_TOKEN }}
+        context: ${{ github.workflow }} / ${{ github.job }} / ${{ matrix.variant.arch }}
+        host: codeberg.org
+        repository: alice-m/elastic
+    - uses: actions/checkout@v6
+    - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+      with:
+        bundle: "app.drey.Elastic.flatpak"
+        run-tests: true
+        manifest-path: "app.drey.Elastic.json"
+        cache-key: flatpak-builder-${{ github.sha }}
+        arch: ${{ matrix.variant.arch }}
+        repository-name: flathub
+        repository-url: https://dl.flathub.org/repo/flathub.flatpakrepo
