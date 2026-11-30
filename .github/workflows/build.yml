@@ -32,8 +32,7 @@ jobs:
         host: codeberg.org
         repository: alice-m/elastic
     - uses: actions/checkout@v6
-    - run: sudo apt update -y
-    - run: sudo apt install -y blueprint-compiler
+    - run: sudo apt update -y && sudo apt install -y blueprint-compiler
     - run: shopt -s globstar
     - run: blueprint-compiler format **/*.blp
   potfiles:
