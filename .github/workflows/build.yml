@@ -79,7 +79,7 @@ jobs:
       with:
         bundle: "app.drey.Elastic.flatpak"
         run-tests: true
-        manifest-path: "app.drey.Elastic.json"
+        manifest-path: "build-aux/app.drey.Elastic.json"
         cache-key: flatpak-builder-${{ github.sha }}
         arch: ${{ matrix.variant.arch }}
         repository-name: flathub
