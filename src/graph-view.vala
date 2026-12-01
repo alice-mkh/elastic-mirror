@@ -53,16 +53,10 @@ public class Elastic.GraphView : Adw.Bin {
     construct {
         animation = new Adw.SpringAnimation (
             this, START_VALUE, END_VALUE, new Adw.SpringParams.full (1, 1, 1),
-            new Adw.CallbackAnimationTarget (value => {
-                current_time = get_frame_clock ().get_frame_time () - start_time;
-                queue_draw ();
-            })
+            new Adw.CallbackAnimationTarget (animation_cb)
         );
 
-        animation.done.connect (() => {
-            current_time = int64.MAX;
-            queue_draw ();
-        });
+        animation.done.connect (animation_done_cb);
 
         animation.follow_enable_animations_setting = false;
 
@@ -80,6 +74,16 @@ public class Elastic.GraphView : Adw.Bin {
         start_time = get_frame_clock ().get_frame_time ();
 
         animation.play ();
+    }
+
+    private void animation_cb (double value) {
+        current_time = get_frame_clock ().get_frame_time () - start_time;
+        queue_draw ();
+    }
+
+    private void animation_done_cb () {
+        current_time = int64.MAX;
+        queue_draw ();
     }
 
     private void set_min (double min) {

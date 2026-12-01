@@ -90,11 +90,9 @@ public class Elastic.PropertiesView : Adw.Bin {
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
 
-        notify["use-damping"].connect (() => {
-            damping_stack.visible_child = use_damping ? damping_row : damping_ratio_row;
-        });
+        notify["use-damping"].connect (update_damping_row);
 
-        damping_stack.visible_child = use_damping ? damping_row : damping_ratio_row;
+        update_damping_row ();
     }
 
     static construct {
@@ -110,5 +108,9 @@ public class Elastic.PropertiesView : Adw.Bin {
         damping_row.value = damping_row.value.clamp (
             damping_row.lower, damping_row.upper
         );
+    }
+
+    private void update_damping_row () {
+        damping_stack.visible_child = use_damping ? damping_row : damping_ratio_row;
     }
 }

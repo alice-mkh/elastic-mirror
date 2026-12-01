@@ -33,16 +33,20 @@ public class Elastic.BasicView : Adw.Bin {
 
     static construct {
         install_property_action ("editor.toggle-graph", "showing-graph");
-        install_action ("editor.run-animation", null, widget => {
-            var self = widget as BasicView;
 
-            if (self.showing_graph)
-                self.graph_view.run_animation ();
-            else
-                self.transforms_view.run_animation ();
-        });
+        install_action (
+            "editor.run-animation", null,
+            (Gtk.WidgetActionActivateFunc) run_animation_cb
+        );
 
         set_css_name ("basic-view");
+    }
+
+    private void run_animation_cb () {
+        if (showing_graph)
+            graph_view.run_animation ();
+        else
+            transforms_view.run_animation ();
     }
 
     construct {
@@ -55,12 +59,14 @@ public class Elastic.BasicView : Adw.Bin {
 
         bind_property ("spring", spring_bindings, "source", DEFAULT);
 
-        notify["showing-graph"].connect (() => {
-            if (showing_graph)
-                stack.visible_child = graph_view;
-            else
-                stack.visible_child = transforms_view;
-        });
+        notify["showing-graph"].connect (update_visible_child);
+    }
+
+    private void update_visible_child () {
+        if (showing_graph)
+            stack.visible_child = graph_view;
+        else
+            stack.visible_child = transforms_view;
     }
 
     private void reset_animation () {

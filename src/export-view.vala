@@ -82,9 +82,10 @@ public class Elastic.ExportView : Adw.Bin {
     }
 
     static construct {
-        install_action ("editor.copy-snippet", null, widget => {
-            ((ExportView) widget).copy_snippet ();
-        });
+        install_action (
+            "editor.copy-snippet", null,
+            (Gtk.WidgetActionActivateFunc) copy_snippet
+        );
 
         set_css_name ("export-view");
     }

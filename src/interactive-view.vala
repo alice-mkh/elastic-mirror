@@ -74,20 +74,24 @@ public class Elastic.InteractiveView : TransformBin {
 
         animation_x = new Adw.SpringAnimation (
             child, 0, 0, new Adw.SpringParams.full (1, 1, 1),
-            new Adw.CallbackAnimationTarget (value => {
-                set_translation (animation_x.value, last_y);
-            })
+            new Adw.CallbackAnimationTarget (animation_x_cb)
         );
 
         animation_y = new Adw.SpringAnimation (
             child, 0, 0, new Adw.SpringParams.full (1, 1, 1),
-            new Adw.CallbackAnimationTarget (value => {
-                set_translation (last_y, animation_y.value);
-            })
+            new Adw.CallbackAnimationTarget (animation_y_cb)
         );
 
         animation_x.follow_enable_animations_setting = false;
         animation_y.follow_enable_animations_setting = false;
+    }
+
+    private void animation_x_cb (double value) {
+        set_translation (animation_x.value, last_y);
+    }
+
+    private void animation_y_cb (double value) {
+        set_translation (last_y, animation_y.value);
     }
 
     [GtkCallback]

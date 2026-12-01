@@ -21,42 +21,53 @@ public class Elastic.Window : Adw.ApplicationWindow {
         typeof (PropertiesView).ensure ();
         typeof (ExportView).ensure ();
 
-        install_action ("editor.reset", null, widget => {
-            ((Window) widget).spring.reset_to_defaults ();
-        });
-        install_action ("editor.basic-view", null, widget => {
-            var self = widget as Window;
-
-            self.stack.visible_child = self.basic_view;
-        });
-        install_action ("editor.interactive-view", null, widget => {
-            var self = widget as Window;
-
-            self.stack.visible_child = self.interactive_view;
-        });
+        install_action (
+            "editor.reset", null,
+            (Gtk.WidgetActionActivateFunc) reset_cb
+        );
+        install_action (
+            "editor.basic-view", null,
+            (Gtk.WidgetActionActivateFunc) basic_view_cb
+        );
+        install_action (
+            "editor.interactive-view", null,
+            (Gtk.WidgetActionActivateFunc) interactive_view_cb
+        );
 
         add_binding_action (Gdk.Key.W, CONTROL_MASK, "window.close", null);
+    }
+
+    private void reset_cb () {
+        spring.reset_to_defaults ();
+    }
+
+    private void basic_view_cb () {
+        stack.visible_child = basic_view;
+    }
+
+    private void interactive_view_cb () {
+        stack.visible_child = interactive_view;
     }
 
     construct {
         spring = new SpringParams ();
 
-        spring.notify["is-modified"].connect (() => {
-            action_set_enabled ("editor.reset", spring.is_modified);
-        });
+        spring.notify["is-modified"].connect (update_actions);
+        stack.notify["visible-child"].connect (update_actions);
+    }
 
-        action_set_enabled ("editor.reset", false);
+    private void update_actions () {
+        action_set_enabled ("editor.reset", spring.is_modified);
 
-        stack.notify["visible-child"].connect (() => {
-            action_set_enabled (
-                "editor.basic-view",
-                stack.visible_child != basic_view
-            );
-            action_set_enabled (
-                "editor.interactive-view",
-                stack.visible_child != interactive_view
-            );
-        });
+        action_set_enabled (
+            "editor.basic-view",
+            stack.visible_child != basic_view
+        );
+
+        action_set_enabled (
+            "editor.interactive-view",
+            stack.visible_child != interactive_view
+        );
     }
 
     protected override void snapshot (Gtk.Snapshot snapshot) {
