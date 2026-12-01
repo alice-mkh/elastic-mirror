@@ -28,38 +28,38 @@
   <screenshots>
     <!-- main view -->
     <screenshot type="default" environment="gnome">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/transforms.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/transforms.png</image>
       <caption>Initial screen</caption>
     </screenshot>
     <screenshot type="default" environment="gnome:dark">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/transforms-dark.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/transforms-dark.png</image>
       <caption>Initial screen</caption>
     </screenshot>
     <!-- animation graph -->
     <screenshot environment="gnome">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/graph.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/graph.png</image>
       <caption>Animation graph</caption>
     </screenshot>
     <screenshot environment="gnome:dark">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/graph-dark.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/graph-dark.png</image>
       <caption>Animation graph</caption>
     </screenshot>
     <!-- interactive modes -->
     <screenshot environment="gnome">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/interactive.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/interactive.png</image>
       <caption>Interactive preview</caption>
     </screenshot>
     <screenshot environment="gnome:dark">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/interactive-dark.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/interactive-dark.png</image>
       <caption>Interactive preview</caption>
     </screenshot>
     <!-- export -->
     <screenshot environment="gnome">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/export.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/export.png</image>
       <caption>Code export</caption>
     </screenshot>
     <screenshot environment="gnome:dark">
-      <image>https://gitlab.gnome.org/World/elastic/raw/main/data/screenshots/export-dark.png</image>
+      <image>https://raw.githubusercontent.com/alice-mkh/elastic-mirror/refs/heads/main/data/screenshots/export-dark.png</image>
       <caption>Code export</caption>
     </screenshot>
   </screenshots>
@@ -250,10 +250,9 @@
     </release>
   </releases>
 
-  <url type="homepage">https://gitlab.gnome.org/World/elastic</url>
-  <url type="bugtracker">https://gitlab.gnome.org/World/elastic/-/issues</url>
-  <url type="donation">https://www.gnome.org/donate/</url>
-  <url type="vcs-browser">https://gitlab.gnome.org/World/elastic</url>
+  <url type="homepage">https://codeberg.org/alice-m/elastic</url>
+  <url type="bugtracker">https://codeberg.org/alice-m/elastic/issues</url>
+  <url type="vcs-browser">https://codeberg.org/alice-m/elastic</url>
   <url type="translate">https://l10n.gnome.org/module/elastic/</url>
 
   <content_rating type="oars-1.1" />

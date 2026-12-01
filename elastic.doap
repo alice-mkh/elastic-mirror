@@ -8,8 +8,8 @@
   <name xml:lang="en">Elastic</name>
   <shortdesc xml:lang="en">Design spring animations</shortdesc>
 
-  <homepage rdf:resource="https://gitlab.gnome.org/World/elastic" />
-  <bug-database rdf:resource="https://gitlab.gnome.org/World/elastic/-/issues" />
+  <homepage rdf:resource="https://codeberg.org/alice-m/elastic" />
+  <bug-database rdf:resource="https://codeberg.org/alice-m/elastic/issues" />
   <category rdf:resource="http://api.gnome.org/doap-extensions#apps" />
 
   <programming-language>Vala</programming-language>
@@ -21,6 +21,12 @@
       <foaf:name>Alice Mikhaylenko</foaf:name>
       <foaf:mbox rdf:resource="mailto:alicem@gnome.org" />
       <gnome:userid>alicem</gnome:userid>
+      <foaf:account>
+        <foaf:OnlineAccount>
+          <foaf:accountServiceHomepage rdf:resource="https://github.com/" />
+          <foaf:accountName>alice-mkh</foaf:accountName>
+        </foaf:OnlineAccount>
+      </foaf:account>
       <foaf:account>
         <foaf:OnlineAccount>
           <foaf:accountServiceHomepage rdf:resource="https://gitlab.gnome.org"/>
